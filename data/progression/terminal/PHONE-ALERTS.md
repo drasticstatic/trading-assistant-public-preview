@@ -43,3 +43,7 @@ The bridge stays silent when no topic is configured, so every script can call it
 ## Why not Telegram, Pushover, or a PWA
 
 They all work. ntfy was chosen because it needs no account, no bot token and no server, which keeps the public write-up honest: everything above can be reproduced from scratch in five minutes. A Telegram bot is on the roadmap for two-way control; a push relay is deliberately one-way.
+
+## What a phone note is, and is not
+
+A note on a public ntfy topic is a **nudge**, not a record. Until the public names are reserved on ntfy (a paid tier; in progress), anyone who knows a name can post to it, so a note that does not match the terminal is not Fortuna's. **The source of truth is the terminal page and the files behind it on GitHub** (`data/progression/terminal/data/state.json`, the ledger, the reviews, and `news.xml` for the calendar feed). Every genuine note opens the terminal when tapped; check there before acting on anything. The desk's private lanes use random names that are never published, and once the public names are reserved only Fortuna's token can post to them.
