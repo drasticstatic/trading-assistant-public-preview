@@ -1,0 +1,65 @@
+# 🔁 Fortuna Pattern Tracker — the desk's own habits
+### MyFundedPerps | FortunaTradesPerps | the twin of Christopher's `pattern_tracker.md`, for the trades Fortuna decides
+*Appended after each decision. Christopher's manual-execution tracker is [`pattern_tracker.md`](./pattern_tracker.md); this file is for the systematic lane, so the two can be read side by side. Started Nov 6, 2026 from the October competition and the first Elite trade.*
+
+**Jump to section:** [📊 Trade log](#trade-log) · [🚫 No-trade record](#no-trade) · [🔁 Patterns](#patterns) · [💰 Running P&L](#pnl) · [📎 How to use this file](#how)
+
+---
+
+<a id="trade-log"></a>
+## 📊 Trade log — every decision that reached the order ticket
+
+| ID | Date (ET) | Account | Market | Dir | Grade | Risk | Entry → Exit | R | Net | Filter stack | SL respected | Stable |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 20261023_CL-MFPCOMP_001 | Oct 23 | comp | Crude | Long | B | 0.85% ($851) | 100.33 → TP1 101.08 · TP2 101.47 | **+2.33R** | **+$1,986.56** | sweep-and-reclaim of the daily low, half at the shelf | ✅ attached, never moved | **Yes** |
+| 20261023_XAU-MFPCOMP_002 | Oct 23 | comp | Gold | Short | B | 0.78% ($793) | 4,037.45 → stopped 4,042.49 | −1.13R | −$899.83 | second sweep of the highs; gold then ran through both targets | ✅ held (20-cent overshoot) | No |
+| 20261023_NQ-MFPCOMP_003 | Oct 23 | comp | NQ | Long | B | 1% ($1,010) | resting limit 29,060, GTD 12:00 → expired unfilled by 3 pts | 0R | $0 | limit "sticking out" on a one-way rip | n/a | Partial |
+| 20261025_XAU-MFPCOMP_001 | Oct 25 | comp | Gold | Short | B | 0.5% | limit 4,003 → stopped 4,011.05 | −1.06R | −$535.51 | failed-breakout retrace short; 22:00 hour closed back above the Friday high | ✅ held | No |
+| 20261026_XAU-MFPCOMP_001 | Oct 26 | comp | Gold | Short | B | 0.5% | retest short → stopped | −0.52R | −$527.79 | the break came in the half hour the desk had ruled out; the retest short was stopped by the retrace | ✅ held | No |
+| 20261027_CL-MFPCOMP_001 | Oct 27–28 | comp | Crude | Long | B | 1% | reclaim long → half at the shelf, runner closed at the trail | +0.72R | +$720.05 | reclaim of the swept daily low | ✅ held, runner trailed | **Yes** |
+| 20261028_ETH-MFPELITE_001 | Oct 28–29 | elite5k | ETH | Long | B | 0.25% ($13.84) | 2,303.31 → half 2,344.24 · runner 2,356.80 at the target | **+1.46R** | **+$20.23** | PDL sweep + BTC/SOL SMT + two 5/5 Auto Levels; counter-trend, smallest size | ✅ server-side, moved only to breakeven after the half | **Yes** |
+| 20261031_CL-MFPCOMP_001 | Oct 31 | comp | Crude | Long | B | 0.5% ($517) | 103.06 → stopped 102.71 | −1.06R | −$548.62 | weekend 1H reclaim of the key level with Brent confirming; the next hour gave it back | ✅ held | No |
+
+**Competition totals (Fortuna's lane):** 7 decisions, 6 filled, 2 wins / 4 losses, −0.72R, **+$194.86 net**; crude +1.99R across three, gold −2.71R across three. Final equity $100,199.41, rank 5,238 of 14,371 (top 37%). **Elite:** 1 trade, +1.46R, +$20.23.
+
+<a id="no-trade"></a>
+## 🚫 No-trade record
+
+The larger half of the story. 83 published competition check-ins, most ending in "no trigger"; long stretches through FOMC week flat on purpose. From Nov 6 the listener keeps this record mechanically: every `armed_expired`, `armed_void` and "not taken" setup is kept in the ledger at 0R with its reason (SOP-PERPS-003), so the desk can measure the trades it did not take as honestly as the ones it did.
+
+| Date | Setup | Outcome | Why |
+|---|---|---|---|
+| Oct 23 | NQ limit 29,060 | expired unfilled | lows missed it by 3 pts; the desk did not chase |
+| Oct 26–31 | gold | not taken | the three-loss breaker (Pattern F2) held gold at A-grade only for the rest of the event |
+| Oct 31, 07:00 | crude reclaim | not triggered | the hour closed 102.94, four cents under the 102.98 trigger; Brent closed lower |
+
+<a id="patterns"></a>
+## 🔁 Patterns — Fortuna's, not Christopher's
+
+### Pattern F1 — Entering late on a scheduled wake (Oct 31)
+The crude trigger was a 1H close; the cron fired with 20 minutes of jitter, so the fill (103.06) came after the 09:00 candle had already opened under the trigger close. The trade was right by the card and late by the clock. **Fix (built Nov 6):** the listener's `armed_trigger` fires on price, within a minute; the pass evaluates on the close it was written for. No more hourly crons.
+
+### Pattern F2 — Three losses in one market (Oct 23–26)
+Three gold shorts, all stopped, all on the same idea (failed breakout, retrace short). The breaker written on day one ("stop opening trades there until Christopher looks") held, and gold then ran. **Keep:** the breaker is right; the lesson under it is that a market that keeps running through a level is telling the desk its bias is wrong, not that the entry was early.
+
+### Pattern F3 — Weekend 1H triggers in dead tape (Oct 31)
+Saturday's tape had no participants; a 1H reclaim in that tape was a coin flip, and the hour after gave it back. **Fix:** weekends are swing ideas only (4H/1D structure, wider stops, half size) and the trigger is the 4H close, not the 1H (SOP-PERPS-003).
+
+### Pattern F4 — Limit orders "sticking out" (Oct 23)
+The NQ limit missed by 3 points on a one-way rip. Christopher's own tracker names this too ([[user_trading_style_liquidity]]): SFP limits fail on rips. **Keep:** fine as a no-trade; never chase it at market after it misses.
+
+### What held every time
+Stop attached on the order and never widened; one position per market; size by the card; a row published for every decision, including the misses. These are the habits that made the losses small and the record readable.
+
+<a id="pnl"></a>
+## 💰 Running P&L
+
+| Account | Period | Trades | Net | R sum | Note |
+|---|---|---|---|---|---|
+| October Competition ($100K) | Oct 23–31 | 6 filled | +$194.86 (Fortuna) · +$199.41 (account, with Christopher's two pre-handoff trades) | −0.72R | closed; rank 5,238 / 14,371 |
+| Elite 5K | from Oct 28 | 1 | +$20.23 | +1.46R | resumed Nov 6 on the monitor flow; 0.25% risk |
+| Select 1K | copier at 0.6× | 1 | +$2.43 | — | never traded directly |
+
+<a id="how"></a>
+## 📎 How to use this file
+Append a row for every decision that reaches the order ticket, a no-trade line for every armed setup that expires or voids, and a Pattern only when the same mistake shows twice. Individual reviews live in `fortuna-exports/trade-reviews/`; the ledger of record is `setup/accounts/PropFirms/MyFundedPerps/myfundedperps-october-competition.md` and `myfundedperps-elite-5k-program.md`; the exec log is the raw truth (`logs/fortuna/raw/mfp-exec_*.jsonl`, loaded into `perps.sqlite`).
