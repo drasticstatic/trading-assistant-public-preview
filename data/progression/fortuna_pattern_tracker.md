@@ -19,6 +19,7 @@
 | 20261027_CL-MFPCOMP_001 | Oct 27–28 | comp | Crude | Long | B | 1% | reclaim long → half at the shelf, runner closed at the trail | +0.72R | +$720.05 | reclaim of the swept daily low | ✅ held, runner trailed | **Yes** |
 | 20261028_ETH-MFPELITE_001 | Oct 28–29 | elite5k | ETH | Long | B | 0.25% ($13.84) | 2,303.31 → half 2,344.24 · runner 2,356.80 at the target | **+1.46R** | **+$20.23** | PDL sweep + BTC/SOL SMT + two 5/5 Auto Levels; counter-trend, smallest size | ✅ server-side, moved only to breakeven after the half | **Yes** |
 | 20261031_CL-MFPCOMP_001 | Oct 31 | comp | Crude | Long | B | 0.5% ($517) | 103.06 → stopped 102.71 | −1.06R | −$548.62 | weekend 1H reclaim of the key level with Brent confirming; the next hour gave it back | ✅ held | No |
+| 20261106_BTC-MFPELITE_001 | Nov 6 | elite5k | BTC | Long | B | 0.24% ($11.80) | 75,743.10 → *open* (stop 74,900 · half 77,000 · TP 78,500) | — | — | PDL sweep with ETH/SOL holding + retest held + 15m close back above + 5/5 level in the zone; counter-trend, smallest size; entered 2 h after the trigger close (alert fired before the listener was loaded) | ✅ attached | — |
 
 **Competition totals (Fortuna's lane):** 7 decisions, 6 filled, 2 wins / 4 losses, −0.72R, **+$194.86 net**; crude +1.99R across three, gold −2.71R across three. Final equity $100,199.41, rank 5,238 of 14,371 (top 37%). **Elite:** 1 trade, +1.46R, +$20.23.
 
