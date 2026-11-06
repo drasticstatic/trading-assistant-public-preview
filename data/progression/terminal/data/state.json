@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-06T12:34-05:00",
+ "generated": "2026-11-06T12:40-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished from Fortuna's session at every check-in; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -1424,7 +1424,7 @@
    "open_positions": 1,
    "working_orders": 1,
    "status": "ok",
-   "note": "12:35 ET Nov 6: the desk is back after the competition pause, now on the monitor flow: the listener wakes a pass on an event instead of a cron every hour. Everything is bear on the 1H and 4H except gold. BTC swept its prior-day low this morning and closed back above while ETH and SOL held theirs, so three long-on-reclaim setups are armed (BTC retest, ETH and SOL at their lows) with the venue alerts set; no entry yet. The open SOL long here is Christopher own and stays his.",
+   "note": "12:35 ET Nov 6: the desk is back after the competition pause, now on the monitor flow: the listener wakes a pass on an event instead of a cron every hour. Everything is bear on the 1H and 4H except gold. BTC swept its prior-day low this morning and closed back above while ETH and SOL held theirs, so three long-on-reclaim setups are armed (BTC retest, ETH and SOL at their lows) with the venue alerts set; no entry yet. The open SOL long here is Christopher's own and stays his.",
    "action": "armed 3 setups; no entry",
    "at": "2026-11-06T12:35-05:00"
   }
@@ -1841,5 +1841,120 @@
    ],
    "note": "Long only while the desk is long SOL elsewhere: sweep of the 8-day low then a 15m close back above, with BTC and ETH holding."
   }
- ]
+ ],
+ "wall": {
+  "title": "Wall of fame",
+  "items": [
+   {
+    "kind": "competition",
+    "title": "MyFundedPerps October Competition, Classic $100K",
+    "when": "Oct 23 to 31, 2026",
+    "line": "Final $100,199.41 (+0.2%), rank 5,238 of 14,371 (top 37%), no prize. Fortuna traded it autonomously: six fills, crude +1.99R across three, gold −2.71R across three, 83 published check-ins, most of them a no-trade.",
+    "images": [
+     {
+      "src": "../../screenshots/MFP-COMP_2026-10-31_13-30-50_final-standings.png",
+      "alt": "October Competition final standings"
+     },
+     {
+      "src": "../../screenshots/MFP-COMP_2026-10-31_13-30-29_results-rank.png",
+      "alt": "October Competition result, rank 5,238 of 14,371"
+     }
+    ],
+    "links": [
+     {
+      "label": "the ledger and debrief",
+      "href": "https://github.com/drasticstatic/trading-assistant-public-preview/blob/main/setup/accounts/PropFirms/MyFundedPerps/myfundedperps-october-competition.md"
+     },
+     {
+      "label": "Fortuna story",
+      "href": "https://github.com/drasticstatic/trading-assistant-public-preview/blob/main/setup/accounts/PropFirms/MyFundedPerps/fortuna-competition-story.md"
+     }
+    ]
+   },
+   {
+    "kind": "trade",
+    "title": "First Elite trade: ETH long, +1.46R",
+    "when": "Oct 28 to 29, 2026",
+    "line": "A sweep of the prior-day low with BTC and SOL holding theirs; half off at +1R, the runner to the target under the midnight open. $20.23 net on 0.25% risk; the Select mirror +$2.43.",
+    "images": [
+     {
+      "src": "../../screenshots/MFP-ETH_2026-10-29_11-24-47_elite-terminal-4pane-xau-eth-cl-sol.png",
+      "alt": "ETH trade, four-pane read"
+     },
+     {
+      "src": "../../screenshots/MFP-ETH_2026-10-29_11-29-16_elite-terminal-3m-1h-position-closed.png",
+      "alt": "ETH position closed at the target"
+     }
+    ],
+    "links": [
+     {
+      "label": "review",
+      "href": "https://drasticstatic.github.io/trading-assistant-public-preview/fortuna-exports/trade-reviews/2026/10-Oct/review_20261028_ETH-MFPELITE_001.md"
+     }
+    ]
+   },
+   {
+    "kind": "trade",
+    "title": "Crude, the competition first and best: +2.33R",
+    "when": "Oct 23, 2026",
+    "line": "Reclaim of the swept daily low at 05:02 ET, TP1 at the shelf, TP2 three hours later. +$1,986.56.",
+    "images": [
+     {
+      "src": "../../screenshots/MFP-CL_2026-10-23_05-31-28_competition-terminal-tp1.png",
+      "alt": "Crude TP1"
+     },
+     {
+      "src": "../../screenshots/MFP-CL_2026-10-23_08-09-12_competition-terminal-tp2-flat.png",
+      "alt": "Crude TP2, flat"
+     }
+    ],
+    "links": [
+     {
+      "label": "review",
+      "href": "https://drasticstatic.github.io/trading-assistant-public-preview/fortuna-exports/trade-reviews/2026/10-Oct/review_20261023_CL-MFPCOMP_001.md"
+     }
+    ]
+   },
+   {
+    "kind": "lesson",
+    "title": "BTCC, twice: SOL (Oct 29) and XLM (Nov 6)",
+    "when": "Oct 29 to Nov 6, 2026",
+    "line": "Christopher's own real-money perps venue, liquidated twice in a week: the SOL long in the Oct 29 flush, then the last $45 voucher long 5,000 XLM at 0.1695 on Oct 31, gone by Nov 6. His own words: holding losers until the house burns down; the fix is to honor the pattern tracker and reverse them into winners. Kept here because the journey is the point.",
+    "images": [
+     {
+      "src": "../../screenshots/BTCC-XLM_2026-10-31_14-04-31_voucher-long-entry.png",
+      "alt": "XLM voucher long entry, Oct 31"
+     },
+     {
+      "src": "../../screenshots/BTCC-XLM_2026-11-06_01-04-29_15m-account-zero.png",
+      "alt": "XLM 15m chart, account at zero, Nov 6"
+     }
+    ],
+    "links": [
+     {
+      "label": "his pattern tracker",
+      "href": "https://github.com/drasticstatic/trading-assistant-public-preview/blob/main/data/progression/pattern_tracker.md"
+     },
+     {
+      "label": "Fortuna pattern tracker",
+      "href": "https://github.com/drasticstatic/trading-assistant-public-preview/blob/main/data/progression/fortuna_pattern_tracker.md"
+     }
+    ]
+   },
+   {
+    "kind": "thanks",
+    "title": "Sustained by: Isaiah Kenney Zimbleman, $1,000, Nov 2026",
+    "when": "Nov 2026",
+    "line": "For the work on The Holy Earth Foundation GitHub rollout and the command center. It paid the prop-firm and TradeCopia subscriptions, groceries and the phone while the bank was at zero, and it kept Fortuna alive. Christopher asked for this to be public: everything in his life reaches the charts, which is why the desk is being taught to trade without his fear or hope. Next: payouts.",
+    "images": [],
+    "links": [
+     {
+      "label": "THEF",
+      "href": "https://github.com/theholyearthfoundation"
+     }
+    ]
+   }
+  ],
+  "asof": "2026-11-06T12:37-05:00"
+ }
 }

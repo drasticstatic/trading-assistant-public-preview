@@ -279,6 +279,12 @@
     .pl .v { text-align: right; font-family: var(--mono); font-size: .76rem; } .pl .v small { font-family: var(--sans); }
     .pl.soon { opacity: .6; border-style: dashed; }
 
+    .wall { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); padding: .8rem .9rem; }
+    .wc { border: 1px solid var(--line); border-radius: var(--r); padding: .75rem .85rem; font-size: .74rem; display: grid; gap: .45rem; align-content: start; }
+    .wc .k { font-size: .64rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); display: flex; gap: .35rem; align-items: center; } .wc.lesson .k { color: var(--red); } .wc.thanks .k { color: var(--green); } .wc.trade .k { color: var(--cyan); }
+    .wc b.t { font-size: .84rem; } .wc small { color: var(--muted); } .wc p { margin: 0; line-height: 1.45; }
+    .wc .imgs { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: .4rem; } .wc .imgs a { display: block; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; aspect-ratio: 16 / 9; background: #0b0d14; } .wc .imgs img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .25s var(--spring); } .wc .imgs a:hover img { transform: scale(1.04); }
+    .wc .lk { display: flex; flex-wrap: wrap; gap: .35rem .8rem; } .wc .lk a { color: var(--cyan); }
     .where { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); padding: .8rem .9rem; }
     .where a { display: block; color: inherit; border: 1px solid var(--line); border-radius: var(--r); padding: .7rem .8rem; transition: border-color .15s, transform .25s var(--spring); }
     .where a:hover { border-color: var(--gold); transform: translateY(-2px); }
@@ -404,9 +410,12 @@
       <section class="panel" id="where"><div class="ph"><i class="ph-duotone ph-map-trifold"></i> Where things live <span class="sub">three public surfaces, one repo</span></div><div class="where" id="where-list"></div></section>
     </div>
 
+    <div class="row"><section class="panel" id="wall"><div class="ph"><i class="ph-duotone ph-trophy"></i> Wall of fame <span class="sub">results, trades worth remembering, lessons kept, and who kept the lights on</span></div><div class="wall" id="wall-list"></div></section></div>
+
     <footer>
       <span><b style="background:linear-gradient(90deg,var(--indigo),var(--purple),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent">⚡ Fortuna Terminal</b> · the Trading Assistant's live-operations page · <span id="scope-foot"></span></span>
       <span>Founded by <a href="https://github.com/drasticstatic">@drasticstatic</a> · built with 💜 alongside Claude · <a id="repo-link" href="#">source</a> · <a id="story-link" href="#">Fortuna's story</a> · chart engine option: <a href="https://github.com/tradingview/lightweight-charts" target="_blank" rel="noopener">TradingView Lightweight Charts</a> (Apache-2.0), primitives pattern after <a href="https://www.part-timequant.com/tradingview" target="_blank" rel="noopener">Lewis Jackson's quant-terminal</a> (MIT)</span>
+      <span><a href="data/news.xml" title="FortunaMarketNews: the desk's calendar and release pings as RSS">📰 market news (RSS)</a> · ntfy topic <code>fortuna-market-news</code> · <a href="https://drasticstatic.github.io/resume/index.html" target="_blank" rel="noopener" title="the donate button on Christopher's resume site: one way to sustain Fortuna">💜 sustain Fortuna</a></span>
     </footer>
   </main>
 
@@ -850,6 +859,12 @@
       el.innerHTML = `<div class="ll"><span><b>${(pr.elapsedHours || 0).toFixed(1)} h</b> of a ${pr.targetDays || 7}-day study</span><span><b>${e.cleared ?? 0}</b> cleared costs of <b>${e.simulated ?? 0}</b> simulated</span><span><b>${e.wouldFire ?? 0}</b> would have fired</span><span><b>${apart}</b> pairs apart after fees</span></div><div class="meter"><i style="width:${Math.max(1, Math.min(100, pr.pct || 0))}%"></i></div>${best.symbol ? `<p class="flat">best: <b>${esc(best.symbol)}</b> ${esc(best.buyDex || '')} → ${esc(best.sellDex || '')} · net ${best.netSpreadPct != null ? (+best.netSpreadPct).toFixed(3) + '%' : '—'}${best.netUsd != null ? ' · ' + sgn(+best.netUsd) : ''}</p>` : ''}${al ? `<p class="flat"><span class="tag ${al.tone === 'urgent' || al.tone === 'high' ? 'triggered' : ''}">${esc(al.tone || 'info')}</span> ${esc(al.title || '')} ${esc(al.text || '')}</p>` : ''}<p class="flat" style="font-size:.62rem">snapshot ${fmtET(d.generatedAt)} · ${esc(d.mode || '')}</p>`; }
     catch (e) { el.innerHTML = '<p class="flat">live snapshot unavailable</p>'; }
   }
+  function renderWall() {
+    const w = S.wall; const el = $('#wall-list'); if (!el) return;
+    if (!w || !w.items || !w.items.length) { el.innerHTML = '<div class="empty">Nothing on the wall yet.</div>'; return; }
+    const ic = {competition: 'ph-trophy', trade: 'ph-chart-line-up', lesson: 'ph-fire', thanks: 'ph-hand-heart'};
+    el.innerHTML = w.items.map(it => `<div class="wc ${esc(it.kind || '')}"><div class="k"><i class="ph-duotone ${ic[it.kind] || 'ph-star'}"></i> ${esc(it.kind || 'note')}</div><b class="t">${esc(it.title)}</b><small>${esc(it.when || '')}</small><p>${esc(it.line || '')}</p>${(it.images || []).length ? `<div class="imgs">${it.images.map(im => `<a href="${esc(im.src)}" target="_blank" rel="noopener" title="${esc(im.alt || '')}"><img loading="lazy" src="${esc(im.src)}" alt="${esc(im.alt || '')}"></a>`).join('')}</div>` : ''}${(it.links || []).length ? `<div class="lk">${it.links.map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</div>` : ''}</div>`).join('');
+  }
   function renderWhere() {
     const k = S.links; $('#where-list').innerHTML = `<a href="${k.gallery}"><div class="k"><i class="ph-duotone ph-trophy"></i> Gallery</div><p><b>Prop-firm accounts</b>, futures and perps: evaluations, funded accounts, certificates.</p></a><a href="${k.portfolio}"><div class="k"><i class="ph-duotone ph-briefcase"></i> Portfolio</div><p><b>Live personal accounts</b>: exchanges, wallets, equities. Real money outside the prop firms.</p></a><a href="#accounts"><div class="k here"><i class="ph-duotone ph-radar"></i> Terminal · here</div><p><b>Fortuna's live operations</b>, republished at every check-in. Perps now; the DEX lane as it comes online.</p></a><a href="${k.preflight_human}"><div class="k"><i class="ph-duotone ph-airplane-tilt"></i> Pre-flight (human)</div><p><b>The trader's checklist</b> and firm-rules comparison. Its machine twin is the Perps Preflight above.</p></a>`;
   }
@@ -1041,7 +1056,7 @@
     try { [S, L] = await Promise.all([loadJSON('data/state.json'), loadJSON('data/levels.json')]); G = await loadJSON('data/signals.json').catch(() => null); AH = await loadJSON('data/alerts.json').catch(() => []); }
     catch (e) { $('#take .lead').textContent = 'Could not load the terminal data (' + e.message + '). Open this page from the published site, not from a local file.'; return; }
     renderClock(); setInterval(renderClock, 1000); renderHeader(); setInterval(renderHeader, 60000);
-    renderTake(); renderAccounts(); renderFeed(); renderWatchlist(); renderPreflight(); renderLedger(); renderLanes(); renderWhere(); renderScanner(); try { renderSizer(); } catch (e) { console.error(e); } setupNotify(); renderStudy().catch(console.error);
+    renderTake(); renderAccounts(); renderFeed(); renderWatchlist(); renderPreflight(); renderLedger(); renderLanes(); renderWhere(); renderWall(); renderScanner(); try { renderSizer(); } catch (e) { console.error(e); } setupNotify(); renderStudy().catch(console.error);
     const qm = new URLSearchParams(location.search).get('m'); const first = S.watchlist.find(w => w.status === 'armed' || w.status === 'watch'); cur.market = (qm && lv(qm)) ? qm : first ? first.market : L.levels[0].market;
     await fetchMids(); renderTape(); renderLive(); setupChartInteractions(); loadCandles();
     $('#iv-btn').addEventListener('click', (ev) => { ev.stopPropagation(); $('#iv-menu').hidden = !$('#iv-menu').hidden; });
