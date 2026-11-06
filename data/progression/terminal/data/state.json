@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-06T12:40-05:00",
+ "generated": "2026-11-06T13:43-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished from Fortuna's session at every check-in; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -1765,83 +1765,6 @@
   "DEX-arb study stats (results only, never the bot's method)",
   "Coach-session notes (far out)"
  ],
- "armed": [
-  {
-   "id": "BTC-pdl-reclaim-1",
-   "feed": "BTC",
-   "market": "binance|BTCUSDT",
-   "side": "long",
-   "grade": "B",
-   "trigger": {
-    "lo": 75200,
-    "hi": 75650
-   },
-   "invalidation": 74900,
-   "targets": [
-    77000,
-    78500
-   ],
-   "half": 77000,
-   "expires": "2026-11-08T18:00:00-05:00",
-   "tf": "15m",
-   "status": "armed",
-   "armed_at": "2026-11-06T12:35-05:00",
-   "alert_ids": [
-    "kn867p2r6485b3yrqtp9zrf3th8hq2mw"
-   ],
-   "note": "BTC swept the prior-day low and the 1H closed back above it while ETH and SOL held theirs; long on a retest that holds (15m close back above)."
-  },
-  {
-   "id": "ETH-pdl-sweep-1",
-   "feed": "ETH",
-   "market": "binance|ETHUSDT",
-   "side": "long",
-   "grade": "B",
-   "trigger": {
-    "lo": 2195,
-    "hi": 2215
-   },
-   "invalidation": 2170,
-   "targets": [
-    2290,
-    2340
-   ],
-   "half": 2290,
-   "expires": "2026-11-08T18:00:00-05:00",
-   "tf": "15m",
-   "status": "armed",
-   "armed_at": "2026-11-06T12:35-05:00",
-   "alert_ids": [
-    "kn8fe0ty8e73k413pjqw98kn9n8hqy8v"
-   ],
-   "note": "Sweep of the prior-day low then a 15m close back above, with BTC and SOL holding theirs; the 8-day low sits below as the line in the sand."
-  },
-  {
-   "id": "SOL-8d-low-1",
-   "feed": "SOL",
-   "market": "binance|SOLUSDT",
-   "side": "long",
-   "grade": "B",
-   "trigger": {
-    "lo": 87.8,
-    "hi": 88.6
-   },
-   "invalidation": 86.9,
-   "targets": [
-    91.5,
-    94.5
-   ],
-   "half": 91.5,
-   "expires": "2026-11-08T18:00:00-05:00",
-   "tf": "15m",
-   "status": "armed",
-   "armed_at": "2026-11-06T12:35-05:00",
-   "alert_ids": [
-    "kn8cngc4kaa5cy55hb2pvwghbs8hp9m8"
-   ],
-   "note": "Long only while the desk is long SOL elsewhere: sweep of the 8-day low then a 15m close back above, with BTC and ETH holding."
-  }
- ],
  "wall": {
   "title": "Wall of fame",
   "items": [
@@ -1956,5 +1879,6 @@
    }
   ],
   "asof": "2026-11-06T12:37-05:00"
- }
+ },
+ "armed_count": 3
 }
