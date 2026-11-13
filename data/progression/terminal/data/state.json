@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T15:10-05:00",
+ "generated": "2026-11-13T15:33-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,16 +65,16 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4950.49,
-   "balance": 4950.49,
-   "upnl": 0,
-   "open_positions": 0,
-   "working_orders": 0,
-   "dll_room": 154.3,
-   "mdd_room": 200.49,
+   "equity": 4950.16,
+   "balance": 4950.37,
+   "upnl": -0.2,
+   "open_positions": 1,
+   "working_orders": 2,
+   "dll_room": 153.97,
+   "mdd_room": 200.16,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 549.51,
+   "remaining_profit": 549.63,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T15:10-05:00"
+   "asof": "2026-11-13T15:33-05:00"
   },
   {
    "key": "select1k",
@@ -114,7 +114,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T15:10-05:00"
+   "asof": "2026-11-13T15:33-05:00"
   }
  ],
  "positions": [],
@@ -156,12 +156,12 @@
    "setup": "Sweep of the $68,521 prior-day low (done this morning, SOL held) then a 15m close back above; long on the retest that holds",
    "zone_lo": 68300.0,
    "zone_hi": 68800.0,
-   "status": "armed",
+   "status": "live",
    "grade_max": "B",
    "stop_rule": "sweep low − 1× ATR",
    "targets": "TP1 80,051 · TP2 80,828",
    "note": "Elite base-hit program: 0.25% risk, half off at 1R.",
-   "updated": "2026-11-13T10:05-05:00",
+   "updated": "2026-11-13T15:33-05:00",
    "account": "elite5k"
   },
   {
@@ -1542,6 +1542,18 @@
    "note": "Urgent wake on the BTC setup. Its trigger shape was met and has held since midday, but the pre-order refuter stopped the order twice: first on sizing (fixed), then because one read in the cross-venue hedge sweep was unavailable, so the sweep was not full. Nothing was placed; the plan went to the private desk lane for Christopher's hand. Both accounts are flat. Three setups stay armed (BTC, ETH, SOL). Two earlier urgent wakes (13:08 and 13:41 ET) sat unanswered while the scheduled passes were down on the usage limit.",
    "action": "no order (refuter: hedge sweep not full)",
    "at": "2026-11-13T15:10-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4950.16,
+   "balance": 4950.37,
+   "upnl": -0.2,
+   "open_positions": 1,
+   "working_orders": 2,
+   "status": "ok",
+   "note": "Urgent wake on the BTC setup. Christopher cleared the hedge-sweep blocker in writing at about 15:20 ET. The trigger shape (a sweep of the prior-day low, a 15m close back above the zone, retests that held) still stood at the 15:30 ET candle close, the cross-venue sweep read clean, and the pre-order refuter found no rule breach. The heartbeat opened a small BTC long on the Elite at market: B grade, about 0.20% risk, isolated 3x, with the stop and the target attached to the order and both seen resting on the server. It is the first entry taken by the unattended pass. The Select did not mirror it (the copy size fell under the venue size step), so the Select is flat. ETH and SOL stay armed.",
+   "action": "open BTC long (heartbeat; refuter: no rule breach)",
+   "at": "2026-11-13T15:30-05:00"
   }
  ],
  "ledger": [
@@ -2011,5 +2023,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 3
+ "armed_count": 2
 }
