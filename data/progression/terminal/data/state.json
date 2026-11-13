@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T14:53-05:00",
+ "generated": "2026-11-13T15:10-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -70,11 +70,11 @@
    "upnl": 0,
    "open_positions": 0,
    "working_orders": 0,
-   "dll_room": 153.05,
-   "mdd_room": 199.24,
+   "dll_room": 154.3,
+   "mdd_room": 200.49,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 494.36,
+   "remaining_profit": 549.51,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T14:53-05:00"
+   "asof": "2026-11-13T15:10-05:00"
   },
   {
    "key": "select1k",
@@ -103,18 +103,18 @@
    "upnl": 0,
    "open_positions": 0,
    "working_orders": 0,
-   "dll_room": 30.29,
-   "mdd_room": 26.07,
+   "dll_room": 30.4,
+   "mdd_room": 26.19,
    "mdd_floor": 970,
    "target_equity": 1090,
-   "remaining_profit": 88.66,
+   "remaining_profit": 93.81,
    "firm_limits": "3% daily loss, 3% static max drawdown (floor $970), 9% profit target ($1,090).",
    "self_limits": {
     "risk": "Inherits 0.6× of every Elite trade (≈ $7.50 per Elite base hit)"
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T14:53-05:00"
+   "asof": "2026-11-13T15:10-05:00"
   }
  ],
  "positions": [],
@@ -1530,6 +1530,18 @@
    "note": "Christopher handed his SOL long on the Elite to the desk. The desk closed it at market at 12:51 ET: 2.35 SOL at 80.21 against a 103.65 entry, -$55.09 realized; the resting take-profit cancelled and the Select copy closed with it. Both accounts are flat. The scheduled passes were down from 12:52 to 14:50 ET on an account usage limit; the listener kept watching and nothing was open.",
    "action": "close (his position, at his handover)",
    "at": "2026-11-13T12:51-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4950.49,
+   "balance": 4950.49,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "ok",
+   "note": "Urgent wake on the BTC setup. Its trigger shape was met and has held since midday, but the pre-order refuter stopped the order twice: first on sizing (fixed), then because one read in the cross-venue hedge sweep was unavailable, so the sweep was not full. Nothing was placed; the plan went to the private desk lane for Christopher's hand. Both accounts are flat. Three setups stay armed (BTC, ETH, SOL). Two earlier urgent wakes (13:08 and 13:41 ET) sat unanswered while the scheduled passes were down on the usage limit.",
+   "action": "no order (refuter: hedge sweep not full)",
+   "at": "2026-11-13T15:10-05:00"
   }
  ],
  "ledger": [
@@ -1999,5 +2011,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 2
+ "armed_count": 3
 }
