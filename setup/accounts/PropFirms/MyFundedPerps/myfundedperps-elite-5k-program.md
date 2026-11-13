@@ -63,5 +63,6 @@ Everything else (grading, the Perps Preflight Checklist, logging) follows the co
 
 | Account | Market | Side | Size | Entry | Stop | Target | Note |
 |---|---|---|---|---|---|---|---|
-| Elite 5K | SOL | Long | 2.35 | $103.65 | none | $104.38 (resting TP) | Cross margin 3×. Opened Oct 23. |
-| Select 1K | SOL | Long | 0.22 | $103.60 | none | — | Copy of the Elite position. |
+| — | — | — | — | — | — | — | None open since Nov 13, 2026, 12:51 ET. |
+
+**Closed Nov 13, 2026, 12:51 ET, by the desk at Christopher's written handover:** the Elite 5K SOL long, 2.35 @ $103.65 (opened Oct 23, cross margin 3×, no stop, take-profit resting at $104.38), sold at market at **$80.21**, realized **−$55.09**. The Select 1K copy (0.22 @ $103.60) closed with it through the copier, about −$5.15. This was his trade, not a Fortuna entry: it is not in the ledger above and carries no R. Why the desk closed it instead of adding a stop: by the rules above the desk would neither open nor hold it (no trigger, no stop, cross margin), and MFP merges an add into an open position with the attached stop and target covering all of it, so the armed SOL setup could not be taken cleanly while it was open.
