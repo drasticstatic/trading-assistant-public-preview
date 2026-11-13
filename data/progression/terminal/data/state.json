@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T15:33-05:00",
+ "generated": "2026-11-13T15:50-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,11 +65,11 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4950.16,
+   "equity": 4950.46,
    "balance": 4950.37,
-   "upnl": -0.2,
+   "upnl": 0.09,
    "open_positions": 1,
-   "working_orders": 2,
+   "working_orders": 3,
    "dll_room": 153.97,
    "mdd_room": 200.16,
    "mdd_floor": 4750,
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T15:33-05:00"
+   "asof": "2026-11-13T15:50-05:00"
   },
   {
    "key": "select1k",
@@ -114,7 +114,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T15:33-05:00"
+   "asof": "2026-11-13T15:50-05:00"
   }
  ],
  "positions": [],
@@ -1554,6 +1554,18 @@
    "note": "Urgent wake on the BTC setup. Christopher cleared the hedge-sweep blocker in writing at about 15:20 ET. The trigger shape (a sweep of the prior-day low, a 15m close back above the zone, retests that held) still stood at the 15:30 ET candle close, the cross-venue sweep read clean, and the pre-order refuter found no rule breach. The heartbeat opened a small BTC long on the Elite at market: B grade, about 0.20% risk, isolated 3x, with the stop and the target attached to the order and both seen resting on the server. It is the first entry taken by the unattended pass. The Select did not mirror it (the copy size fell under the venue size step), so the Select is flat. ETH and SOL stay armed.",
    "action": "open BTC long (heartbeat; refuter: no rule breach)",
    "at": "2026-11-13T15:30-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4950.46,
+   "balance": 4950.37,
+   "upnl": 0.09,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "ok",
+   "note": "Mini pulse: quiet; stop resting, listener running, rooms above $40.",
+   "action": "pulse",
+   "at": "2026-11-13T15:50-05:00"
   }
  ],
  "ledger": [
