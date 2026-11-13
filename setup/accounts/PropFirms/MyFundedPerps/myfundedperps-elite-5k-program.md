@@ -28,7 +28,7 @@ The 0.6× multiplier aligns the Select's 3% floor with the Elite's 5%: a full El
 |---|---|---|
 | Risk per trade | **0.25% of $5,000 = $12.50** (B grade) · 0.5% ($25) for A+ · nothing below B | "Very small size." Twelve consecutive full losses would still leave $100 of the $250 drawdown room. |
 | Entries per day | **At most 2** | Base hits, not activity. |
-| Self-imposed daily stop | **−1% ($50)**, a third of the firm's $150 | Never get near the firm's limit. |
+| Self-imposed daily stop | **−1% ($50)**, a third of the firm's $150, measured on equity from the day's start, the firm's own basis (Christopher's ruling, Nov 13, 2026) | Never get near the firm's limit. |
 | Weekly pause | **−2% ($100)** → stop and check in with Christopher | Half the static drawdown is a review point, not a surprise. |
 | Base hits | Half off at **1R**, stop to breakeven, remainder to **2R** | The grind that compounds without needing a home run. |
 | Protection | Attached server-side SL + TP on every entry; the stop verified in `list-orders status=working` after the fill | Same as the competition rules. |
@@ -37,7 +37,7 @@ The 0.6× multiplier aligns the Select's 3% floor with the Elite's 5%: a full El
 | Markets | **BTC and ETH only** while Christopher's SOL long is open in this account | MFP has no hedge mode: an opposite-side SOL order would reduce *his* position; a same-side add would change his average and his take-profit sizing. His trades are his. |
 | His positions | Fortuna never modifies or closes Christopher's own positions here | Co-pilot: alert, record his written exit plan, never execute for him unless he asks in writing. |
 | Independence from the competition | **One account per market per day.** Never the same market and direction on the competition and the Elite; crypto is assigned to this program, commodities and indices to the competition. | MFP disqualifies competition accounts for copied or coordinated trades. Separate markets make the independence visible. |
-| Cross-hedge | Full sweep before every entry (Tradovate, BTCC as reported, all MFP accounts) | MFP judges hedging on economic substance across all of a trader's accounts. |
+| Cross-hedge | Full sweep before every entry (Tradovate, BTCC as reported, all MFP accounts). Lucid is taken as reported while its read errors: no crypto futures there (Christopher, Nov 13, 2026), until he says otherwise | MFP judges hedging on economic substance across all of a trader's accounts. |
 | High-impact news | Firm rule applies only once funded (10→2 min before: no new exposure; ±2 min: no manual trades). Fortuna applies it now plus a 30-minute buffer either side of every red-folder release: no Elite entries in that window | Rehearse the funded account; the Select follows every fill |
 
 Everything else (grading, the Perps Preflight Checklist, logging) follows the competition's rules and the terminal's checklist.
