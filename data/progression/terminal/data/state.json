@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T20:43-05:00",
+ "generated": "2026-11-13T21:14-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,16 +65,16 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4946.77,
-   "balance": 4950.34,
-   "upnl": -3.57,
-   "open_positions": 1,
-   "working_orders": 3,
-   "dll_room": 150.58,
-   "mdd_room": 196.77,
+   "equity": 4945.92,
+   "balance": 4945.92,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "dll_room": 149.73,
+   "mdd_room": 195.92,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 549.66,
+   "remaining_profit": 554.08,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T20:43-05:00"
+   "asof": "2026-11-13T21:14-05:00"
   },
   {
    "key": "select1k",
@@ -114,7 +114,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T20:43-05:00"
+   "asof": "2026-11-13T21:14-05:00"
   }
  ],
  "positions": [],
@@ -156,12 +156,12 @@
    "setup": "Sweep of the $68,521 prior-day low (done this morning, SOL held) then a 15m close back above; long on the retest that holds",
    "zone_lo": 68300.0,
    "zone_hi": 68800.0,
-   "status": "live",
+   "status": "watch",
    "grade_max": "B",
    "stop_rule": "sweep low − 1× ATR",
    "targets": "TP1 80,051 · TP2 80,828",
    "note": "Elite base-hit program: 0.25% risk, half off at 1R.",
-   "updated": "2026-11-13T15:33-05:00",
+   "updated": "2026-11-13T21:14-05:00",
    "account": "elite5k"
   },
   {
@@ -1722,6 +1722,18 @@
    "note": "Urgent wake: SOL pressed the bottom of its armed zone again. The last closed 15-minute candle finished just under the zone, and the forming one printed a fresh session low beneath it before lifting back inside, so there is still no closed candle back above the zone to act on. The touch alone is not an entry: nothing was placed. SOL stays armed for a fresh closed reclaim; ETH is inside its zone without one. The BTC long is open and under its entry; its stop and both take-profits (the half and the runner) rest on the server. No calendar release in the window. The Select is flat.",
    "action": "none (hold BTC; SOL made a fresh low under its zone with no closed reclaim; ETH has no closed reclaim)",
    "at": "2026-11-13T20:43-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4945.92,
+   "balance": 4945.92,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "ok",
+   "note": "Urgent wake on SOL. The desk closed its BTC long at market for a small loss, a little under half of the planned risk, on the card's thesis-invalidation exit: closed 15-minute candles had gone back under the level the trade was built on, and the card says to leave at the next read instead of waiting for the stop. The refuter checked the exit first: no rule breach. That exit was due about four hours earlier; the scanner's own check could not see the position, and that gap is logged for the desk to fix. The Elite is flat with no working orders. SOL fell under its armed zone to a fresh session low without a closed reclaim, and ETH is inside its zone without one: no entry on either. No calendar release in the window. The Select is flat.",
+   "action": "closed the BTC long at market (thesis-invalidation exit, about -0.47R); no entry on SOL or ETH (no closed reclaim)",
+   "at": "2026-11-13T21:14-05:00"
   }
  ],
  "ledger": [
@@ -1907,6 +1919,22 @@
    "pnl": -13.15,
    "equity_after": 5005.65,
    "note": "Retest of the swept prior-day low held for two days, then the Nov 8 flush took the stop and kept going to 68.5K. The resting stop was the only thing minding the trade: the session hit its usage cap at 18:53 on Nov 6 and no pass ran until Nov 13. Lesson kept in SOP-PERPS-001 and the fallback heartbeat (SOP-PERPS-006)."
+  },
+  {
+   "n": 10,
+   "date": "2026-11-13",
+   "account": "elite5k",
+   "market": "BTC",
+   "side": "long",
+   "owner": "Fortuna",
+   "grade": "B",
+   "risk_usd": 9.78,
+   "entry": "market 68,930.00 (15:30 Nov 13)",
+   "exit": "closed 68,215.40 at market (21:11), thesis-invalidation exit",
+   "r": -0.47,
+   "pnl": -4.57,
+   "equity_after": 4945.92,
+   "note": "First entry by the unattended heartbeat: reclaim of the swept prior-day low. Closed 15-minute candles went back under the reclaimed low from 17:15, and the card says to leave at the next read instead of waiting for the stop; the heartbeat closed it at 21:11 after the refuter found no rule breach. The exit was due about four hours earlier: the scanner's check could not see the position. The stop was never touched."
   }
  ],
  "preflight": [

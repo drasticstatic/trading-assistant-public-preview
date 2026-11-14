@@ -20,9 +20,9 @@
 | 20261028_ETH-MFPELITE_001 | Oct 28–29 | elite5k | ETH | Long | B | 0.25% ($13.84) | 2,303.31 → half 2,344.24 · runner 2,356.80 at the target | **+1.46R** | **+$20.23** | PDL sweep + BTC/SOL SMT + two 5/5 Auto Levels; counter-trend, smallest size | ✅ server-side, moved only to breakeven after the half | **Yes** |
 | 20261031_CL-MFPCOMP_001 | Oct 31 | comp | Crude | Long | B | 0.5% ($517) | 103.06 → stopped 102.71 | −1.06R | −$548.62 | weekend 1H reclaim of the key level with Brent confirming; the next hour gave it back | ✅ held | No |
 | 20261106_BTC-MFPELITE_001 | Nov 6–8 | elite5k | BTC | Long | B | 0.24% ($11.80) | 75,743.10 → stopped 74,896.70 (Nov 8 flush; BTC then fell to 68.5K) | −1.11R | −$13.15 | PDL sweep with ETH/SOL holding + retest held + 15m close back above + 5/5 level in the zone; counter-trend, smallest size; entered 2 h after the trigger close | ✅ attached, never moved; it was the only thing minding the trade for a week | No |
-| 20261113_BTC-MFPELITE_001 | Nov 13– | elite5k | BTC | Long | B | 0.20% | market at the 15:30 ET 15m close → **open** (levels stay private while it is open) | — | — | PDL and 10-day-low sweep with ETH/SOL holding + 15m close back above the zone (12:30) + three retests of the zone top held + 5/5 levels in the zone; counter-trend, smallest size; entered 3 h after the first valid close (the refuter held the order until the hedge sweep was full); first entry by the unattended heartbeat; the Select did not copy (size under the venue step) | ✅ attached, resting | — |
+| 20261113_BTC-MFPELITE_001 | Nov 13 | elite5k | BTC | Long | B | 0.20% ($9.78) | 68,930.00 at the 15:30 ET 15m close → closed 68,215.40 at 21:11 on the thesis-invalidation exit (stop 67,300 never touched) | −0.47R | −$4.57 | PDL and 10-day-low sweep with ETH/SOL holding + 15m close back above the zone (12:30) + three retests of the zone top held + 5/5 levels in the zone; counter-trend, smallest size; entered 3 h after the first valid close (the refuter held the order until the hedge sweep was full); first entry by the unattended heartbeat; the Select did not copy (size under the venue step); closed 15m candles went back under the reclaimed low from 17:15 and the card's exit came at 21:11, about four hours late (Pattern F6) | ✅ attached, never moved; the thesis exit came before it | No |
 
-**Competition totals (Fortuna's lane):** 7 decisions, 6 filled, 2 wins / 4 losses, −0.72R, **+$194.86 net**; crude +1.99R across three, gold −2.71R across three. Final equity $100,199.41, rank 5,238 of 14,371 (top 37%). **Elite:** 1 trade, +1.46R, +$20.23.
+**Competition totals (Fortuna's lane):** 7 decisions, 6 filled, 2 wins / 4 losses, −0.72R, **+$194.86 net**; crude +1.99R across three, gold −2.71R across three. Final equity $100,199.41, rank 5,238 of 14,371 (top 37%). **Elite:** 3 trades (1 win / 2 losses), −0.12R, +$2.51.
 
 <a id="no-trade"></a>
 ## 🚫 No-trade record
@@ -53,6 +53,9 @@ The NQ limit missed by 3 points on a one-way rip. Christopher's own tracker name
 ### Pattern F5 — The judgment loop can die while the market keeps moving (Nov 6–13)
 The session hit its usage cap at 18:53 ET on Nov 6, three hours after the BTC entry. Every scheduled pass after that failed; the listener kept watching and logged 248 events nobody read; the BTC stop filled on Nov 8, and the ETH and SOL ideas voided unread. Nothing was lost beyond the planned risk, because the exits were resting exchange orders. **Keep:** every exit is a resting order the moment the entry fills; never a level an agent must act on. **Fix:** a `desk_silent` watchdog in the listener (a private note when no check-in has run for three hours) and a headless heartbeat outside the interactive session with a model fallback (SOP-PERPS-006), so observation and judgment do not share one point of failure.
 
+### Pattern F6 — A card rule the pass was never shown (Nov 13)
+The card's thesis-invalidation exit was due on the BTC long at the 17:15 close, and seven heartbeat passes held it until 21:11. The pass prompt lists the half and the stop but not that exit, and the scanner's check for it reads the terminal's positions list, which the fill never reached, so it stayed silent. Cost this time: about 0.05R. Fix: every fill is published into the positions list with its owner, and the pass prompt names the exit.
+
 ### What held every time
 Stop attached on the order and never widened; one position per market; size by the card; a row published for every decision, including the misses. These are the habits that made the losses small and the record readable.
 
@@ -62,7 +65,7 @@ Stop attached on the order and never widened; one position per market; size by t
 | Account | Period | Trades | Net | R sum | Note |
 |---|---|---|---|---|---|
 | October Competition ($100K) | Oct 23–31 | 6 filled | +$194.86 (Fortuna) · +$199.41 (account, with Christopher's two pre-handoff trades) | −0.72R | closed; rank 5,238 / 14,371 |
-| Elite 5K | from Oct 28 | 1 | +$20.23 | +1.46R | resumed Nov 6 on the monitor flow; 0.25% risk |
+| Elite 5K | from Oct 28 | 3 | +$2.51 | −0.12R | resumed Nov 6 on the monitor flow; 0.25% risk |
 | Select 1K | copier at 0.6× | 1 | +$2.43 | — | never traded directly |
 
 <a id="how"></a>
