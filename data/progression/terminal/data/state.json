@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T18:31-05:00",
+ "generated": "2026-11-13T19:01-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,9 +65,9 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4945.54,
+   "equity": 4946.99,
    "balance": 4950.35,
-   "upnl": -4.81,
+   "upnl": -3.36,
    "open_positions": 1,
    "working_orders": 3,
    "dll_room": 149.35,
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T18:31-05:00"
+   "asof": "2026-11-13T19:01-05:00"
   },
   {
    "key": "select1k",
@@ -114,7 +114,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T18:31-05:00"
+   "asof": "2026-11-13T19:01-05:00"
   }
  ],
  "positions": [],
@@ -1662,6 +1662,18 @@
    "note": "Urgent wake: SOL is trading inside its armed zone. Judged against the card: SOL has taken its earlier low, and the last two closed 15-minute candles both finished inside the zone, under that low. No 15-minute candle has closed back above the zone since the sweep, and BTC and ETH printed lower lows in the same candles rather than holding. A sweep without a closed reclaim is not a trigger, so nothing was placed. ETH is still inside its zone without a closed reclaim. The BTC long is open and under its entry; its stop and both take-profits (the half and the runner) rest on the server. No calendar release in the window. The Select is flat.",
    "action": "none (hold BTC; SOL swept its low with no closed reclaim, ETH has no closed reclaim)",
    "at": "2026-11-13T18:29-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4946.99,
+   "balance": 4950.35,
+   "upnl": -3.36,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "ok",
+   "note": "Mini pulse: listener running, BTC long held with three exits resting, SOL and ETH no closed reclaim, no order.",
+   "action": "pulse",
+   "at": "2026-11-13T19:01-05:00"
   }
  ],
  "ledger": [
