@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-13T19:46-05:00",
+ "generated": "2026-11-13T20:04-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,16 +65,16 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4946.45,
-   "balance": 4950.35,
-   "upnl": -3.9,
+   "equity": 4946.08,
+   "balance": 4950.34,
+   "upnl": -4.26,
    "open_positions": 1,
    "working_orders": 3,
-   "dll_room": 150.25,
-   "mdd_room": 196.45,
+   "dll_room": 149.89,
+   "mdd_room": 196.08,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 549.65,
+   "remaining_profit": 549.66,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "Goal: grind base hits to the $5,500 target without ever threatening the $4,750 floor.",
-   "asof": "2026-11-13T19:46-05:00"
+   "asof": "2026-11-13T20:04-05:00"
   },
   {
    "key": "select1k",
@@ -114,7 +114,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-13T19:46-05:00"
+   "asof": "2026-11-13T20:04-05:00"
   }
  ],
  "positions": [],
@@ -1686,6 +1686,18 @@
    "note": "Hourly pass. SOL printed the shape the card asks for while no full pass was running (a sweep of its low, then two 15-minute closes back above its zone, with BTC and ETH holding), and then gave it back: this pass found price inside the zone again, waited for the candle to close, and it closed back inside the zone and under the swept low. A reclaim that does not hold on the close is not an entry, so nothing was placed. SOL stays armed for a fresh closed reclaim; ETH is inside its zone without one. The BTC long is open and under its entry; its stop and both take-profits (the half and the runner) rest on the server. Other venues read flat. No calendar release in the window. The Select is flat.",
    "action": "none (hold BTC; SOL reclaim closed, then failed on the next close; ETH has no closed reclaim)",
    "at": "2026-11-13T19:47-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4946.08,
+   "balance": 4950.34,
+   "upnl": -4.26,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "ok",
+   "note": "Urgent wake: SOL traded back inside its armed zone. Since the last pass two more 15-minute candles have closed inside the zone and under the swept low, and the forming one sits at the bottom of the zone, so the earlier reclaim stays given back and there is no closed candle back above the zone to act on. The touch alone is not an entry: nothing was placed. SOL stays armed for a fresh closed reclaim; ETH is inside its zone without one. The BTC long is open and under its entry; its stop and both take-profits (the half and the runner) rest on the server. No calendar release in the window. The Select is flat.",
+   "action": "none (hold BTC; SOL inside its zone with no closed reclaim; ETH has no closed reclaim)",
+   "at": "2026-11-13T20:04-05:00"
   }
  ],
  "ledger": [
