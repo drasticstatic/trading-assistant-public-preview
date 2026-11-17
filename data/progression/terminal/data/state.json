@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-17T10:42-05:00",
+ "generated": "2026-11-17T11:12-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -63,7 +63,7 @@
    "path": "Elite · 3% DLL · 5% static · 10% target",
    "role": "Christopher trades it; Fortuna joins at very small size (from Oct 25)",
    "trader": "Christopher + Fortuna",
-   "status": "active",
+   "status": "flat",
    "start": 5000,
    "equity": 4945.92,
    "balance": 4945.92,
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "hourly: Elite and Select flat, no working orders, nothing armed; all feeds bearish on 1H/4H; quiet",
-   "asof": "2026-11-17T10:42-05:00",
+   "asof": "2026-11-17T11:12-05:00",
    "at": "2026-11-17T06:18:00-05:00",
    "daily_loss_room": 150,
    "max_drawdown_room": 195.92,
@@ -101,7 +101,7 @@
    "path": "Select · 3% DLL · 3% static · 9% target",
    "role": "Copy follower of the Elite 5K at 0.6× (never traded directly)",
    "trader": "Follower",
-   "status": "active",
+   "status": "flat",
    "start": 1000,
    "equity": 996.19,
    "balance": 996.19,
@@ -119,7 +119,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "Prize account from MFP. The 0.6× multiplier aligns its 3% floor with the Elite's 5%.",
-   "asof": "2026-11-17T10:42-05:00",
+   "asof": "2026-11-17T11:12-05:00",
    "at": "2026-11-17T06:18:00-05:00",
    "daily_loss_room": 30,
    "max_drawdown_room": 26.19,
@@ -3771,6 +3771,18 @@
    "note": "Mini pulse: flat, no orders, nothing armed; listener running; quiet",
    "action": "pulse",
    "at": "2026-11-17T10:42-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4945.92,
+   "balance": 4945.92,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "flat",
+   "note": "hourly: Elite and Select flat, no working orders, nothing armed; 1h moves across BTC, ETH, SOL, Nasdaq and S&P woke the listener; indexes broke below their PDLs on a 4x-ATR hour, BTC swept its PDL and ETH sits on its PDL while SOL holds (bullish SMT vs SOL); no reclaim, no setup, quiet",
+   "action": "none",
+   "at": "2026-11-17T11:13-05:00"
   }
  ],
  "ledger": [
