@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-28T13:02-05:00",
+ "generated": "2026-11-28T13:32-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,11 +65,11 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4950.26,
-   "balance": 4950.26,
-   "upnl": 0,
-   "open_positions": 0,
-   "working_orders": 0,
+   "equity": 4949.2,
+   "balance": 4949.78,
+   "upnl": -0.57,
+   "open_positions": 1,
+   "working_orders": 3,
    "dll_room": 150,
    "mdd_room": 195.92,
    "mdd_floor": 4750,
@@ -86,10 +86,10 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "flat; one setup armed, none triggered",
-   "asof": "2026-11-28T13:02-05:00",
-   "at": "2026-11-28T13:00-05:00",
-   "daily_loss_room": 150,
-   "max_drawdown_room": 200.26,
+   "asof": "2026-11-28T13:32-05:00",
+   "at": "2026-11-28T13:33-05:00",
+   "daily_loss_room": 148.94,
+   "max_drawdown_room": 199.2,
    "account": "elite5k",
    "action": "none",
    "dd_room": 195.92,
@@ -105,10 +105,10 @@
    "trader": "Follower",
    "status": "active",
    "start": 1000,
-   "equity": 996.14,
-   "balance": 996.14,
-   "upnl": 0,
-   "open_positions": 0,
+   "equity": 996.01,
+   "balance": 996.08,
+   "upnl": -0.07,
+   "open_positions": 1,
    "working_orders": 0,
    "dll_room": 30,
    "mdd_room": 26.19,
@@ -121,17 +121,32 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "flat; copy follower, not traded directly",
-   "asof": "2026-11-28T13:02-05:00",
-   "at": "2026-11-28T13:00-05:00",
-   "daily_loss_room": 30,
-   "max_drawdown_room": 26.14,
+   "asof": "2026-11-28T13:32-05:00",
+   "at": "2026-11-28T13:33-05:00",
+   "daily_loss_room": 29.87,
+   "max_drawdown_room": 26.01,
    "account": "select1k",
    "dd_room": 26.19,
    "action": "none",
    "stage": "evaluation"
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "owner": "Fortuna",
+   "venue": "MyFundedPerps",
+   "account": "elite5k",
+   "symbol": "SOL",
+   "side": "long",
+   "size": 22.91,
+   "entry": 70.36,
+   "stop": 69.85,
+   "tp": 71.3,
+   "liq": 58.3988,
+   "r_unit": 0.51,
+   "asof": "2026-11-28T13:31-05:00"
+  }
+ ],
  "watchlist": [
   {
    "market": "BTC",
@@ -10160,6 +10175,18 @@
    "note": "Hourly: flat. SOL short setup voided (price reached its void level before a trigger); SOL long armed on a prior-day-low reclaim, waits for a retest. BTC and ETH: no sweeps, 1H and 4H bear.",
    "action": "retired SOL-pdh-reject-4; armed SOL-pdl-reclaim-4",
    "at": "2026-11-28T13:00-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4949.2,
+   "balance": 4949.78,
+   "upnl": -0.57,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "in a trade",
+   "note": "Urgent pass on a SOL zone wake: after the sweep of the prior-day low, a 15m candle retested the zone and closed back above it, the other two majors both held their own prior-day lows, the hedge sweep was full and the refuter answered no rule breach, so the desk took the SOL long at 0.24% risk. The stop is resting and the take-profit is split (half at 1R, half at the final). The Select followed through the copier. Tickler not refilled on an urgent pass.",
+   "action": "opened SOL long (B grade, 0.24% risk); split the take-profit",
+   "at": "2026-11-28T13:33-05:00"
   }
  ],
  "ledger": [
@@ -10645,5 +10672,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 1
+ "armed_count": 0
 }
