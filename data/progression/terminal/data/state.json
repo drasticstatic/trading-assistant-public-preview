@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-29T18:15-05:00",
+ "generated": "2026-11-29T18:33-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -85,9 +85,9 @@
     "lead_floor": "Lead notional ≥ $84 so the Select copy clears MFP's $10 minimum"
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
-   "note": "ETH short open, stop and split take-profit resting",
-   "asof": "2026-11-29T18:15-05:00",
-   "at": "2026-11-29T18:17-05:00",
+   "note": "flat, no working orders",
+   "asof": "2026-11-29T18:33-05:00",
+   "at": "2026-11-29T18:36-05:00",
    "daily_loss_room": 138.18,
    "max_drawdown_room": 187.16,
    "account": "elite5k",
@@ -121,8 +121,8 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "copy of the Elite ETH short, stop and two take-profits resting",
-   "asof": "2026-11-29T18:15-05:00",
-   "at": "2026-11-29T18:17-05:00",
+   "asof": "2026-11-29T18:33-05:00",
+   "at": "2026-11-29T18:36-05:00",
    "daily_loss_room": 28.63,
    "max_drawdown_room": 24.61,
    "account": "select1k",
@@ -10712,6 +10712,18 @@
    "note": "Urgent pass on an ETH zone wake. One 15m candle had swept the prior-day low and closed back above it, but the next candle was already slipping back under it when the desk read the tape, so the desk waited for that candle to close and placed nothing. It closed well lower, through the setup's invalidation, and SOL closed under its own prior-day low in the same candle while BTC wicked through its own. The ETH long is retired, not taken; waiting for the close avoided a full loss. Flat, no working orders, nothing armed. Tickler not refilled on an urgent pass; the hourly pass looks next.",
    "action": "retired the ETH long (invalidated before entry); no order placed",
    "at": "2026-11-29T18:17-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4937.16,
+   "balance": 4937.16,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "flat",
+   "note": "Urgent pass on three late listener lines for the ETH long that the previous pass had already retired before entry: nothing new to judge. Flat on both accounts, no working orders, nothing armed, no release near. ETH has since closed back above its prior-day low while BTC and SOL sit above theirs; the tickler is not refilled on an urgent pass, so the hourly pass reads that shape next.",
+   "action": "none",
+   "at": "2026-11-29T18:36-05:00"
   }
  ],
  "ledger": [
