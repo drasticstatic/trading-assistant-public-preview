@@ -34,6 +34,16 @@ Some rules count a trade only if it made money. A losing day or a breakeven day 
 | **Lucid** | One trade with **≥ $1 net P&L** in 30 days | A scratch that pays fees doesn't count. |
 | Every other firm above | Any executed trade | Size and result don't matter. |
 
+## Time limits to pass an evaluation
+
+Some evaluations have a deadline to pass, on top of any inactivity rule. This isn't an inactivity clock, but it ends an
+account's road to funding just as surely:
+
+| Firm | Account | Window | If missed |
+|---|---|---|---|
+| **TopOne** | Elite ACCESS evaluation (one-time $39 entry, no monthly fee) | **30 days** to reach the 6% target | The account can never be funded. It stays visible on the dashboard, which looks like it's still alive. ([`topone-rules.md`](./TopOneFutures/topone-rules.md) § Elite ACCESS; confirmed by TopOne's support agent to Christopher, Nov 30, 2026) |
+| TopOne | Elite, Elite DAILY | no set limit | — |
+
 Payout rules aren't activity rules. TopOne's five profitable days of $250 or more before a payout, for example,
 decide when you can get paid, not whether the account stays open. They live in each firm's rules file.
 
