@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-30T09:39-05:00",
+ "generated": "2026-11-30T10:04-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,11 +65,11 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4937.16,
-   "balance": 4937.16,
-   "upnl": 0,
-   "open_positions": 0,
-   "working_orders": 0,
+   "equity": 4937.73,
+   "balance": 4936.86,
+   "upnl": 0.87,
+   "open_positions": 1,
+   "working_orders": 3,
    "dll_room": 150,
    "mdd_room": 187.16,
    "mdd_floor": 4750,
@@ -86,10 +86,10 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "flat, two longs armed",
-   "asof": "2026-11-30T09:39-05:00",
-   "at": "2026-11-30T09:38-05:00",
-   "daily_loss_room": 150,
-   "max_drawdown_room": 187.16,
+   "asof": "2026-11-30T10:04-05:00",
+   "at": "2026-11-30T10:05-05:00",
+   "daily_loss_room": 150.57,
+   "max_drawdown_room": 187.73,
    "account": "elite5k",
    "action": "none",
    "dd_room": 201.77,
@@ -106,9 +106,9 @@
    "status": "active",
    "start": 1000,
    "equity": 994.61,
-   "balance": 994.61,
-   "upnl": 0,
-   "open_positions": 0,
+   "balance": 994.57,
+   "upnl": 0.04,
+   "open_positions": 1,
    "working_orders": 0,
    "dll_room": 30,
    "mdd_room": 24.61,
@@ -121,9 +121,9 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "flat, follows the Elite at 0.6x",
-   "asof": "2026-11-30T09:39-05:00",
-   "at": "2026-11-30T09:38-05:00",
-   "daily_loss_room": 30,
+   "asof": "2026-11-30T10:04-05:00",
+   "at": "2026-11-30T10:05-05:00",
+   "daily_loss_room": 30.01,
    "max_drawdown_room": 24.61,
    "account": "select1k",
    "dd_room": 26.32,
@@ -131,7 +131,22 @@
    "stage": "evaluation"
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "owner": "Fortuna",
+   "venue": "MyFundedPerps",
+   "account": "elite5k",
+   "symbol": "ETH",
+   "side": "long",
+   "size": 0.599,
+   "entry": 1637.82,
+   "stop": 1617.0,
+   "tp": 1679.0,
+   "liq": 1173.7683,
+   "r_unit": 20.82,
+   "asof": "2026-11-30T10:04-05:00"
+  }
+ ],
  "watchlist": [
   {
    "market": "BTC",
@@ -10976,6 +10991,18 @@
    "note": "Urgent 09:38: flat. ETH closed a 15m candle back above its armed zone, then jumped away at the cash open before the pass could act; the desk does not chase a setup out of its band, so no entry. Two longs still armed, no void, no calendar release today.",
    "action": "none",
    "at": "2026-11-30T09:38-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4937.73,
+   "balance": 4936.86,
+   "upnl": 0.87,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "in a trade",
+   "note": "Urgent pass on an ETH zone wake. Price was falling through the zone when the pass began, so the desk waited for the 15m candle to close: ETH wicked under its reclaimed prior-day low and closed back above it, inside its entry band, and the hour closed above the level too. BTC and SOL both closed above their own prior-day lows, which is the second reason this counter-trend long needs. The hedge sweep was full and the refuter answered no rule breach, so the desk took the ETH long at 0.25% risk. The stop is resting and the take-profit is split (half at 1R, half at the final). The Select followed through the copier. The SOL twin was retired, not left armed alongside (correlated). The risk to this trade, named by the refuter: BTC's lows are stepping down under its level even though each candle closed back above it, and the 1H and 4H trends are down. Tickler not refilled on an urgent pass.",
+   "action": "opened ETH long (B grade, 0.25% risk); split the take-profit; retired the SOL twin",
+   "at": "2026-11-30T10:05-05:00"
   }
  ],
  "ledger": [
@@ -11461,5 +11488,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 2
+ "armed_count": 0
 }
