@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-11-30T10:04-05:00",
+ "generated": "2026-11-30T10:22-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,16 +65,16 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4937.73,
+   "equity": 4938.08,
    "balance": 4936.86,
-   "upnl": 0.87,
+   "upnl": 1.22,
    "open_positions": 1,
    "working_orders": 3,
    "dll_room": 150,
    "mdd_room": 187.16,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 562.84,
+   "remaining_profit": 563.14,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -85,11 +85,11 @@
     "lead_floor": "Lead notional ≥ $84 so the Select copy clears MFP's $10 minimum"
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
-   "note": "flat, two longs armed",
-   "asof": "2026-11-30T10:04-05:00",
+   "note": "in an ETH long, stop and split take-profit resting",
+   "asof": "2026-11-30T10:22-05:00",
    "at": "2026-11-30T10:05-05:00",
-   "daily_loss_room": 150.57,
-   "max_drawdown_room": 187.73,
+   "daily_loss_room": 150.92,
+   "max_drawdown_room": 188.08,
    "account": "elite5k",
    "action": "none",
    "dd_room": 201.77,
@@ -105,26 +105,26 @@
    "trader": "Follower",
    "status": "active",
    "start": 1000,
-   "equity": 994.61,
+   "equity": 994.67,
    "balance": 994.57,
-   "upnl": 0.04,
+   "upnl": 0.1,
    "open_positions": 1,
    "working_orders": 0,
    "dll_room": 30,
    "mdd_room": 24.61,
    "mdd_floor": 970,
    "target_equity": 1090,
-   "remaining_profit": 95.39,
+   "remaining_profit": 95.43,
    "firm_limits": "3% daily loss, 3% static max drawdown (floor $970), 9% profit target ($1,090).",
    "self_limits": {
     "risk": "Inherits 0.6× of every Elite trade (≈ $7.50 per Elite base hit)"
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
-   "note": "flat, follows the Elite at 0.6x",
-   "asof": "2026-11-30T10:04-05:00",
+   "note": "holds the copy of the Elite ETH long at 0.6x",
+   "asof": "2026-11-30T10:22-05:00",
    "at": "2026-11-30T10:05-05:00",
-   "daily_loss_room": 30.01,
-   "max_drawdown_room": 24.61,
+   "daily_loss_room": 30.06,
+   "max_drawdown_room": 24.67,
    "account": "select1k",
    "dd_room": 26.32,
    "action": "none",
@@ -144,7 +144,7 @@
    "tp": 1679.0,
    "liq": 1173.7683,
    "r_unit": 20.82,
-   "asof": "2026-11-30T10:04-05:00"
+   "asof": "2026-11-30T10:21-05:00"
   }
  ],
  "watchlist": [
@@ -11003,6 +11003,18 @@
    "note": "Urgent pass on an ETH zone wake. Price was falling through the zone when the pass began, so the desk waited for the 15m candle to close: ETH wicked under its reclaimed prior-day low and closed back above it, inside its entry band, and the hour closed above the level too. BTC and SOL both closed above their own prior-day lows, which is the second reason this counter-trend long needs. The hedge sweep was full and the refuter answered no rule breach, so the desk took the ETH long at 0.25% risk. The stop is resting and the take-profit is split (half at 1R, half at the final). The Select followed through the copier. The SOL twin was retired, not left armed alongside (correlated). The risk to this trade, named by the refuter: BTC's lows are stepping down under its level even though each candle closed back above it, and the 1H and 4H trends are down. Tickler not refilled on an urgent pass.",
    "action": "opened ETH long (B grade, 0.25% risk); split the take-profit; retired the SOL twin",
    "at": "2026-11-30T10:05-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4938.08,
+   "balance": 4936.86,
+   "upnl": 1.22,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "in a trade",
+   "note": "Urgent pass on two ETH zone wakes that were written before the fill, so there was nothing new to judge. The ETH long is open and a little green. Its stop is resting for the full size and the take-profit is split in two resting halves (half at 1R, half at the final target). The Select holds its copy through the copier. No stop moved, no order placed, nothing armed or retired. The urgent pass skipped the tickler; the next hourly pass looks at BTC and SOL.",
+   "action": "hold",
+   "at": "2026-11-30T10:24-05:00"
   }
  ],
  "ledger": [
