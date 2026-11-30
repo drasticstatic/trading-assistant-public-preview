@@ -58,3 +58,10 @@
 - Compact tables: set Table Row Height to Compact in Settings › Preferences to fit more rows on screen in every table.
 - Sidebar sections fold, and a folded section is one icon on the rail.
 - Assorted stability and UX polish across the app.
+
+v3.1.3
+ @kimkong88 12dab3a
+What's new in Tradecopia 3.1.3
+
+• Fixed: on some Macs, 3.1.2 opened to a black window. It now opens normally on macOS 12 Monterey and later. If you are stuck on the black window, download this version and install it over the old one.
+• Tradecopia for Mac needs macOS 12 Monterey or later.
