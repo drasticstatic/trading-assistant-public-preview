@@ -19,11 +19,23 @@ unless Christopher says so for that account, and when he does, it is the smalles
 | **MyFundedPerps** | Evaluation | One executed trade (an order that doesn't fill doesn't count) | 30 calendar days | Failed | [`MyFundedPerps/myfundedperps-rules.md`](./MyFundedPerps/myfundedperps-rules.md) § Inactivity rules |
 | **MyFundedPerps** | Funded | One executed trade | **7 calendar days** | Closed | same |
 | **TakeProfitTrader** | Test (eval) | No inactivity rule found. The subscription renews every 30 days and progress carries over. | — | — | [`TakeProfitTrader/tpt-rules.md`](./TakeProfitTrader/tpt-rules.md). **PRO: not checked yet** (PRO Account Rules PDF) |
-| **Legends Trading** | — | **Not in our notes. Check the firm's own page.** | ? | ? | [`LegendsTrading/legends-rules.md`](./LegendsTrading/legends-rules.md) has no inactivity rule |
-| **IQ Capital** | — | **Not in our notes. Check the firm's own page.** | ? | ? | [`IQ Capital/iq-capital-rules.md`](./IQ%20Capital/iq-capital-rules.md) has no inactivity rule |
+| **IQ Capital** | Every account | At least one trade (an open position also counts, per a rule-change tracker) | **8 calendar days** | Account ends | the firm's own [General Rules](https://www.iqcapital.io/general-rules) and [Terms of Use](https://www.iqcapital.io/terms-of-use) §09, read Nov 30, 2026 (changed Oct 25, 2026) |
+| **Legends Trading** | Evaluation and Master | At least one trade | **Unconfirmed:** 30 consecutive days (TradeCopia's firm page), or 20 trading days / 30 calendar days, whichever comes first (a review site). Count the stricter **20 trading days.** | Deactivated or closed | Not found on the firm's own site (a third party says the same). Ask Legends support to confirm. |
 
-The three gaps (TPT PRO, Legends, IQ Capital) get filled from each firm's live help page, never from memory or a
-summary.
+TPT PRO is still to be checked from its PDF, and Legends from the firm itself.
+
+## Rules that need money, not just a trade
+
+Some rules count a trade only if it made money. A losing day or a breakeven day does nothing for them:
+
+| Firm | What counts | Note |
+|---|---|---|
+| **Apex** (PA, funded) | **2 separate days, each closing ≥ $50 net profit,** in every rolling 30 days | A busy month of small losses still closes the account. Evaluations: no such rule in our notes. |
+| **Lucid** | One trade with **≥ $1 net P&L** in 30 days | A scratch that pays fees doesn't count. |
+| Every other firm above | Any executed trade | Size and result don't matter. |
+
+Payout rules aren't activity rules. TopOne's five profitable days of $250 or more before a payout, for example,
+decide when you can get paid, not whether the account stays open. They live in each firm's rules file.
 
 ## How to count
 
