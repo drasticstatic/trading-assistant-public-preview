@@ -28,7 +28,8 @@
       --radius-lg: 16px;
       --radius-md: 10px;
     }
-    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h, 68px) + 12px); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -80,6 +81,8 @@
       white-space: nowrap; text-decoration: none;
     }
     .nav-section-link:hover { border-color: var(--gold); color: var(--text); }
+    .nav-links { display: contents; }   /* desktop: the links stay ordinary items of the nav row */
+    .header-badge.dated:hover { border-color: rgba(245,181,68,.45); color: var(--text); }
 
     /* ── HEADER ── */
     .header {
@@ -254,6 +257,193 @@
     .cpa-q { font-weight: 700; color: var(--gold); margin-bottom: .2rem; }
     .cpa-detail { color: var(--muted); font-size: .78rem; }
 
+    /* ── NAMED STYLES (formerly inline style= attributes; same values, one place) ── */
+    .muted { color: var(--muted); }
+    .cyan  { color: var(--cyan); }
+    .red   { color: var(--red); }
+    .green { color: var(--green); }
+    .hi    { color: var(--text); }
+    .b     { font-weight: 700; }
+    .fine  { color: var(--muted); font-size: .72rem; }
+    .panel-title.gold { color: var(--gold); }
+    .panel.note { font-size: .78rem; }
+    .lede { font-size: .83rem; color: var(--muted); margin-bottom: .8rem; }
+    /* 1099 mini tiles */
+    .mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .6rem; margin-bottom: 1rem; }
+    .mini { padding: .5rem .75rem; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 8px; }
+    .mini.neg { background: rgba(248,113,113,0.07); border-color: rgba(248,113,113,.2); }
+    .mini.pos { background: rgba(74,222,128,0.06); border-color: rgba(74,222,128,.2); }
+    .mini-label { font-size: .68rem; text-transform: uppercase; color: var(--muted); margin-bottom: .2rem; }
+    .mini-val { font-weight: 700; }
+    .mini-sub { font-size: .71rem; color: var(--muted); }
+    tr.foot-row { border-top: 1px solid var(--border); }
+    .foot-label { text-align: right; font-size: .75rem; color: var(--muted); font-weight: 700; }
+    .more-row { text-align: right; font-size: .75rem; color: var(--muted); padding-top: .6rem; }
+    .callout {
+      margin-top: .65rem; font-size: .76rem; color: var(--muted); padding: .5rem .7rem;
+      background: rgba(251,191,36,0.05); border: 1px solid rgba(251,191,36,.15); border-radius: 6px;
+    }
+    .callout + .callout { margin-top: .5rem; }
+    /* harvest tiles */
+    .h-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .6rem; margin-bottom: 1rem; }
+    .h-card { padding: .6rem .8rem; border: 1px solid; border-radius: 8px; }
+    .h-card.neg { background: rgba(248,113,113,0.07); border-color: rgba(248,113,113,.2); }
+    .h-card.caution { background: rgba(251,191,36,0.06); border-color: rgba(251,191,36,.2); }
+    .h-card.pos { background: rgba(74,222,128,0.05); border-color: rgba(74,222,128,.15); }
+    .h-label { font-size: .7rem; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: .2rem; }
+    .h-big { font-size: 1.4rem; font-weight: 800; color: var(--red); }
+    .h-val { font-size: .85rem; font-weight: 700; }
+    .h-sub { font-size: .72rem; color: var(--muted); }
+    .harvest-total .mono { font-size: 1rem; }
+    .harvest-total + .harvest-total { margin-top: .4rem; border-color: rgba(248,113,113,.4); }
+    .rules { list-style: none; padding: 0; font-size: .82rem; color: var(--muted); }
+    .rules li { padding: .3rem 0; border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .rules li:last-child { border-bottom: none; }
+    .doc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1rem; }
+    .dl-intro { font-size: .8rem; color: var(--muted); margin-bottom: 1rem; }
+    .plan { padding-left: 1.2rem; font-size: .83rem; line-height: 2; }
+    code { overflow-wrap: anywhere; }
+
+    /* ── FOCUS + SCREEN-READER TEXT ── */
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+
+    /* ── SECTION RAIL: active link + eight-segment progress strip in the sticky nav ── */
+    .nav-section-link.is-active {
+      border-color: rgba(251,191,36,.45); color: var(--text); background: rgba(251,191,36,.08);
+    }
+    .nav-progress {
+      position: absolute; left: 0; right: 0; bottom: -1px; height: 2px;
+      display: flex; gap: 2px; pointer-events: none;
+    }
+    .nav-progress i { flex: 1; background: rgba(255,255,255,0.06); overflow: hidden; }
+    .nav-progress i::after {
+      content: ""; display: block; height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--pink));
+      transform: scaleX(var(--p, 0)); transform-origin: left;
+    }
+    .nav-progress i.is-done::after { background: var(--green); }
+
+    /* ── INCOMING TRANSMISSION (teaser for the Tax Cockpit) ──
+       The cockpit's lamps and plum panel, bridged into this page's palette. */
+    .xmit { --plum: #15112a; --amber: #f5b544; --coral: #ff7b6e; --phosphor: #6fe0c4;
+      max-width: 1100px; margin: 1.6rem auto 0; padding: 0 1.5rem; }
+    .xmit-inner {
+      position: relative; overflow: hidden;
+      display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1.1rem;
+      padding: 1rem 1.25rem;
+      background:
+        linear-gradient(115deg, rgba(21,17,42,.95) 0%, rgba(14,20,34,.92) 55%, rgba(8,12,24,.9) 100%);
+      border: 1px solid rgba(245,181,68,.32); border-radius: var(--radius-lg);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 0 28px rgba(245,181,68,.07);
+    }
+    .xmit-inner::after {      /* a slow scan line, the "transmission" coming in */
+      content: ""; position: absolute; top: 0; bottom: 0; width: 30%; left: -30%;
+      background: linear-gradient(90deg, transparent, rgba(111,224,196,.07), transparent);
+      animation: xmitScan 7s linear infinite; pointer-events: none;
+    }
+    @keyframes xmitScan { to { transform: translateX(440%); } }
+    .xmit-gauge { width: 84px; height: 84px; display: block; }
+    .g-face { fill: var(--plum); stroke: rgba(255,255,255,.12); stroke-width: 1.5; }
+    .g-band { fill: none; stroke: var(--phosphor); stroke-width: 4; stroke-linecap: round; opacity: .75; }
+    .g-band.caution { stroke: var(--amber); opacity: .85; }
+    .g-band.alarm { stroke: var(--coral); opacity: .9; }
+    .g-tick { stroke: rgba(220,230,244,.55); stroke-width: 1.6; stroke-linecap: round; }
+    .g-needle { transform-box: view-box; transform-origin: 60px 60px;
+      animation: needleSweep 5.5s cubic-bezier(.45,.05,.35,1) infinite; }
+    .g-needle line { stroke: var(--amber); stroke-width: 2.6; stroke-linecap: round; }
+    .g-hub { fill: #0e1422; stroke: var(--amber); stroke-width: 2; }
+    .g-label { fill: rgba(220,230,244,.6); font: 700 9px/1 "Saira Condensed", "Arial Narrow", sans-serif; letter-spacing: .12em; text-anchor: middle; }
+    @keyframes needleSweep {
+      0%   { transform: rotate(-112deg); }
+      38%  { transform: rotate(64deg); }
+      46%  { transform: rotate(52deg); }
+      54%  { transform: rotate(58deg); }
+      82%  { transform: rotate(-30deg); }
+      100% { transform: rotate(-112deg); }
+    }
+    .xmit-placard {
+      display: flex; align-items: center; gap: .5rem; flex-wrap: wrap;
+      font-family: "Saira Condensed", "Arial Narrow", sans-serif; font-stretch: condensed;
+      font-size: .7rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase;
+      color: var(--amber); margin-bottom: .3rem;
+    }
+    .xmit-lamp {
+      width: .55rem; height: .55rem; border-radius: 50%; flex-shrink: 0;
+      background: var(--amber); box-shadow: 0 0 8px var(--amber);
+      animation: lampBlink 1.6s steps(1, end) infinite;
+    }
+    @keyframes lampBlink { 50% { opacity: .25; box-shadow: none; } }
+    .xmit-freq { color: var(--muted); letter-spacing: .14em; font-weight: 700; }
+    .xmit-title { font-size: 1.02rem; font-weight: 800; color: #fff; letter-spacing: -.01em; line-height: 1.3; margin-bottom: .25rem; }
+    .xmit-copy { font-size: .83rem; color: var(--muted); margin-bottom: .7rem; max-width: 62ch; }
+    .xmit-links { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .xmit-btn {
+      display: inline-flex; align-items: center; gap: .35rem;
+      padding: .3rem .85rem; border-radius: 999px; font-size: .78rem; font-weight: 700;
+      border: 1px solid rgba(111,224,196,.35); color: var(--phosphor); background: rgba(111,224,196,.06);
+      transition: background .15s, border-color .15s, color .15s;
+    }
+    .xmit-btn:hover { background: rgba(111,224,196,.14); border-color: rgba(111,224,196,.6); color: #fff; }
+    .xmit-btn.primary { border-color: rgba(245,181,68,.5); color: var(--amber); background: rgba(245,181,68,.08); }
+    .xmit-btn.primary:hover { background: rgba(245,181,68,.16); border-color: var(--amber); color: #fff; }
+    @media (max-width: 640px) {
+      .xmit { padding: 0 1rem; margin-top: 1.2rem; }
+      .xmit-inner { gap: .8rem; padding: .9rem 1rem; align-items: start; }
+      .xmit-gauge { width: 58px; height: 58px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .g-needle { animation: none; transform: rotate(40deg); }
+      .xmit-lamp { animation: none; }
+      .xmit-inner::after { animation: none; display: none; }
+    }
+
+    /* ── TICK CARDS (Document Checklist, CPA Questions): the reader's own ticks, this browser only ── */
+    .tick-meter {
+      display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem;
+      margin: -.4rem 0 .9rem; font-size: .74rem; color: var(--muted);
+    }
+    .tick-meter-count { color: var(--text); font-weight: 700; }
+    .tick-meter-bar { flex: 0 1 140px; height: 4px; border-radius: 999px; background: rgba(255,255,255,.07); overflow: hidden; }
+    .tick-meter-bar span { display: block; height: 100%; background: var(--green); transform: scaleX(var(--p, 0)); transform-origin: left; transition: transform .25s; }
+    .tick-clear {
+      font: inherit; font-size: .72rem; color: var(--muted); background: none; cursor: pointer;
+      border: 1px solid var(--border); border-radius: 999px; padding: .1rem .6rem;
+    }
+    .tick-clear:hover { color: var(--text); border-color: var(--gold); }
+    .tick-clear[disabled] { opacity: .45; cursor: default; }
+    .tickable { cursor: pointer; transition: background .15s, border-color .15s; }
+    .checklist li.tickable { margin: 0 -.5rem; padding-left: .5rem; padding-right: .25rem; border-radius: 8px; }
+    .checklist li.tickable:hover { background: rgba(255,255,255,0.025); }
+    .cpa-item.tickable { display: grid; grid-template-columns: 1fr auto; column-gap: .6rem; }
+    .cpa-item.tickable > .cpa-q, .cpa-item.tickable > .cpa-detail { grid-column: 1; }
+    .cpa-item.tickable > .tick { grid-column: 2; grid-row: 1 / span 2; }
+    .tick { position: relative; flex-shrink: 0; display: inline-flex; padding: .2rem; margin: -.2rem -.1rem 0 0; cursor: pointer; }
+    .tick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+    .tick-box {
+      width: 1.35rem; height: 1.35rem; border-radius: 50%; display: grid; place-items: center;
+      border: 1.5px solid rgba(255,255,255,.28); background: rgba(255,255,255,.03);
+      transition: background .15s, border-color .15s;
+    }
+    .tick-box::after {
+      content: ""; width: .38rem; height: .7rem; margin-top: -.12rem;
+      border: solid #08140e; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) scale(0);
+      transition: transform .15s;
+    }
+    .tick input:checked + .tick-box { background: var(--green); border-color: var(--green); }
+    .tick input:checked + .tick-box::after { transform: rotate(45deg) scale(1); }
+    .tick input:focus-visible + .tick-box { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .tickable:hover .tick-box { border-color: rgba(74,222,128,.6); }
+    .checklist li.is-ticked .check-label { color: var(--muted); }
+    .cpa-item.is-ticked { background: rgba(74,222,128,0.05); border-color: rgba(74,222,128,.3); }
+    .cpa-item.is-ticked .cpa-q { color: var(--green); }
+    @media (prefers-reduced-motion: reduce) {
+      .tick-box, .tick-box::after, .tick-meter-bar span { transition: none; }
+    }
+
     footer {
       max-width: 1180px; margin: 2rem auto; padding: 1.2rem 1.5rem;
       border: 1px solid var(--border); border-radius: 16px; background: var(--surface);
@@ -268,6 +458,19 @@
       .header { padding: 2rem 1rem 1.5rem; }
       .content { padding: 1.5rem 1rem 4rem; }
       .nav { padding: .5rem 1rem; }
+      /* phones: the sticky nav keeps to a few lines; its two link rows swipe sideways */
+      .nav-links, .nav-section-row {
+        display: flex; flex-wrap: nowrap; gap: .3rem; flex-basis: 100%; width: 100%;
+        overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+        -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+                mask-image: linear-gradient(90deg, #000 88%, transparent);
+      }
+      .nav-links::-webkit-scrollbar, .nav-section-row::-webkit-scrollbar { display: none; }
+      .nav-links { order: 2; padding-bottom: .1rem; }
+      .nav-section-row { order: 4; justify-content: flex-start; }
+      .nav-space { display: none; }
+      .nav-status { order: 1; flex: 1; min-width: 0; text-align: right; font-size: .68rem; line-height: 1.35; }
+      .nav-tag, .nav-section-link { flex-shrink: 0; white-space: nowrap; }
     }
     /* ── Ambient background — same bounded-breathing pattern used across
        the rest of the site, extended here so it's continuous. ── */
@@ -298,6 +501,7 @@
 
   <nav class="nav">
     <span class="nav-brand">💰 Tax Tracker</span>
+    <div class="nav-links">
     <a class="nav-tag" href="../../index.html">🏠 Home</a>
     <a class="nav-tag" href="../progression/portfolio.html">📊 Portfolio</a>
     <a class="nav-tag" href="../progression/resources.html">📚 Resources</a>
@@ -308,6 +512,7 @@
     <a class="nav-tag" href="../../setup/copy-trading.html">🔁 Copy Trading</a>
     <a class="nav-tag" href="../../setup/community.html">🙏 Community</a>
     <a class="nav-tag" href="https://drasticstatic.github.io/tax-assistant-public-preview/">🧾 Tax Assistant &#8599;</a>
+    </div>
     <div class="nav-space"></div>
     <span class="nav-status">2024 &amp; 2025 Filed – In Progress · 2026 Not Filed – Tracking</span>
     <div class="nav-section-row">
@@ -320,6 +525,7 @@
       <a class="nav-section-link" href="#downloads">Downloads</a>
       <a class="nav-section-link" href="#next-steps">Action Plan</a>
     </div>
+    <div class="nav-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </nav>
 
   <header class="header">
@@ -331,20 +537,55 @@
         <span class="header-badge caution">2024 Filed – In Progress</span>
         <span class="header-badge caution">2025 Filed – In Progress</span>
         <span class="header-badge warn">2026 Not Filed – Tracking</span>
-        <span class="header-badge">Updated: Apr 5, 2026</span>
-        <button class="header-badge disclaimer-trigger" onclick="document.getElementById('disclaimerOverlay').classList.add('open')">⚠ Working estimates — verify before filing</button>
+        <a class="header-badge dated" href="#cockpit" title="The figures below were last updated on Apr 5, 2026. Newer tax work lives in the Tax Cockpit."><span>Figures last updated <time datetime="2026-04-05">Apr 5, 2026</time> · newer work lives in the Tax Cockpit ↓</span></a>
+        <button type="button" class="header-badge disclaimer-trigger" aria-haspopup="dialog" aria-controls="disclaimerOverlay" onclick="document.getElementById('disclaimerOverlay').classList.add('open')">⚠ Working estimates — verify before filing</button>
       </div>
     </div>
   </header>
 
   <!-- ── DISCLAIMER MODAL ── -->
   <div class="disclaimer-overlay" id="disclaimerOverlay" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="disclaimer-modal">
-      <button class="disclaimer-close" onclick="document.getElementById('disclaimerOverlay').classList.remove('open')">✕</button>
-      <h3>⚠ Working Estimates</h3>
+    <div class="disclaimer-modal" role="dialog" aria-modal="true" aria-labelledby="disclaimerTitle">
+      <button type="button" class="disclaimer-close" aria-label="Close" onclick="document.getElementById('disclaimerOverlay').classList.remove('open')">✕</button>
+      <h3 id="disclaimerTitle">⚠ Working Estimates</h3>
       <p><strong>Not evidence, not financial or tax advice.</strong> This is a personal working tool, actively built and changed as reconstruction continues. Figures shown here are unverified working estimates, not filed or professionally reviewed numbers, and should not be relied upon as final or accurate at any given moment.</p>
     </div>
   </div>
+
+  <!-- ── INCOMING TRANSMISSION: the work continues in the Tax Cockpit ── -->
+  <aside class="xmit" id="cockpit" aria-labelledby="xmitTitle">
+    <div class="xmit-inner">
+      <svg class="xmit-gauge" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <circle class="g-face" cx="60" cy="60" r="56"/>
+        <path class="g-band" d="M 21.9 82 A 44 44 0 0 1 80.7 21.2"/>
+        <path class="g-band caution" d="M 83.3 22.7 A 44 44 0 0 1 103 50.9"/>
+        <path class="g-band alarm" d="M 103.6 53.9 A 44 44 0 0 1 98.1 82"/>
+        <g class="g-ticks">
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(-120 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(-90 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(-60 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(-30 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(30 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(60 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(90 60 60)"/>
+          <line class="g-tick" x1="60" y1="7" x2="60" y2="13" transform="rotate(120 60 60)"/>
+        </g>
+        <text class="g-label" x="60" y="92">XMIT</text>
+        <g class="g-needle"><line x1="60" y1="66" x2="60" y2="22"/></g>
+        <circle class="g-hub" cx="60" cy="60" r="5"/>
+      </svg>
+      <div class="xmit-body">
+        <p class="xmit-placard"><span class="xmit-lamp" aria-hidden="true"></span>Incoming transmission <span class="xmit-freq">· Tax Cockpit</span></p>
+        <h2 class="xmit-title" id="xmitTitle">The tax journey continues in the Tax Cockpit</h2>
+        <p class="xmit-copy">The relief route, the reconstruction pipeline and a library of lessons, with sample figures to learn the method. The figures on this page stay as they were last updated, on Apr 5, 2026.</p>
+        <div class="xmit-links">
+          <a class="xmit-btn primary" href="https://drasticstatic.github.io/tax-assistant-public-preview/">Enter the Tax Cockpit &#8599;</a>
+          <a class="xmit-btn" href="https://drasticstatic.github.io/tax-assistant-public-preview/deck/reconstruction/">Trade-history reconstruction &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </aside>
 
   <main class="content">
 
@@ -410,30 +651,30 @@
               <tr>
                 <td><strong>2024</strong></td>
                 <td class="dn mono">~-$2,115</td>
-                <td class="up mono">+$26.44 <span style="color:var(--muted);font-size:.72rem;">(div $26.19 + int $0.25)</span></td>
-                <td class="dn mono">-$76.53 <span style="color:var(--muted);font-size:.72rem;">(5 sales · ST -$0.03 / LT -$76.50)</span></td>
-                <td class="mono" style="color:var(--muted)">N/A</td>
-                <td style="color:var(--gold)">⚠ TBD — staking income likely significant</td>
-                <td style="color:var(--muted)">N/A (pre-trading)</td>
+                <td class="up mono">+$26.44 <span class="fine">(div $26.19 + int $0.25)</span></td>
+                <td class="dn mono">-$76.53 <span class="fine">(5 sales · ST -$0.03 / LT -$76.50)</span></td>
+                <td class="mono muted">N/A</td>
+                <td class="gold">⚠ TBD — staking income likely significant</td>
+                <td class="muted">N/A (pre-trading)</td>
                 <td class="dn mono"><strong>~-$2,165 + TBD</strong></td>
               </tr>
               <tr>
                 <td><strong>2025</strong></td>
                 <td class="dn mono">~-$82</td>
-                <td class="up mono">+$20.11 <span style="color:var(--muted);font-size:.72rem;">(div $20.11 + $0.82 liq dist)</span></td>
-                <td class="up mono">+$23.77 <span style="color:var(--muted);font-size:.72rem;">(6 sales · all LT · $0.09 wash adj)</span></td>
+                <td class="up mono">+$20.11 <span class="fine">(div $20.11 + $0.82 liq dist)</span></td>
+                <td class="up mono">+$23.77 <span class="fine">(6 sales · all LT · $0.09 wash adj)</span></td>
                 <td class="dn mono">-$151.62</td>
-                <td style="color:var(--gold)">⚠ TBD — staking income 2021–2023 spans into history</td>
-                <td style="color:var(--muted)">N/A</td>
+                <td class="gold">⚠ TBD — staking income 2021–2023 spans into history</td>
+                <td class="muted">N/A</td>
                 <td class="dn mono"><strong>~-$190 + TBD</strong></td>
               </tr>
               <tr>
                 <td><strong>2026 YTD</strong></td>
                 <td class="dn mono">-$27.50</td>
                 <td class="up mono">+$4.93</td>
-                <td style="color:var(--muted)">N/A yet</td>
-                <td style="color:var(--muted)">None</td>
-                <td style="color:var(--muted)">N/A</td>
+                <td class="muted">N/A yet</td>
+                <td class="muted">None</td>
+                <td class="muted">N/A</td>
                 <td class="up mono">+$1,112.00</td>
                 <td class="up mono"><strong>+$1,089+ TBD</strong></td>
               </tr>
@@ -441,8 +682,8 @@
           </table>
         </div>
       </div>
-      <div class="panel positive" style="font-size:.78rem;">
-        ✅ <strong style="color:var(--green)">Robinhood 1099-B received for both 2024 and 2025</strong> — official CSV exports loaded Apr 5, 2026. 2024: 5 sales, net <span class="dn mono">-$76.53</span>. 2025: 6 sales, net <span class="up mono">+$23.77</span> (PRIMERICA gain of +$52.82 offsets the rest). See detail section below.
+      <div class="panel positive note">
+        ✅ <strong class="green">Robinhood 1099-B received for both 2024 and 2025</strong> — official CSV exports loaded Apr 5, 2026. 2024: 5 sales, net <span class="dn mono">-$76.53</span>. 2025: 6 sales, net <span class="up mono">+$23.77</span> (PRIMERICA gain of +$52.82 offsets the rest). See detail section below.
       </div>
     </section>
 
@@ -451,28 +692,28 @@
       <div class="sec-label">Robinhood 1099 — Official Transaction Detail</div>
 
       <!-- 2024 -->
-      <div class="panel" style="margin-bottom:1rem;">
+      <div class="panel">
         <div class="panel-title">2024 · Account •••••••••• · Robinhood Markets Inc.</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.6rem;margin-bottom:1rem;">
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Ordinary Dividends</div>
-            <div style="font-weight:700;color:var(--green);">+$26.19</div>
-            <div style="font-size:.71rem;color:var(--muted);">$16.48 qualified · $1.12 return of capital</div>
+        <div class="mini-grid">
+          <div class="mini">
+            <div class="mini-label">Ordinary Dividends</div>
+            <div class="mini-val green">+$26.19</div>
+            <div class="mini-sub">$16.48 qualified · $1.12 return of capital</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Interest Income</div>
-            <div style="font-weight:700;color:var(--green);">+$0.25</div>
-            <div style="font-size:.71rem;color:var(--muted);">1099-INT</div>
+          <div class="mini">
+            <div class="mini-label">Interest Income</div>
+            <div class="mini-val green">+$0.25</div>
+            <div class="mini-sub">1099-INT</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Foreign Tax Paid</div>
-            <div style="font-weight:700;color:var(--gold);">$0.28</div>
-            <div style="font-size:.71rem;color:var(--muted);">Credit on Form 1040</div>
+          <div class="mini">
+            <div class="mini-label">Foreign Tax Paid</div>
+            <div class="mini-val gold">$0.28</div>
+            <div class="mini-sub">Credit on Form 1040</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(248,113,113,0.07);border:1px solid rgba(248,113,113,.2);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">1099-B Net (5 sales)</div>
-            <div style="font-weight:700;color:var(--red);">-$76.53</div>
-            <div style="font-size:.71rem;color:var(--muted);">ST: -$0.03 &nbsp;|&nbsp; LT: -$76.50</div>
+          <div class="mini neg">
+            <div class="mini-label">1099-B Net (5 sales)</div>
+            <div class="mini-val red">-$76.53</div>
+            <div class="mini-sub">ST: -$0.03 &nbsp;|&nbsp; LT: -$76.50</div>
           </div>
         </div>
         <div class="tbl-wrap">
@@ -483,62 +724,62 @@
             <tbody>
               <tr>
                 <td>Avangrid Inc.</td>
-                <td style="color:var(--gold);">Short</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="gold">Short</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2024-12-23</td>
                 <td class="mono">$0.20</td>
                 <td class="mono">$0.20</td>
-                <td class="mono" style="color:var(--muted)">—</td>
-                <td class="mono" style="color:var(--muted);">$0.00</td>
+                <td class="mono muted">—</td>
+                <td class="mono muted">$0.00</td>
               </tr>
               <tr>
                 <td>Avangrid Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="cyan">Long</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2024-12-23</td>
                 <td class="mono">$5.24</td>
                 <td class="mono">$4.01</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$1.23</td>
               </tr>
               <tr>
                 <td>Global X Cannabis ETF</td>
-                <td style="color:var(--gold);">Short</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="gold">Short</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2024-02-23</td>
                 <td class="mono">$0.13</td>
                 <td class="mono">$0.10</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$0.03</td>
               </tr>
               <tr>
                 <td>Global X Cannabis ETF</td>
-                <td style="color:var(--cyan);">Long</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="cyan">Long</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2024-02-23</td>
                 <td class="mono">$30.68</td>
                 <td class="mono">$1.84</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$28.84</td>
               </tr>
               <tr>
                 <td>AXS Cannabis ETF</td>
-                <td style="color:var(--cyan);">Long</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="cyan">Long</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2024-02-28</td>
                 <td class="mono">$51.45</td>
                 <td class="mono">$5.02</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$46.43</td>
               </tr>
             </tbody>
             <tfoot>
-              <tr style="border-top:1px solid var(--border);">
-                <td colspan="4" style="text-align:right;font-size:.75rem;color:var(--muted);font-weight:700;">Net realized:</td>
-                <td class="mono" style="font-weight:700;">$87.70</td>
-                <td class="mono" style="font-weight:700;">$11.17</td>
+              <tr class="foot-row">
+                <td class="foot-label" colspan="4">Net realized:</td>
+                <td class="mono b">$87.70</td>
+                <td class="mono b">$11.17</td>
                 <td></td>
-                <td class="mono dn" style="font-weight:700;">-$76.53</td>
+                <td class="mono dn b">-$76.53</td>
               </tr>
             </tfoot>
           </table>
@@ -548,26 +789,26 @@
       <!-- 2025 -->
       <div class="panel">
         <div class="panel-title">2025 · Account •••••••••• · Robinhood Markets Inc.</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.6rem;margin-bottom:1rem;">
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Ordinary Dividends</div>
-            <div style="font-weight:700;color:var(--green);">+$20.11</div>
-            <div style="font-size:.71rem;color:var(--muted);">$18.52 qualified · $0.48 return of capital</div>
+        <div class="mini-grid">
+          <div class="mini">
+            <div class="mini-label">Ordinary Dividends</div>
+            <div class="mini-val green">+$20.11</div>
+            <div class="mini-sub">$18.52 qualified · $0.48 return of capital</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Cash Liq. Distribution</div>
-            <div style="font-weight:700;color:var(--gold);">$0.82</div>
-            <div style="font-size:.71rem;color:var(--muted);">May be return of capital — CPA verify</div>
+          <div class="mini">
+            <div class="mini-label">Cash Liq. Distribution</div>
+            <div class="mini-val gold">$0.82</div>
+            <div class="mini-sub">May be return of capital — CPA verify</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Foreign Tax Paid</div>
-            <div style="font-weight:700;color:var(--gold);">$0.29</div>
-            <div style="font-size:.71rem;color:var(--muted);">Credit on Form 1040</div>
+          <div class="mini">
+            <div class="mini-label">Foreign Tax Paid</div>
+            <div class="mini-val gold">$0.29</div>
+            <div class="mini-sub">Credit on Form 1040</div>
           </div>
-          <div style="padding:.5rem .75rem;background:rgba(74,222,128,0.06);border:1px solid rgba(74,222,128,.2);border-radius:8px;">
-            <div style="font-size:.68rem;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">1099-B Net (6 sales)</div>
-            <div style="font-weight:700;color:var(--green);">+$23.77</div>
-            <div style="font-size:.71rem;color:var(--muted);">All LT · $0.09 wash sale adj (NEXTRA)</div>
+          <div class="mini pos">
+            <div class="mini-label">1099-B Net (6 sales)</div>
+            <div class="mini-val green">+$23.77</div>
+            <div class="mini-sub">All LT · $0.09 wash sale adj (NEXTRA)</div>
           </div>
         </div>
         <div class="tbl-wrap">
@@ -578,81 +819,81 @@
             <tbody>
               <tr>
                 <td>Apple Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
+                <td class="cyan">Long</td>
                 <td class="mono">2021-01-29</td>
                 <td class="mono">2025-09-22</td>
                 <td class="mono">$6.78</td>
                 <td class="mono">$13.00</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono up">+$6.22</td>
               </tr>
               <tr>
                 <td>NextEra Energy Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
+                <td class="cyan">Long</td>
                 <td class="mono">2021-01-27</td>
                 <td class="mono">2025-09-22</td>
                 <td class="mono">$10.43</td>
                 <td class="mono">$9.18</td>
-                <td class="mono" style="color:var(--gold)">+$0.09</td>
+                <td class="mono gold">+$0.09</td>
                 <td class="mono dn">-$1.16</td>
               </tr>
               <tr>
                 <td>OptiNose Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
+                <td class="cyan">Long</td>
                 <td class="mono">2021-02-09</td>
                 <td class="mono">2025-05-22</td>
                 <td class="mono">$9.42</td>
                 <td class="mono">$1.20</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$8.22</td>
               </tr>
               <tr>
                 <td>Primerica Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="cyan">Long</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2025-09-23</td>
                 <td class="mono">$54.17</td>
                 <td class="mono">$106.99</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono up">+$52.82</td>
               </tr>
               <tr>
                 <td>Tesla Inc.</td>
-                <td style="color:var(--cyan);">Long</td>
+                <td class="cyan">Long</td>
                 <td class="mono">2021-01-29</td>
                 <td class="mono">2025-09-22</td>
                 <td class="mono">$6.81</td>
                 <td class="mono">$11.10</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono up">+$4.29</td>
               </tr>
               <tr>
                 <td>Chrome Holdings Co.</td>
-                <td style="color:var(--cyan);">Long</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="cyan">Long</td>
+                <td class="mono muted">—</td>
                 <td class="mono">2025-12-08</td>
                 <td class="mono">$30.18</td>
                 <td class="mono">$0.00</td>
-                <td class="mono" style="color:var(--muted)">—</td>
+                <td class="mono muted">—</td>
                 <td class="mono dn">-$30.18</td>
               </tr>
             </tbody>
             <tfoot>
-              <tr style="border-top:1px solid var(--border);">
-                <td colspan="4" style="text-align:right;font-size:.75rem;color:var(--muted);font-weight:700;">Net realized:</td>
-                <td class="mono" style="font-weight:700;">$117.79</td>
-                <td class="mono" style="font-weight:700;">$141.47</td>
+              <tr class="foot-row">
+                <td class="foot-label" colspan="4">Net realized:</td>
+                <td class="mono b">$117.79</td>
+                <td class="mono b">$141.47</td>
                 <td></td>
-                <td class="mono up" style="font-weight:700;">+$23.77</td>
+                <td class="mono up b">+$23.77</td>
               </tr>
             </tfoot>
           </table>
         </div>
-        <div style="margin-top:.65rem;font-size:.76rem;color:var(--muted);padding:.5rem .7rem;background:rgba(251,191,36,0.05);border:1px solid rgba(251,191,36,.15);border-radius:6px;">
-          ⚠ <strong style="color:var(--gold)">Chrome Holdings Co.</strong> — sold for $0.00 proceeds on 2025-12-08. Likely became worthless or was delisted. May qualify for worthless security treatment under IRS §165(g). CPA should confirm whether this needs Schedule D vs. a separate statement. Also note: Chrome Holding Co acquired date not shown — may indicate non-covered security (basis not reported to IRS).
+        <div class="callout">
+          ⚠ <strong class="gold">Chrome Holdings Co.</strong> — sold for $0.00 proceeds on 2025-12-08. Likely became worthless or was delisted. May qualify for worthless security treatment under IRS §165(g). CPA should confirm whether this needs Schedule D vs. a separate statement. Also note: Chrome Holding Co acquired date not shown — may indicate non-covered security (basis not reported to IRS).
         </div>
-        <div style="margin-top:.5rem;font-size:.76rem;color:var(--muted);padding:.5rem .7rem;background:rgba(251,191,36,0.05);border:1px solid rgba(251,191,36,.15);border-radius:6px;">
-          ⚠ <strong style="color:var(--gold)">NextEra Energy wash sale ($0.09):</strong> $0.09 of the loss was disallowed — you or a spouse repurchased the same security within the 30-day window. The disallowed amount is added to the cost basis of the replacement shares. Verify timing with CPA.
+        <div class="callout">
+          ⚠ <strong class="gold">NextEra Energy wash sale ($0.09):</strong> $0.09 of the loss was disallowed — you or a spouse repurchased the same security within the 30-day window. The disallowed amount is added to the cost basis of the replacement shares. Verify timing with CPA.
         </div>
       </div>
 
@@ -664,26 +905,26 @@
 
       <div class="panel">
         <div class="panel-title">Overview</div>
-        <p style="font-size:.83rem;color:var(--muted);margin-bottom:.8rem;">
+        <p class="lede">
           The following Robinhood positions are currently held at deep unrealized losses — mostly cannabis sector, early clean energy, and speculative plays from 2020–2022.
-          Selling them in <strong style="color:var(--text)">2026</strong> would generate approximately <strong style="color:var(--red)">~$1,200 in capital losses</strong> that can be used to offset gains or deducted up to $3,000/yr against ordinary income (with unlimited carryforward).
-          Most positions have been held &gt;1 year — these would be <strong style="color:var(--text)">long-term capital losses</strong>.
+          Selling them in <strong class="hi">2026</strong> would generate approximately <strong class="red">~$1,200 in capital losses</strong> that can be used to offset gains or deducted up to $3,000/yr against ordinary income (with unlimited carryforward).
+          Most positions have been held &gt;1 year — these would be <strong class="hi">long-term capital losses</strong>.
         </p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.6rem;margin-bottom:1rem;">
-          <div style="padding:.6rem .8rem;background:rgba(248,113,113,0.07);border:1px solid rgba(248,113,113,.2);border-radius:8px;">
-            <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Est. Total Harvestable Loss</div>
-            <div style="font-size:1.4rem;font-weight:800;color:var(--red);">~-$1,200</div>
-            <div style="font-size:.72rem;color:var(--muted);">If all positions below are sold</div>
+        <div class="h-grid">
+          <div class="h-card neg">
+            <div class="h-label">Est. Total Harvestable Loss</div>
+            <div class="h-big">~-$1,200</div>
+            <div class="h-sub">If all positions below are sold</div>
           </div>
-          <div style="padding:.6rem .8rem;background:rgba(251,191,36,0.06);border:1px solid rgba(251,191,36,.2);border-radius:8px;">
-            <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">Wash-Sale Warning</div>
-            <div style="font-size:.85rem;font-weight:700;color:var(--gold);">30-Day Rule</div>
-            <div style="font-size:.72rem;color:var(--muted);">Do not repurchase the same or substantially identical security within 30 days before or after selling</div>
+          <div class="h-card caution">
+            <div class="h-label">Wash-Sale Warning</div>
+            <div class="h-val gold">30-Day Rule</div>
+            <div class="h-sub">Do not repurchase the same or substantially identical security within 30 days before or after selling</div>
           </div>
-          <div style="padding:.6rem .8rem;background:rgba(74,222,128,0.05);border:1px solid rgba(74,222,128,.15);border-radius:8px;">
-            <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;">$3K/Year Deduction</div>
-            <div style="font-size:.85rem;font-weight:700;color:var(--green);">+ Unlimited Carryforward</div>
-            <div style="font-size:.72rem;color:var(--muted);">Losses exceeding gains can offset $3K ordinary income per year; rest carries forward indefinitely</div>
+          <div class="h-card pos">
+            <div class="h-label">$3K/Year Deduction</div>
+            <div class="h-val green">+ Unlimited Carryforward</div>
+            <div class="h-sub">Losses exceeding gains can offset $3K ordinary income per year; rest carries forward indefinitely</div>
           </div>
         </div>
 
@@ -693,50 +934,50 @@
               <tr><th>Symbol</th><th>Name</th><th>% Change</th><th>Current Equity</th><th>Est. Unrealized Loss</th><th>Hold Period</th><th>Type</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>FUVV</strong></td><td>Futureland Corp</td><td class="dn mono">-100%</td><td class="mono">$0.00</td><td class="dn mono">~-$622.80</td><td style="color:var(--muted)">2021+ · LT</td><td style="color:var(--red)">⚠ May be unsaleable ($0.0001/sh)</td></tr>
-              <tr><td><strong>PLUG</strong></td><td>Plug Power</td><td class="dn mono">-96%</td><td class="mono">$2.41</td><td class="dn mono">~-$64.29</td><td style="color:var(--muted)">2020–21 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>BYND</strong></td><td>Beyond Meat</td><td class="dn mono">-99.65%</td><td class="mono">$0.15</td><td class="dn mono">~-$42.87</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>CGC</strong></td><td>Canopy Growth</td><td class="dn mono">-99.76%</td><td class="mono">$0.10</td><td class="dn mono">~-$42.48</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>HAIN</strong></td><td>Hain Celestial</td><td class="dn mono">-98%</td><td class="mono">$0.83</td><td class="dn mono">~-$40.55</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>CMPS</strong></td><td>Compass Pathways</td><td class="dn mono">-86.87%</td><td class="mono">$5.81</td><td class="dn mono">~-$38.44</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>MSTR</strong></td><td>Strategy Inc.</td><td class="dn mono">-62.43%</td><td class="mono">$22.84</td><td class="dn mono">~-$37.96</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>SMG</strong></td><td>Scotts Miracle-Gro</td><td class="dn mono">-67.79%</td><td class="mono">$15.63</td><td class="dn mono">~-$32.88</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>CMCSA</strong></td><td>Comcast</td><td class="dn mono">-42.95%</td><td class="mono">$32.45</td><td class="dn mono">~-$24.43</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--muted)">Monitor — still pays dividends ($1.45/yr)</td></tr>
-              <tr><td><strong>FCEL</strong></td><td>FuelCell Energy</td><td class="dn mono">-99.06%</td><td class="mono">$0.22</td><td class="dn mono">~-$23.26</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>MSOS</strong></td><td>US Cannabis ETF</td><td class="dn mono">-91.42%</td><td class="mono">$1.93</td><td class="dn mono">~-$20.50</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>YOLO</strong></td><td>Cannabis ETF</td><td class="dn mono">-86.54%</td><td class="mono">$3.00</td><td class="dn mono">~-$19.25</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>ICLN</strong></td><td>iShares Clean Energy</td><td class="dn mono">-39.26%</td><td class="mono">$29.06</td><td class="dn mono">~-$18.82</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--muted)">Consider — pays dividends</td></tr>
-              <tr><td><strong>ENPH</strong></td><td>Enphase Energy</td><td class="dn mono">-81.07%</td><td class="mono">$3.49</td><td class="dn mono">~-$14.94</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>GAIA</strong></td><td>Gaia</td><td class="dn mono">-73.17%</td><td class="mono">$5.12</td><td class="dn mono">~-$13.96</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>ACB</strong></td><td>Aurora Cannabis</td><td class="dn mono">-97.27%</td><td class="mono">$0.34</td><td class="dn mono">~-$12.21</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>PYPL</strong></td><td>PayPal</td><td class="dn mono">-82.85%</td><td class="mono">$2.28</td><td class="dn mono">~-$11.01</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--muted)">Evaluate recovery potential</td></tr>
-              <tr><td><strong>GRWG</strong></td><td>GrowGeneration</td><td class="dn mono">-98.31%</td><td class="mono">$0.16</td><td class="dn mono">~-$9.52</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>SNDL</strong></td><td>SNDL</td><td class="dn mono">-88%</td><td class="mono">$1.31</td><td class="dn mono">~-$9.64</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>VFF</strong></td><td>Village Farms</td><td class="dn mono">-76.99%</td><td class="mono">$2.89</td><td class="dn mono">~-$9.67</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>HYFM</strong></td><td>Hydrofarm</td><td class="dn mono">-99.88%</td><td class="mono">$0.01</td><td class="dn mono">~-$8.19</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td><strong>NEPTF</strong></td><td>Neptune Wellness</td><td class="dn mono">-100%</td><td class="mono">$0.00</td><td class="dn mono">~-$7.76</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--red)">May already be worthless/delisted</td></tr>
-              <tr><td><strong>RUN</strong></td><td>Sunrun</td><td class="dn mono">-81.78%</td><td class="mono">$1.35</td><td class="dn mono">~-$6.05</td><td style="color:var(--muted)">2021 · LT</td><td style="color:var(--gold)">Sell candidate</td></tr>
-              <tr><td colspan="4" style="text-align:right;font-size:.75rem;color:var(--muted);padding-top:.6rem;">+ TLRY, OGI, MJ, CNBS, PSIL, HELP, BLNK, ZG, XIFR, WPRT, TOKE, IGC (~-$55 combined)</td><td class="dn mono">~-$55</td><td colspan="2"></td></tr>
+              <tr><td><strong>FUVV</strong></td><td>Futureland Corp</td><td class="dn mono">-100%</td><td class="mono">$0.00</td><td class="dn mono">~-$622.80</td><td class="muted">2021+ · LT</td><td class="red">⚠ May be unsaleable ($0.0001/sh)</td></tr>
+              <tr><td><strong>PLUG</strong></td><td>Plug Power</td><td class="dn mono">-96%</td><td class="mono">$2.41</td><td class="dn mono">~-$64.29</td><td class="muted">2020–21 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>BYND</strong></td><td>Beyond Meat</td><td class="dn mono">-99.65%</td><td class="mono">$0.15</td><td class="dn mono">~-$42.87</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>CGC</strong></td><td>Canopy Growth</td><td class="dn mono">-99.76%</td><td class="mono">$0.10</td><td class="dn mono">~-$42.48</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>HAIN</strong></td><td>Hain Celestial</td><td class="dn mono">-98%</td><td class="mono">$0.83</td><td class="dn mono">~-$40.55</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>CMPS</strong></td><td>Compass Pathways</td><td class="dn mono">-86.87%</td><td class="mono">$5.81</td><td class="dn mono">~-$38.44</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>MSTR</strong></td><td>Strategy Inc.</td><td class="dn mono">-62.43%</td><td class="mono">$22.84</td><td class="dn mono">~-$37.96</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>SMG</strong></td><td>Scotts Miracle-Gro</td><td class="dn mono">-67.79%</td><td class="mono">$15.63</td><td class="dn mono">~-$32.88</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>CMCSA</strong></td><td>Comcast</td><td class="dn mono">-42.95%</td><td class="mono">$32.45</td><td class="dn mono">~-$24.43</td><td class="muted">2021 · LT</td><td class="muted">Monitor — still pays dividends ($1.45/yr)</td></tr>
+              <tr><td><strong>FCEL</strong></td><td>FuelCell Energy</td><td class="dn mono">-99.06%</td><td class="mono">$0.22</td><td class="dn mono">~-$23.26</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>MSOS</strong></td><td>US Cannabis ETF</td><td class="dn mono">-91.42%</td><td class="mono">$1.93</td><td class="dn mono">~-$20.50</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>YOLO</strong></td><td>Cannabis ETF</td><td class="dn mono">-86.54%</td><td class="mono">$3.00</td><td class="dn mono">~-$19.25</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>ICLN</strong></td><td>iShares Clean Energy</td><td class="dn mono">-39.26%</td><td class="mono">$29.06</td><td class="dn mono">~-$18.82</td><td class="muted">2021 · LT</td><td class="muted">Consider — pays dividends</td></tr>
+              <tr><td><strong>ENPH</strong></td><td>Enphase Energy</td><td class="dn mono">-81.07%</td><td class="mono">$3.49</td><td class="dn mono">~-$14.94</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>GAIA</strong></td><td>Gaia</td><td class="dn mono">-73.17%</td><td class="mono">$5.12</td><td class="dn mono">~-$13.96</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>ACB</strong></td><td>Aurora Cannabis</td><td class="dn mono">-97.27%</td><td class="mono">$0.34</td><td class="dn mono">~-$12.21</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>PYPL</strong></td><td>PayPal</td><td class="dn mono">-82.85%</td><td class="mono">$2.28</td><td class="dn mono">~-$11.01</td><td class="muted">2021 · LT</td><td class="muted">Evaluate recovery potential</td></tr>
+              <tr><td><strong>GRWG</strong></td><td>GrowGeneration</td><td class="dn mono">-98.31%</td><td class="mono">$0.16</td><td class="dn mono">~-$9.52</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>SNDL</strong></td><td>SNDL</td><td class="dn mono">-88%</td><td class="mono">$1.31</td><td class="dn mono">~-$9.64</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>VFF</strong></td><td>Village Farms</td><td class="dn mono">-76.99%</td><td class="mono">$2.89</td><td class="dn mono">~-$9.67</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>HYFM</strong></td><td>Hydrofarm</td><td class="dn mono">-99.88%</td><td class="mono">$0.01</td><td class="dn mono">~-$8.19</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td><strong>NEPTF</strong></td><td>Neptune Wellness</td><td class="dn mono">-100%</td><td class="mono">$0.00</td><td class="dn mono">~-$7.76</td><td class="muted">2021 · LT</td><td class="red">May already be worthless/delisted</td></tr>
+              <tr><td><strong>RUN</strong></td><td>Sunrun</td><td class="dn mono">-81.78%</td><td class="mono">$1.35</td><td class="dn mono">~-$6.05</td><td class="muted">2021 · LT</td><td class="gold">Sell candidate</td></tr>
+              <tr><td class="more-row" colspan="4">+ TLRY, OGI, MJ, CNBS, PSIL, HELP, BLNK, ZG, XIFR, WPRT, TOKE, IGC (~-$55 combined)</td><td class="dn mono">~-$55</td><td colspan="2"></td></tr>
             </tbody>
           </table>
         </div>
         <div class="harvest-total">
           <span>Estimated total harvestable loss (excl. FUVV/NEPTF which may be unsaleable):</span>
-          <span class="dn mono" style="font-size:1rem;">~-$540 to -$580</span>
+          <span class="dn mono">~-$540 to -$580</span>
         </div>
-        <div class="harvest-total" style="margin-top:.4rem;border-color:rgba(248,113,113,.4);">
+        <div class="harvest-total">
           <span>Including FUVV if saleable:</span>
-          <span class="dn mono" style="font-size:1rem;">~-$1,150 to -$1,200</span>
+          <span class="dn mono">~-$1,150 to -$1,200</span>
         </div>
       </div>
 
       <div class="panel caution">
-        <div class="panel-title" style="color:var(--gold);">Before You Sell — Key Rules</div>
-        <ul style="list-style:none;padding:0;font-size:.82rem;color:var(--muted);">
-          <li style="padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,0.04);">⚠ <strong style="color:var(--text)">Wash-sale rule (IRS §1091):</strong> Loss is disallowed if you buy the same or "substantially identical" security within 30 days before or after selling. ETFs tracking the same index may qualify.</li>
-          <li style="padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,0.04);">⚠ <strong style="color:var(--text)">Long-term vs. short-term:</strong> Confirm holding period on each position with Robinhood 1099 — positions acquired in 2020–2022 are LT, but verify shares bought at different times (fractional DCA).</li>
-          <li style="padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,0.04);">⚠ <strong style="color:var(--text)">Worthless securities:</strong> FUVV, NEPTF may qualify as worthless for tax purposes under IRS §165(g). CPA should advise — may allow you to claim the loss without selling.</li>
-          <li style="padding:.3rem 0;">⚠ <strong style="color:var(--text)">Net capital loss limit:</strong> Only $3,000/year can offset ordinary income. If 2026 futures gains (+$1,112 YTD) offset losses first, remaining losses carry forward.</li>
+        <div class="panel-title gold">Before You Sell — Key Rules</div>
+        <ul class="rules">
+          <li>⚠ <strong class="hi">Wash-sale rule (IRS §1091):</strong> Loss is disallowed if you buy the same or "substantially identical" security within 30 days before or after selling. ETFs tracking the same index may qualify.</li>
+          <li>⚠ <strong class="hi">Long-term vs. short-term:</strong> Confirm holding period on each position with Robinhood 1099 — positions acquired in 2020–2022 are LT, but verify shares bought at different times (fractional DCA).</li>
+          <li>⚠ <strong class="hi">Worthless securities:</strong> FUVV, NEPTF may qualify as worthless for tax purposes under IRS §165(g). CPA should advise — may allow you to claim the loss without selling.</li>
+          <li>⚠ <strong class="hi">Net capital loss limit:</strong> Only $3,000/year can offset ordinary income. If 2026 futures gains (+$1,112 YTD) offset losses first, remaining losses carry forward.</li>
         </ul>
       </div>
     </section>
@@ -745,7 +986,7 @@
     <section class="section" id="docs">
       <div class="sec-label">Document Checklist</div>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;">
+      <div class="doc-grid">
 
         <div class="panel">
           <div class="panel-title">2024 — What You Need</div>
@@ -910,7 +1151,7 @@
     <!-- ── DOWNLOADS ── -->
     <section class="section" id="downloads">
       <div class="sec-label">Download Center</div>
-      <div style="font-size:.8rem;color:var(--muted);margin-bottom:1rem;">Filled and signed tax forms will be linked here as they are completed. Raw data exports available below.</div>
+      <div class="dl-intro">Filled and signed tax forms will be linked here as they are completed. Raw data exports available below.</div>
 
       <div class="download-grid">
         <div class="download-card ready">
@@ -970,7 +1211,7 @@
     <section class="section" id="next-steps">
       <div class="sec-label">Immediate Action Plan</div>
       <div class="panel positive">
-        <ol style="padding-left:1.2rem;font-size:.83rem;line-height:2;">
+        <ol class="plan">
           <li>✅ <strong>Robinhood 2024 &amp; 2025 1099-B received</strong> — Official CSV + PDF loaded Apr 5, 2026. 2024: -$76.53 net (cannabis ETF liquidations). 2025: +$23.77 net (PRIMERICA gain offsets losses). See 1099 detail section above.</li>
           <li><strong>Process CoinLedger CSV through CoinLedger.io</strong> — Upload <code>CoinLedger_Transactions_as-of_20260326.csv</code>. This will reveal the actual staking income tax liability for 2021–2025.</li>
           <li><strong>Download BTCC official PDF statements</strong> for 2024 and 2025 to cross-reference the CSV figures before handing to CPA.</li>
@@ -1022,6 +1263,175 @@
     } else {
       revealTargets.forEach(el => el.classList.add('is-visible'));
     }
+    })();
+
+    // ── Section rail: highlight the section being read, fill the eight-segment strip,
+    //    and keep anchor jumps clear of the sticky nav (its height changes as it wraps).
+    (function() {
+      const nav = document.querySelector('.nav');
+      const links = Array.from(document.querySelectorAll('.nav-section-link'));
+      const sections = links.map(a => document.getElementById(a.getAttribute('href').slice(1)));
+      const segs = Array.from(document.querySelectorAll('.nav-progress i'));
+      if (!nav || sections.some(s => !s)) return;
+      let navH = 0, pending = false, lastActive = -2;
+
+      function measure() {
+        navH = nav.offsetHeight;
+        document.documentElement.style.setProperty('--nav-h', navH + 'px');
+      }
+      function top(el) { let y = 0; for (let n = el; n; n = n.offsetParent) y += n.offsetTop; return y; }
+      function update() {
+        pending = false;
+        const y = window.scrollY;
+        const line = y + navH + window.innerHeight * 0.25;      // the reading line
+        const atEnd = y + window.innerHeight >= document.documentElement.scrollHeight - 2;
+        let active = -1;
+        sections.forEach((s, i) => {
+          const t = top(s), h = Math.max(s.offsetHeight, 1);
+          if (line >= t) active = i;
+          const p = atEnd ? 1 : Math.min(1, Math.max(0, (line - t) / h));
+          if (segs[i]) {
+            segs[i].style.setProperty('--p', p.toFixed(3));
+            segs[i].classList.toggle('is-done', p >= 1);
+          }
+        });
+        if (atEnd) active = sections.length - 1;
+        const row = links[0] && links[0].parentElement;
+        if (row && active !== lastActive && active >= 0 && row.scrollWidth > row.clientWidth + 1) {
+          const a = links[active];
+          row.scrollLeft = a.offsetLeft - row.offsetLeft - (row.clientWidth - a.offsetWidth) / 2;
+        }
+        lastActive = active;
+        links.forEach((a, i) => {
+          const on = i === active;
+          a.classList.toggle('is-active', on);
+          if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+        });
+      }
+      function schedule() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+      measure(); update();
+      window.addEventListener('scroll', schedule, { passive: true });
+      window.addEventListener('resize', () => { measure(); schedule(); });
+      window.addEventListener('load', () => { measure(); schedule(); });
+    })();
+
+    // ── Tick cards: the reader's own ticks on the Document Checklist and the CPA questions.
+    //    Saved in this browser only; every storage access is guarded (private windows can throw).
+    (function() {
+      const KEY = 'taxTracker:ticks:v1';
+      function load() {
+        try {
+          const raw = window.localStorage.getItem(KEY);
+          const obj = raw ? JSON.parse(raw) : {};
+          return obj && typeof obj === 'object' ? obj : {};
+        } catch (e) { return {}; }
+      }
+      function save(obj) {
+        try { window.localStorage.setItem(KEY, JSON.stringify(obj)); } catch (e) { /* not saved; ticks still work this visit */ }
+      }
+      function hash(str) {            // short, stable id from the item's own wording
+        let h = 5381;
+        for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
+        return (h >>> 0).toString(36);
+      }
+      function firstLine(el) {
+        const t = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(' ');
+        return (t.trim() || el.textContent.trim()).replace(/\s+/g, ' ');
+      }
+
+      const ticks = load();
+      const groups = [
+        { section: document.getElementById('docs'), items: '.checklist li', title: el => firstLine(el.querySelector('.check-label') || el), noun: 'documents' },
+        { section: document.getElementById('cpa'), items: '.cpa-item', title: el => (el.querySelector('.cpa-q') || el).textContent.trim(), noun: 'questions' }
+      ];
+
+      groups.forEach(g => {
+        if (!g.section) return;
+        const cards = Array.from(g.section.querySelectorAll(g.items));
+        if (!cards.length) return;
+
+        // meter: "3 of 16 ticked", under the section label
+        const meter = document.createElement('div');
+        meter.className = 'tick-meter';
+        meter.innerHTML =
+          '<span><span class="tick-meter-count" aria-live="polite"></span></span>' +
+          '<span class="tick-meter-bar" aria-hidden="true"><span></span></span>' +
+          '<span>Tick these off as you go · saved in this browser only</span>' +
+          '<button type="button" class="tick-clear">Clear ticks</button>';
+        const label = g.section.querySelector('.sec-label');
+        label.insertAdjacentElement('afterend', meter);
+        const count = meter.querySelector('.tick-meter-count');
+        const bar = meter.querySelector('.tick-meter-bar span');
+        const clear = meter.querySelector('.tick-clear');
+        const boxes = [];
+
+        function refresh() {
+          const n = boxes.filter(b => b.checked).length;
+          count.textContent = n + ' of ' + boxes.length + ' ' + g.noun + ' ticked';
+          bar.style.setProperty('--p', (n / boxes.length).toFixed(3));
+          clear.disabled = n === 0;
+        }
+
+        cards.forEach(card => {
+          const text = g.title(card);
+          const id = g.section.id + ':' + hash(text);
+          const tick = document.createElement('label');
+          tick.className = 'tick';
+          const box = document.createElement('input');
+          box.type = 'checkbox';
+          box.checked = ticks[id] === 1;
+          const face = document.createElement('span');
+          face.className = 'tick-box';
+          face.setAttribute('aria-hidden', 'true');
+          const sr = document.createElement('span');
+          sr.className = 'sr-only';
+          sr.textContent = 'Ticked off: ' + text;
+          tick.append(box, face, sr);
+          card.appendChild(tick);
+          card.classList.add('tickable');
+          card.classList.toggle('is-ticked', box.checked);
+          boxes.push(box);
+
+          box.addEventListener('change', () => {
+            card.classList.toggle('is-ticked', box.checked);
+            if (box.checked) ticks[id] = 1; else delete ticks[id];
+            save(ticks);
+            refresh();
+          });
+          // the whole card is a target, unless the reader is selecting text or using a link
+          card.addEventListener('click', e => {
+            if (e.target.closest('a, label, input, button')) return;
+            const sel = window.getSelection && window.getSelection();
+            if (sel && String(sel).length) return;
+            box.checked = !box.checked;
+            box.dispatchEvent(new Event('change'));
+          });
+        });
+
+        clear.addEventListener('click', () => {
+          boxes.forEach(b => { if (b.checked) { b.checked = false; b.dispatchEvent(new Event('change')); } });
+          clear.blur();
+        });
+        refresh();
+      });
+    })();
+
+    // ── Disclaimer modal: same open/close pattern, plus Escape to close and focus handed back.
+    (function() {
+      const overlay = document.getElementById('disclaimerOverlay');
+      const trigger = document.querySelector('.disclaimer-trigger');
+      const closeBtn = overlay && overlay.querySelector('.disclaimer-close');
+      if (!overlay || !trigger || !closeBtn) return;
+      let wasOpen = false;
+      new MutationObserver(() => {
+        const open = overlay.classList.contains('open');
+        if (open && !wasOpen) closeBtn.focus();
+        if (!open && wasOpen) trigger.focus();
+        wasOpen = open;
+      }).observe(overlay, { attributes: true, attributeFilter: ['class'] });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && overlay.classList.contains('open')) overlay.classList.remove('open');
+      });
     })();
   </script>
 </body>
