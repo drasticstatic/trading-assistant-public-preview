@@ -1,25 +1,13 @@
 {
-"asof": "2026-12-10T02:00-05:00",
+"asof": "2026-12-10T03:03-05:00",
 "feeds": {
 "BTC": {
 "zth": [
-{
-"type": "3/5",
-"price": 50540.0,
-"tags": 1,
-"born": 1796832000000
-},
 {
 "type": "5/5",
 "price": 50412.0,
 "tags": 0,
 "born": 1796860800000
-},
-{
-"type": "ghost",
-"price": 50127.0,
-"tags": 0,
-"born": 1796850000000
 },
 {
 "type": "3/5",
@@ -60,14 +48,20 @@
 {
 "type": "ghost",
 "price": 48802.0,
-"tags": 0,
+"tags": 1,
 "born": 1796418000000
 },
 {
 "type": "ghost",
 "price": 48776.0,
-"tags": 1,
+"tags": 2,
 "born": 1796414400000
+},
+{
+"type": "5/5",
+"price": 48644.0,
+"tags": 0,
+"born": 1796882400000
 },
 {
 "type": "3/5",
@@ -136,6 +130,12 @@
 "born": 1796770800000
 },
 {
+"type": "ghost",
+"price": 47431.0,
+"tags": 2,
+"born": 1796767200000
+},
+{
 "type": "5/5",
 "price": 47019.0,
 "tags": 0,
@@ -146,54 +146,54 @@
 "5m": {
 "regime": {
 "label": "ranging",
-"dir": "up",
-"adx": 18.5
+"dir": "down",
+"adx": 19.7
 },
 "align": {
-"label": "mixed",
-"ema20": 48735.2633,
-"ema50": 48872.3636,
-"ema200": 49288.1603,
-"fanned": false
+"label": "bear",
+"ema20": 48593.9303,
+"ema50": 48749.5291,
+"ema200": 49232.9823,
+"fanned": true
 },
-"rangePct": 2.72,
+"rangePct": 1.773,
 "impulse": null,
 "rsi": {
-"rsi": 54.53,
-"fast": 48.52,
-"slow": 45.42,
-"above": true,
-"below": false
+"rsi": 37.58,
+"fast": 39.78,
+"slow": 41.75,
+"above": false,
+"below": true
 },
 "adx2": {
-"fast": 18.5,
-"slow": 24.53,
+"fast": 19.7,
+"slow": 22.99,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
 "fastAbove": false,
 "slowAbove": true,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 52.49,
-"mfiZone": "strong up",
-"rsi": 54.53,
+"mfi": 31.36,
+"mfiZone": "strong down",
+"rsi": 37.58,
 "bb": {
-"basis": 48693.8,
-"upper": 48841.6737,
-"lower": 48545.9263
+"basis": 48625.4,
+"upper": 48882.7732,
+"lower": 48368.0268
 },
 "pricePos": "inside",
 "last": {
-"i": 95,
+"i": 83,
 "t": 1796828100000,
 "side": "short"
 },
 "events": [
 {
-"i": 95,
+"i": 83,
 "t": 1796828100000,
 "side": "short"
 }
@@ -202,50 +202,50 @@
 },
 "15m": {
 "regime": {
-"label": "weakening",
+"label": "trending",
 "dir": "down",
-"adx": 29.53
+"adx": 30.64
 },
 "align": {
 "label": "mixed",
-"ema20": 48919.9632,
-"ema50": 49251.9207,
-"ema200": 48714.169,
+"ema20": 48787.4673,
+"ema50": 49144.054,
+"ema200": 48710.931,
 "fanned": false
 },
-"rangePct": 2.72,
+"rangePct": 1.773,
 "impulse": {
-"dir": "down",
-"start": 48874.0,
-"end": 48555.0,
-"startT": 1796882400000,
-"endT": 1796884200000,
-"len": 319.0,
-"retrace": 0.853,
-"nearestFib": 0.786,
+"dir": "up",
+"start": 48555.0,
+"end": 48870.0,
+"startT": 1796884200000,
+"endT": 1796886000000,
+"len": 315.0,
+"retrace": 1.308,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 48630.284,
-"0.382": 48676.858,
-"0.5": 48714.5,
-"0.618": 48752.142,
-"0.705": 48779.895,
-"0.786": 48805.734,
-"1": 48874.0,
-"1.272": 48468.232,
-"1.618": 48357.858
+"0.236": 48795.66,
+"0.382": 48749.67,
+"0.5": 48712.5,
+"0.618": 48675.33,
+"0.705": 48647.925,
+"0.786": 48622.41,
+"1": 48555.0,
+"1.272": 48955.68,
+"1.618": 49064.67
 }
 },
 "rsi": {
-"rsi": 41.2,
-"fast": 35.14,
-"slow": 35.68,
+"rsi": 31.12,
+"fast": 33.53,
+"slow": 34.71,
 "above": false,
-"below": false
+"below": true
 },
 "adx2": {
-"fast": 29.53,
-"slow": 19.59,
+"fast": 30.64,
+"slow": 19.95,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -255,13 +255,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 33.06,
+"mfi": 22.96,
 "mfiZone": "strong down",
-"rsi": 41.2,
+"rsi": 31.12,
 "bb": {
-"basis": 48830.7,
-"upper": 49102.8258,
-"lower": 48558.5742
+"basis": 48748.7,
+"upper": 49088.9776,
+"lower": 48408.4224
 },
 "pricePos": "inside",
 "last": null,
@@ -272,48 +272,48 @@
 "regime": {
 "label": "weakening",
 "dir": "down",
-"adx": 24.64
+"adx": 24.79
 },
 "align": {
 "label": "mixed",
-"ema20": 49222.5708,
-"ema50": 48625.5601,
-"ema200": 50059.5408,
+"ema20": 49149.7546,
+"ema50": 48618.9897,
+"ema200": 50057.0125,
 "fanned": false
 },
-"rangePct": 7.076,
+"rangePct": 6.348,
 "impulse": {
-"dir": "down",
-"start": 50621.0,
-"end": 48507.0,
-"startT": 1796857200000,
-"endT": 1796878800000,
-"len": 2114.0,
-"retrace": 0.151,
-"nearestFib": 0.236,
+"dir": "up",
+"start": 48507.0,
+"end": 48874.0,
+"startT": 1796878800000,
+"endT": 1796882400000,
+"len": 367.0,
+"retrace": 1.134,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 49005.904,
-"0.382": 49314.548,
-"0.5": 49564.0,
-"0.618": 49813.452,
-"0.705": 49997.37,
-"0.786": 50168.604,
-"1": 50621.0,
-"1.272": 47931.992,
-"1.618": 47200.548
+"0.236": 48787.388,
+"0.382": 48733.806,
+"0.5": 48690.5,
+"0.618": 48647.194,
+"0.705": 48615.265,
+"0.786": 48585.538,
+"1": 48507.0,
+"1.272": 48973.824,
+"1.618": 49100.806
 }
 },
 "rsi": {
-"rsi": 46.37,
-"fast": 50.59,
-"slow": 56.04,
+"rsi": 42.19,
+"fast": 48.91,
+"slow": 54.78,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 24.64,
-"slow": 13.43,
+"fast": 24.79,
+"slow": 13.18,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -323,28 +323,28 @@
 },
 "strength": null,
 "og": {
-"mfi": 39.23,
+"mfi": 34.05,
 "mfiZone": "strong down",
-"rsi": 46.37,
+"rsi": 42.19,
 "bb": {
-"basis": 49727.35,
-"upper": 51289.1952,
-"lower": 48165.5048
+"basis": 49722.45,
+"upper": 51299.5049,
+"lower": 48145.3951
 },
 "pricePos": "inside",
 "last": {
-"i": 211,
+"i": 210,
 "t": 1796436000000,
 "side": "long"
 },
 "events": [
 {
-"i": 174,
+"i": 173,
 "t": 1796302800000,
 "side": "long"
 },
 {
-"i": 211,
+"i": 210,
 "t": 1796436000000,
 "side": "long"
 }
@@ -354,54 +354,54 @@
 "4h": {
 "regime": {
 "label": "weakening",
-"dir": "up",
-"adx": 26.18
+"dir": "down",
+"adx": 24.46
 },
 "align": {
 "label": "mixed",
-"ema20": 48355.3804,
-"ema50": 50122.7155,
-"ema200": 59977.4871,
+"ema20": 48365.1537,
+"ema50": 50057.4326,
+"ema200": 59866.9638,
 "fanned": false
 },
-"rangePct": 7.621,
+"rangePct": 6.348,
 "impulse": null,
 "rsi": {
-"rsi": 51.78,
-"fast": 53.23,
-"slow": 48.01,
+"rsi": 49.75,
+"fast": 52.53,
+"slow": 48.17,
 "above": false,
 "below": false
 },
 "adx2": {
-"fast": 26.18,
-"slow": 34.25,
+"fast": 24.46,
+"slow": 33.72,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
 "fastAbove": true,
 "slowAbove": true,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 68.76,
-"mfiZone": "weak up",
-"rsi": 51.78,
+"mfi": 71.41,
+"mfiZone": "strong up",
+"rsi": 49.75,
 "bb": {
-"basis": 47971.05,
-"upper": 50242.0948,
-"lower": 45700.0052
+"basis": 48073.7,
+"upper": 50235.2777,
+"lower": 45912.1223
 },
 "pricePos": "inside",
 "last": {
-"i": 199,
+"i": 198,
 "t": 1794556800000,
 "side": "long"
 },
 "events": [
 {
-"i": 199,
+"i": 198,
 "t": 1794556800000,
 "side": "long"
 }
@@ -412,7 +412,7 @@
 "inev": {
 "table": "\u2014",
 "aligned": {
-"5m": false,
+"5m": true,
 "15m": false,
 "1h": false,
 "4h": false
@@ -480,36 +480,36 @@
 }
 ],
 "book": {
-"bid_usd": 1919498.0,
-"ask_usd": 591181.0,
-"imbalance": 0.529,
-"best_bid": 48801.0,
-"best_ask": 48803.0,
+"bid_usd": 323940.0,
+"ask_usd": 3505449.0,
+"imbalance": -0.831,
+"best_bid": 48451.0,
+"best_ask": 48452.0,
 "levels": 10
 },
 "feed": "BTC",
-"last": 48797.0,
-"mfp_est": 48797.0,
+"last": 48470.0,
+"mfp_est": 48470.0,
 "offset": 0.0,
-"atr_15m": 180.0,
-"atr_1h": 649.0714,
-"atr_4h": 1304.4286,
+"atr_15m": 178.7143,
+"atr_1h": 665.6429,
+"atr_4h": 1251.5,
 "tf_1h": {
-"ema20": 49182.0403,
-"ema50": 48632.2832,
-"ema200": 50046.9782,
+"ema20": 49084.9208,
+"ema50": 48613.1077,
+"ema200": 50041.2114,
 "bias": "mixed"
 },
 "tf_4h": {
-"ema20": 48397.4394,
-"ema50": 50070.7267,
-"ema200": 59866.2385,
+"ema20": 48375.6153,
+"ema50": 49995.3765,
+"ema200": 59753.6109,
 "bias": "bear"
 },
 "pdh": 51039.0,
 "pdl": 47420.0,
 "today_high": 48874.0,
-"today_low": 48507.0,
+"today_low": 48360.0,
 "midnight_open": 48795.0,
 "week_open": 47498.0,
 "swing_high": 50621.0,
@@ -517,19 +517,25 @@
 "sessions": {
 "asia": {
 "high": 50621.0,
-"low": 48507.0,
+"low": 48361.0,
 "open": 50336.0,
+"done": true
+},
+"london": {
+"high": 48488.0,
+"low": 48360.0,
+"open": 48451.0,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 48644.0,
-"h": 48874.0,
-"l": 48555.0,
-"c": 48827.0,
-"bull": true,
-"range_atr": 0.49,
+"t": 1796886000000,
+"o": 48826.0,
+"h": 48870.0,
+"l": 48361.0,
+"c": 48458.0,
+"bull": false,
+"range_atr": 0.76,
 "displacement": false
 },
 "sweeps": [
@@ -552,28 +558,16 @@
 },
 {
 "kind": "bear",
-"lo": 49835.0,
-"hi": 50152.0,
-"t": 1796860800000
-},
-{
-"kind": "bear",
 "lo": 49220.0,
 "hi": 49700.0,
 "t": 1796864400000
 }
 ],
-"chg_24h": 1.14,
-"chg_7d": -13.1
+"chg_24h": -0.1,
+"chg_7d": -13.25
 },
 "ETH": {
 "zth": [
-{
-"type": "3/5",
-"price": 1540.9,
-"tags": 1,
-"born": 1796410800000
-},
 {
 "type": "5/5",
 "price": 1526.3,
@@ -585,12 +579,6 @@
 "price": 1512.7,
 "tags": 0,
 "born": 1796842800000
-},
-{
-"type": "ghost",
-"price": 1509.7,
-"tags": 3,
-"born": 1796302800000
 },
 {
 "type": "5/5",
@@ -635,10 +623,16 @@
 "born": 1796626800000
 },
 {
-"type": "5/5",
+"type": "3/5",
 "price": 1481.0,
-"tags": 0,
+"tags": 1,
 "born": 1796871600000
+},
+{
+"type": "5/5",
+"price": 1476.8,
+"tags": 0,
+"born": 1796882400000
 },
 {
 "type": "5/5",
@@ -689,6 +683,12 @@
 "born": 1796673600000
 },
 {
+"type": "ghost",
+"price": 1453.2,
+"tags": 1,
+"born": 1796684400000
+},
+{
 "type": "3/5",
 "price": 1447.0,
 "tags": 1,
@@ -711,34 +711,40 @@
 "price": 1434.5,
 "tags": 1,
 "born": 1796781600000
+},
+{
+"type": "3/5",
+"price": 1427.3,
+"tags": 2,
+"born": 1796778000000
 }
 ],
 "regime": {
 "5m": {
 "regime": {
-"label": "building",
+"label": "weakening",
 "dir": "up",
-"adx": 23.56
+"adx": 20.03
 },
 "align": {
 "label": "mixed",
-"ema20": 1482.4303,
-"ema50": 1482.6469,
-"ema200": 1483.388,
+"ema20": 1483.2656,
+"ema50": 1483.1577,
+"ema200": 1484.309,
 "fanned": false
 },
-"rangePct": 2.078,
+"rangePct": 1.195,
 "impulse": null,
 "rsi": {
-"rsi": 61.47,
-"fast": 57.26,
-"slow": 53.21,
-"above": true,
-"below": false
+"rsi": 43.66,
+"fast": 49.78,
+"slow": 51.69,
+"above": false,
+"below": true
 },
 "adx2": {
-"fast": 23.56,
-"slow": 11.82,
+"fast": 20.03,
+"slow": 10.89,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -748,23 +754,23 @@
 },
 "strength": null,
 "og": {
-"mfi": 48.53,
-"mfiZone": "weak down",
-"rsi": 61.47,
+"mfi": 25.83,
+"mfiZone": "strong down",
+"rsi": 43.66,
 "bb": {
-"basis": 1481.02,
-"upper": 1488.1181,
-"lower": 1473.9219
+"basis": 1484.265,
+"upper": 1488.0004,
+"lower": 1480.5296
 },
 "pricePos": "inside",
 "last": {
-"i": 227,
+"i": 215,
 "t": 1796867700000,
 "side": "long"
 },
 "events": [
 {
-"i": 227,
+"i": 215,
 "t": 1796867700000,
 "side": "long"
 }
@@ -775,48 +781,48 @@
 "regime": {
 "label": "ranging",
 "dir": "down",
-"adx": 19.79
+"adx": 16.11
 },
 "align": {
 "label": "mixed",
-"ema20": 1483.1742,
-"ema50": 1485.5357,
-"ema200": 1469.5093,
+"ema20": 1483.2145,
+"ema50": 1485.2206,
+"ema200": 1470.48,
 "fanned": false
 },
-"rangePct": 2.078,
+"rangePct": 1.195,
 "impulse": {
-"dir": "down",
-"start": 1485.3,
-"end": 1481.1,
-"startT": 1796883300000,
-"endT": 1796884200000,
-"len": 4.2,
-"retrace": 1.381,
+"dir": "up",
+"start": 1481.1,
+"end": 1486.1,
+"startT": 1796884200000,
+"endT": 1796887800000,
+"len": 5.0,
+"retrace": 1.04,
 "nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 1482.0912,
-"0.382": 1482.7044,
-"0.5": 1483.2,
-"0.618": 1483.6956,
-"0.705": 1484.061,
-"0.786": 1484.4012,
-"1": 1485.3,
-"1.272": 1479.9576,
-"1.618": 1478.5044
+"0.236": 1484.92,
+"0.382": 1484.19,
+"0.5": 1483.6,
+"0.618": 1483.01,
+"0.705": 1482.575,
+"0.786": 1482.17,
+"1": 1481.1,
+"1.272": 1487.46,
+"1.618": 1489.19
 }
 },
 "rsi": {
-"rsi": 53.39,
-"fast": 46.18,
-"slow": 44.59,
-"above": true,
+"rsi": 44.8,
+"fast": 47.2,
+"slow": 45.75,
+"above": false,
 "below": false
 },
 "adx2": {
-"fast": 19.79,
-"slow": 13.5,
+"fast": 16.11,
+"slow": 12.27,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -826,15 +832,15 @@
 },
 "strength": null,
 "og": {
-"mfi": 49.7,
-"mfiZone": "weak down",
-"rsi": 53.39,
+"mfi": 44.86,
+"mfiZone": "strong down",
+"rsi": 44.8,
 "bb": {
-"basis": 1480.785,
-"upper": 1486.6403,
-"lower": 1474.9297
+"basis": 1481.595,
+"upper": 1487.6789,
+"lower": 1475.5111
 },
-"pricePos": "above upper",
+"pricePos": "inside",
 "last": null,
 "events": []
 }
@@ -843,16 +849,16 @@
 "regime": {
 "label": "ranging",
 "dir": "down",
-"adx": 17.62
+"adx": 16.84
 },
 "align": {
 "label": "mixed",
-"ema20": 1482.2747,
-"ema50": 1466.9719,
-"ema200": 1496.2392,
+"ema20": 1482.1438,
+"ema50": 1467.5181,
+"ema200": 1496.4895,
 "fanned": false
 },
-"rangePct": 8.38,
+"rangePct": 7.387,
 "impulse": {
 "dir": "down",
 "start": 1489.1,
@@ -860,8 +866,8 @@
 "startT": 1796871600000,
 "endT": 1796878800000,
 "len": 15.3,
-"retrace": 0.856,
-"nearestFib": 0.786,
+"retrace": 0.464,
+"nearestFib": 0.5,
 "goldenPocket": false,
 "fibs": {
 "0.236": 1477.4108,
@@ -876,15 +882,15 @@
 }
 },
 "rsi": {
-"rsi": 53.91,
-"fast": 54.17,
-"slow": 55.9,
+"rsi": 51.25,
+"fast": 53.59,
+"slow": 55.48,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 17.62,
-"slow": 9.35,
+"fast": 16.84,
+"slow": 9.02,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -893,39 +899,39 @@
 "dir": "down"
 },
 "strength": {
-"market": 4.99,
-"ref": 2.57,
-"diff": 2.42,
+"market": 3.01,
+"ref": 0.44,
+"diff": 2.58,
 "bars": 24
 },
 "og": {
-"mfi": 46.05,
+"mfi": 47.75,
 "mfiZone": "weak down",
-"rsi": 53.91,
+"rsi": 51.25,
 "bb": {
-"basis": 1492.41,
-"upper": 1532.402,
-"lower": 1452.418
+"basis": 1494.36,
+"upper": 1527.5322,
+"lower": 1461.1878
 },
 "pricePos": "inside",
 "last": {
-"i": 222,
+"i": 221,
 "t": 1796475600000,
 "side": "long"
 },
 "events": [
 {
-"i": 174,
+"i": 173,
 "t": 1796302800000,
 "side": "long"
 },
 {
-"i": 211,
+"i": 210,
 "t": 1796436000000,
 "side": "long"
 },
 {
-"i": 222,
+"i": 221,
 "t": 1796475600000,
 "side": "long"
 }
@@ -936,27 +942,27 @@
 "regime": {
 "label": "weakening",
 "dir": "up",
-"adx": 24.04
+"adx": 22.96
 },
 "align": {
 "label": "mixed",
-"ema20": 1462.798,
-"ema50": 1498.5052,
-"ema200": 1739.1834,
+"ema20": 1464.522,
+"ema50": 1497.8148,
+"ema200": 1736.7637,
 "fanned": false
 },
-"rangePct": 8.633,
+"rangePct": 7.387,
 "impulse": null,
 "rsi": {
-"rsi": 52.12,
-"fast": 51.4,
-"slow": 47.92,
+"rsi": 52.21,
+"fast": 51.56,
+"slow": 48.31,
 "above": true,
 "below": false
 },
 "adx2": {
-"fast": 24.04,
-"slow": 27.02,
+"fast": 22.96,
+"slow": 26.44,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -966,23 +972,23 @@
 },
 "strength": null,
 "og": {
-"mfi": 57.28,
+"mfi": 57.58,
 "mfiZone": "strong up",
-"rsi": 52.12,
+"rsi": 52.21,
 "bb": {
-"basis": 1457.83,
-"upper": 1517.6719,
-"lower": 1397.9881
+"basis": 1460.31,
+"upper": 1519.6575,
+"lower": 1400.9625
 },
 "pricePos": "inside",
 "last": {
-"i": 209,
+"i": 208,
 "t": 1794700800000,
 "side": "long"
 },
 "events": [
 {
-"i": 209,
+"i": 208,
 "t": 1794700800000,
 "side": "long"
 }
@@ -1061,56 +1067,62 @@
 }
 ],
 "book": {
-"bid_usd": 5944795.0,
-"ask_usd": 5621300.0,
-"imbalance": 0.028,
-"best_bid": 1487.3,
-"best_ask": 1487.4,
+"bid_usd": 4254648.0,
+"ask_usd": 6642194.0,
+"imbalance": -0.219,
+"best_bid": 1480.5,
+"best_ask": 1480.6,
 "levels": 10
 },
 "feed": "ETH",
-"last": 1487.3,
-"mfp_est": 1487.3,
+"last": 1480.2,
+"mfp_est": 1480.2,
 "offset": 0.0,
-"atr_15m": 4.7357,
-"atr_1h": 17.9643,
-"atr_4h": 39.4286,
+"atr_15m": 4.6071,
+"atr_1h": 17.9214,
+"atr_4h": 38.1786,
 "tf_1h": {
-"ema20": 1482.7438,
-"ema50": 1467.7651,
-"ema200": 1496.1492,
+"ema20": 1481.9587,
+"ema50": 1468.0154,
+"ema200": 1496.3274,
 "bias": "mixed"
 },
 "tf_4h": {
-"ema20": 1465.122,
-"ema50": 1498.0618,
-"ema200": 1736.6761,
+"ema20": 1466.0152,
+"ema50": 1497.124,
+"ema200": 1734.2108,
 "bias": "bear"
 },
 "pdh": 1540.1,
 "pdl": 1412.3,
-"today_high": 1487.8,
+"today_high": 1490.7,
 "today_low": 1473.8,
 "midnight_open": 1478.8,
 "week_open": 1480.1,
 "swing_high": 1515.5,
-"swing_low": 1466.2,
+"swing_low": 1473.8,
 "sessions": {
 "asia": {
 "high": 1515.5,
 "low": 1466.2,
 "open": 1508.9,
+"done": true
+},
+"london": {
+"high": 1481.8,
+"low": 1479.6,
+"open": 1480.9,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 1476.8,
-"h": 1487.8,
-"l": 1476.5,
-"c": 1486.9,
-"bull": true,
-"range_atr": 0.63,
+"t": 1796886000000,
+"o": 1486.6,
+"h": 1490.7,
+"l": 1479.5,
+"c": 1480.9,
+"bull": false,
+"range_atr": 0.62,
 "displacement": false
 },
 "sweeps": [
@@ -1150,17 +1162,11 @@
 "t": 1796864400000
 }
 ],
-"chg_24h": 3.46,
-"chg_7d": -5.72
+"chg_24h": 2.52,
+"chg_7d": -5.7
 },
 "SOL": {
 "zth": [
-{
-"type": "5/5",
-"price": 62.885,
-"tags": 0,
-"born": 1796828400000
-},
 {
 "type": "3/5",
 "price": 62.784,
@@ -1178,12 +1184,6 @@
 "price": 62.323,
 "tags": 0,
 "born": 1796860800000
-},
-{
-"type": "ghost",
-"price": 61.886,
-"tags": 1,
-"born": 1796839200000
 },
 {
 "type": "ghost",
@@ -1222,15 +1222,9 @@
 "born": 1796871600000
 },
 {
-"type": "ghost",
-"price": 60.86,
-"tags": 3,
-"born": 1796655600000
-},
-{
-"type": "5/5",
+"type": "3/5",
 "price": 60.778,
-"tags": 1,
+"tags": 2,
 "born": 1796875200000
 },
 {
@@ -1276,6 +1270,12 @@
 "born": 1796770800000
 },
 {
+"type": "ghost",
+"price": 59.866,
+"tags": 2,
+"born": 1796767200000
+},
+{
 "type": "3/5",
 "price": 59.679,
 "tags": 2,
@@ -1288,6 +1288,12 @@
 "born": 1796792400000
 },
 {
+"type": "ghost",
+"price": 59.467,
+"tags": 2,
+"born": 1796716800000
+},
+{
 "type": "KEY",
 "price": 59.045,
 "tags": 0,
@@ -1298,60 +1304,66 @@
 "price": 58.73,
 "tags": 1,
 "born": 1796536800000
+},
+{
+"type": "KEY",
+"price": 58.492,
+"tags": 0,
+"born": 1796540400000
 }
 ],
 "regime": {
 "5m": {
 "regime": {
 "label": "ranging",
-"dir": "up",
-"adx": 13.27
+"dir": "down",
+"adx": 15.79
 },
 "align": {
-"label": "mixed",
-"ema20": 60.8441,
-"ema50": 60.9214,
-"ema200": 61.1944,
-"fanned": false
+"label": "bear",
+"ema20": 60.7458,
+"ema50": 60.8432,
+"ema200": 61.1671,
+"fanned": true
 },
-"rangePct": 1.898,
+"rangePct": 1.404,
 "impulse": null,
 "rsi": {
-"rsi": 57.21,
-"fast": 50.12,
-"slow": 48.05,
-"above": true,
-"below": false
+"rsi": 40.33,
+"fast": 43.02,
+"slow": 44.7,
+"above": false,
+"below": true
 },
 "adx2": {
-"fast": 13.27,
-"slow": 9.21,
+"fast": 15.79,
+"slow": 8.9,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
 "fastAbove": false,
 "slowAbove": false,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 67.68,
-"mfiZone": "strong up",
-"rsi": 57.21,
+"mfi": 37.67,
+"mfiZone": "strong down",
+"rsi": 40.33,
 "bb": {
-"basis": 60.82,
-"upper": 60.9737,
-"lower": 60.6663
+"basis": 60.7658,
+"upper": 60.9821,
+"lower": 60.5494
 },
 "pricePos": "inside",
 "last": {
-"i": 70,
+"i": 58,
 "t": 1796820600000,
 "side": "short"
 },
 "events": [
 {
-"i": 70,
+"i": 58,
 "t": 1796820600000,
 "side": "short"
 }
@@ -1362,48 +1374,48 @@
 "regime": {
 "label": "weakening",
 "dir": "down",
-"adx": 22.21
+"adx": 20.91
 },
 "align": {
 "label": "mixed",
-"ema20": 60.9528,
-"ema50": 61.1883,
-"ema200": 60.9008,
+"ema20": 60.8674,
+"ema50": 61.1156,
+"ema200": 60.9159,
 "fanned": false
 },
-"rangePct": 1.898,
+"rangePct": 1.404,
 "impulse": {
 "dir": "down",
-"start": 61.038,
-"end": 60.648,
-"startT": 1796882400000,
-"endT": 1796884200000,
-"len": 0.39,
-"retrace": 0.833,
-"nearestFib": 0.786,
+"start": 61.0,
+"end": 60.54,
+"startT": 1796886000000,
+"endT": 1796887800000,
+"len": 0.46,
+"retrace": 0.204,
+"nearestFib": 0.236,
 "goldenPocket": false,
 "fibs": {
-"0.236": 60.74,
-"0.382": 60.797,
-"0.5": 60.843,
-"0.618": 60.889,
-"0.705": 60.923,
-"0.786": 60.9545,
-"1": 61.038,
-"1.272": 60.5419,
-"1.618": 60.407
+"0.236": 60.6486,
+"0.382": 60.7157,
+"0.5": 60.77,
+"0.618": 60.8243,
+"0.705": 60.8643,
+"0.786": 60.9016,
+"1": 61.0,
+"1.272": 60.4149,
+"1.618": 60.2557
 }
 },
 "rsi": {
-"rsi": 48.14,
-"fast": 43.02,
-"slow": 42.98,
-"above": true,
-"below": false
+"rsi": 40.26,
+"fast": 42.04,
+"slow": 42.5,
+"above": false,
+"below": true
 },
 "adx2": {
-"fast": 22.21,
-"slow": 15.58,
+"fast": 20.91,
+"slow": 15.48,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -1413,13 +1425,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 41.66,
-"mfiZone": "weak down",
-"rsi": 48.14,
+"mfi": 22.49,
+"mfiZone": "strong down",
+"rsi": 40.26,
 "bb": {
-"basis": 60.8901,
-"upper": 61.1025,
-"lower": 60.6777
+"basis": 60.8418,
+"upper": 61.0862,
+"lower": 60.5973
 },
 "pricePos": "inside",
 "last": null,
@@ -1430,48 +1442,48 @@
 "regime": {
 "label": "ranging",
 "dir": "down",
-"adx": 19.95
+"adx": 19.89
 },
 "align": {
 "label": "mixed",
-"ema20": 61.181,
-"ema50": 60.8399,
-"ema200": 62.7808,
+"ema20": 61.1289,
+"ema50": 60.8319,
+"ema200": 62.7687,
 "fanned": false
 },
-"rangePct": 6.178,
+"rangePct": 5.471,
 "impulse": {
-"dir": "down",
-"start": 61.248,
-"end": 60.646,
-"startT": 1796871600000,
-"endT": 1796875200000,
-"len": 0.602,
-"retrace": 0.543,
-"nearestFib": 0.5,
+"dir": "up",
+"start": 60.646,
+"end": 61.038,
+"startT": 1796875200000,
+"endT": 1796882400000,
+"len": 0.392,
+"retrace": 1.031,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 60.7881,
-"0.382": 60.876,
-"0.5": 60.947,
-"0.618": 61.018,
-"0.705": 61.0704,
-"0.786": 61.1192,
-"1": 61.248,
-"1.272": 60.4823,
-"1.618": 60.274
+"0.236": 60.9455,
+"0.382": 60.8883,
+"0.5": 60.842,
+"0.618": 60.7957,
+"0.705": 60.7616,
+"0.786": 60.7299,
+"1": 60.646,
+"1.272": 61.1446,
+"1.618": 61.2803
 }
 },
 "rsi": {
-"rsi": 48.81,
-"fast": 50.37,
-"slow": 53.37,
+"rsi": 45.77,
+"fast": 49.45,
+"slow": 52.68,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 19.95,
-"slow": 10.19,
+"fast": 19.89,
+"slow": 10.03,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -1480,34 +1492,34 @@
 "dir": "down"
 },
 "strength": {
-"market": 2.52,
-"ref": 2.57,
-"diff": -0.06,
+"market": 0.61,
+"ref": 0.44,
+"diff": 0.17,
 "bars": 24
 },
 "og": {
-"mfi": 42.75,
+"mfi": 44.61,
 "mfiZone": "weak down",
-"rsi": 48.81,
+"rsi": 45.77,
 "bb": {
-"basis": 61.6353,
-"upper": 63.0683,
-"lower": 60.2023
+"basis": 61.6324,
+"upper": 63.0732,
+"lower": 60.1916
 },
 "pricePos": "inside",
 "last": {
-"i": 211,
+"i": 210,
 "t": 1796436000000,
 "side": "long"
 },
 "events": [
 {
-"i": 174,
+"i": 173,
 "t": 1796302800000,
 "side": "long"
 },
 {
-"i": 211,
+"i": 210,
 "t": 1796436000000,
 "side": "long"
 }
@@ -1518,27 +1530,27 @@
 "regime": {
 "label": "weakening",
 "dir": "down",
-"adx": 25.26
+"adx": 23.76
 },
 "align": {
 "label": "bear",
-"ema20": 60.865,
-"ema50": 62.8441,
-"ema200": 72.9268,
+"ema20": 60.843,
+"ema50": 62.7574,
+"ema200": 72.8114,
 "fanned": true
 },
-"rangePct": 6.425,
+"rangePct": 5.471,
 "impulse": null,
 "rsi": {
-"rsi": 48.53,
-"fast": 49.39,
-"slow": 46.36,
+"rsi": 47.95,
+"fast": 49.11,
+"slow": 46.51,
 "above": false,
 "below": false
 },
 "adx2": {
-"fast": 25.26,
-"slow": 30.34,
+"fast": 23.76,
+"slow": 30.0,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -1548,13 +1560,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 53.59,
+"mfi": 55.62,
 "mfiZone": "strong up",
-"rsi": 48.53,
+"rsi": 47.95,
 "bb": {
-"basis": 60.6002,
-"upper": 62.8957,
-"lower": 58.3047
+"basis": 60.5729,
+"upper": 62.8531,
+"lower": 58.2927
 },
 "pricePos": "inside",
 "last": null,
@@ -1565,7 +1577,7 @@
 "inev": {
 "table": "\u2014",
 "aligned": {
-"5m": false,
+"5m": true,
 "15m": false,
 "1h": false,
 "4h": true
@@ -1633,36 +1645,36 @@
 }
 ],
 "book": {
-"bid_usd": 160040.0,
-"ask_usd": 70044.0,
-"imbalance": 0.391,
-"best_bid": 60.974,
-"best_ask": 60.975,
+"bid_usd": 14728.0,
+"ask_usd": 548101.0,
+"imbalance": -0.948,
+"best_bid": 60.581,
+"best_ask": 60.582,
 "levels": 10
 },
 "feed": "SOL",
-"last": 60.975,
-"mfp_est": 60.975,
+"last": 60.587,
+"mfp_est": 60.587,
 "offset": 0.0,
-"atr_15m": 0.2255,
-"atr_1h": 0.7754,
-"atr_4h": 1.5901,
+"atr_15m": 0.199,
+"atr_1h": 0.7629,
+"atr_4h": 1.5262,
 "tf_1h": {
-"ema20": 61.1614,
-"ema50": 60.8452,
-"ema200": 62.7629,
+"ema20": 61.0773,
+"ema50": 60.8223,
+"ema200": 62.747,
 "bias": "mixed"
 },
 "tf_4h": {
-"ema20": 60.8755,
-"ema50": 62.7708,
-"ema200": 72.8079,
+"ema20": 60.8187,
+"ema50": 62.6723,
+"ema200": 72.6897,
 "bias": "bear"
 },
 "pdh": 63.223,
 "pdl": 59.317,
 "today_high": 61.038,
-"today_low": 60.648,
+"today_low": 60.524,
 "midnight_open": 60.859,
 "week_open": 61.747,
 "swing_high": 62.479,
@@ -1672,17 +1684,23 @@
 "high": 62.479,
 "low": 60.229,
 "open": 62.192,
+"done": true
+},
+"london": {
+"high": 60.629,
+"low": 60.524,
+"open": 60.629,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 60.744,
-"h": 61.038,
-"l": 60.648,
-"c": 60.973,
-"bull": true,
-"range_atr": 0.5,
+"t": 1796886000000,
+"o": 60.971,
+"h": 61.0,
+"l": 60.54,
+"c": 60.634,
+"bull": false,
+"range_atr": 0.6,
 "displacement": false
 },
 "sweeps": [],
@@ -1706,8 +1724,8 @@
 "t": 1796864400000
 }
 ],
-"chg_24h": 1.17,
-"chg_7d": -9.05
+"chg_24h": 0.12,
+"chg_7d": -9.48
 },
 "Gold": {
 "zth": [
@@ -1716,18 +1734,6 @@
 "price": 3850.3,
 "tags": 0,
 "born": 1796850000000
-},
-{
-"type": "ghost",
-"price": 3813.2,
-"tags": 0,
-"born": 1796601600000
-},
-{
-"type": "ghost",
-"price": 3805.8,
-"tags": 1,
-"born": 1796587200000
 },
 {
 "type": "ghost",
@@ -1744,7 +1750,7 @@
 {
 "type": "ghost",
 "price": 3783.5,
-"tags": 0,
+"tags": 1,
 "born": 1796871600000
 },
 {
@@ -1808,6 +1814,18 @@
 "born": 1796317200000
 },
 {
+"type": "ghost",
+"price": 3736.9,
+"tags": 1,
+"born": 1796338800000
+},
+{
+"type": "ghost",
+"price": 3734.6,
+"tags": 2,
+"born": 1796335200000
+},
+{
 "type": "3/5",
 "price": 3729.4,
 "tags": 2,
@@ -1817,55 +1835,55 @@
 "regime": {
 "5m": {
 "regime": {
-"label": "weakening",
-"dir": "up",
-"adx": 23.37
+"label": "ranging",
+"dir": "down",
+"adx": 19.47
 },
 "align": {
-"label": "mixed",
-"ema20": 3782.1209,
-"ema50": 3785.6283,
-"ema200": 3789.0825,
-"fanned": false
+"label": "bear",
+"ema20": 3777.3577,
+"ema50": 3782.0052,
+"ema200": 3788.2935,
+"fanned": true
 },
-"rangePct": 1.63,
+"rangePct": 1.152,
 "impulse": null,
 "rsi": {
-"rsi": 54.05,
-"fast": 46.06,
-"slow": 45.89,
-"above": true,
-"below": false
+"rsi": 33.9,
+"fast": 40.72,
+"slow": 43.24,
+"above": false,
+"below": true
 },
 "adx2": {
-"fast": 23.37,
-"slow": 11.41,
+"fast": 19.47,
+"slow": 11.53,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
-"fastAbove": true,
+"fastAbove": false,
 "slowAbove": false,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 38.67,
-"mfiZone": "weak down",
-"rsi": 54.05,
+"mfi": 27.81,
+"mfiZone": "strong down",
+"rsi": 33.9,
 "bb": {
-"basis": 3782.135,
-"upper": 3797.3781,
-"lower": 3766.8919
+"basis": 3777.66,
+"upper": 3786.6084,
+"lower": 3768.7116
 },
-"pricePos": "inside",
+"pricePos": "below lower",
 "last": {
-"i": 147,
+"i": 135,
 "t": 1796843700000,
 "side": "long"
 },
 "events": [
 {
-"i": 147,
+"i": 135,
 "t": 1796843700000,
 "side": "long"
 }
@@ -1876,48 +1894,48 @@
 "regime": {
 "label": "ranging",
 "dir": "down",
-"adx": 15.44
+"adx": 16.09
 },
 "align": {
 "label": "mixed",
-"ema20": 3786.6948,
-"ema50": 3790.5528,
-"ema200": 3782.1205,
+"ema20": 3783.0427,
+"ema50": 3788.4013,
+"ema200": 3783.1752,
 "fanned": false
 },
-"rangePct": 1.63,
+"rangePct": 1.152,
 "impulse": {
-"dir": "down",
-"start": 3802.4,
-"end": 3769.8,
-"startT": 1796879700000,
-"endT": 1796882400000,
-"len": 32.6,
-"retrace": 0.497,
-"nearestFib": 0.5,
+"dir": "up",
+"start": 3769.8,
+"end": 3782.6,
+"startT": 1796882400000,
+"endT": 1796887800000,
+"len": 12.8,
+"retrace": 1.18,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 3777.4936,
-"0.382": 3782.2532,
-"0.5": 3786.1,
-"0.618": 3789.9468,
-"0.705": 3792.783,
-"0.786": 3795.4236,
-"1": 3802.4,
-"1.272": 3760.9328,
-"1.618": 3749.6532
+"0.236": 3779.5792,
+"0.382": 3777.7104,
+"0.5": 3776.2,
+"0.618": 3774.6896,
+"0.705": 3773.576,
+"0.786": 3772.5392,
+"1": 3769.8,
+"1.272": 3786.0816,
+"1.618": 3790.5104
 }
 },
 "rsi": {
-"rsi": 48.51,
-"fast": 46.0,
-"slow": 46.57,
+"rsi": 38.87,
+"fast": 44.0,
+"slow": 45.45,
 "above": false,
-"below": false
+"below": true
 },
 "adx2": {
-"fast": 15.44,
-"slow": 9.91,
+"fast": 16.09,
+"slow": 9.99,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -1927,15 +1945,15 @@
 },
 "strength": null,
 "og": {
-"mfi": 68.04,
-"mfiZone": "strong up",
-"rsi": 48.51,
+"mfi": 51.39,
+"mfiZone": "weak up",
+"rsi": 38.87,
 "bb": {
-"basis": 3783.275,
-"upper": 3802.5129,
-"lower": 3764.0371
+"basis": 3784.145,
+"upper": 3800.6592,
+"lower": 3767.6308
 },
-"pricePos": "inside",
+"pricePos": "below lower",
 "last": null,
 "events": []
 }
@@ -1944,27 +1962,27 @@
 "regime": {
 "label": "ranging",
 "dir": "down",
-"adx": 17.79
+"adx": 18.21
 },
 "align": {
 "label": "mixed",
-"ema20": 3791.8722,
-"ema50": 3784.9701,
-"ema200": 3747.7001,
+"ema20": 3789.551,
+"ema50": 3784.285,
+"ema200": 3748.1715,
 "fanned": false
 },
-"rangePct": 3.534,
+"rangePct": 3.551,
 "impulse": null,
 "rsi": {
-"rsi": 48.83,
-"fast": 51.4,
-"slow": 53.13,
+"rsi": 44.0,
+"fast": 49.92,
+"slow": 52.3,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 17.79,
-"slow": 12.33,
+"fast": 18.21,
+"slow": 12.36,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -1974,13 +1992,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 47.08,
+"mfi": 47.52,
 "mfiZone": "weak down",
-"rsi": 48.83,
+"rsi": 44.0,
 "bb": {
-"basis": 3796.01,
-"upper": 3840.8547,
-"lower": 3751.1653
+"basis": 3795.49,
+"upper": 3841.3914,
+"lower": 3749.5886
 },
 "pricePos": "inside",
 "last": null,
@@ -1991,27 +2009,27 @@
 "regime": {
 "label": "ranging",
 "dir": "up",
-"adx": 19.16
+"adx": 18.81
 },
 "align": {
 "label": "mixed",
-"ema20": 3779.5391,
-"ema50": 3749.5428,
-"ema200": 3774.7819,
+"ema20": 3778.3925,
+"ema50": 3750.2471,
+"ema200": 3774.704,
 "fanned": false
 },
-"rangePct": 3.54,
+"rangePct": 3.551,
 "impulse": null,
 "rsi": {
-"rsi": 51.49,
-"fast": 55.92,
-"slow": 56.28,
+"rsi": 48.74,
+"fast": 54.49,
+"slow": 55.6,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 19.16,
-"slow": 16.36,
+"fast": 18.81,
+"slow": 16.32,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -2021,23 +2039,23 @@
 },
 "strength": null,
 "og": {
-"mfi": 62.9,
+"mfi": 59.38,
 "mfiZone": "weak up",
-"rsi": 51.49,
+"rsi": 48.74,
 "bb": {
-"basis": 3778.86,
-"upper": 3814.0817,
-"lower": 3743.6383
+"basis": 3776.63,
+"upper": 3808.6535,
+"lower": 3744.6065
 },
 "pricePos": "inside",
 "last": {
-"i": 73,
+"i": 72,
 "t": 1792742400000,
 "side": "long"
 },
 "events": [
 {
-"i": 73,
+"i": 72,
 "t": 1792742400000,
 "side": "long"
 }
@@ -2048,7 +2066,7 @@
 "inev": {
 "table": "\u2014",
 "aligned": {
-"5m": false,
+"5m": true,
 "15m": false,
 "1h": false,
 "4h": false
@@ -2115,37 +2133,30 @@
 }
 }
 ],
-"book": {
-"bid_usd": 544786.0,
-"ask_usd": 804168.0,
-"imbalance": -0.192,
-"best_bid": 3785.0,
-"best_ask": 3785.1,
-"levels": 10
-},
+"book": null,
 "feed": "xyz:GOLD",
-"last": 3785.1,
-"mfp_est": 3791.5,
+"last": 3766.4,
+"mfp_est": 3772.8,
 "offset": 6.4,
-"atr_15m": 8.3857,
-"atr_1h": 32.45,
-"atr_4h": 43.1929,
+"atr_15m": 8.2714,
+"atr_1h": 33.2,
+"atr_4h": 41.0786,
 "tf_1h": {
-"ema20": 3791.2272,
-"ema50": 3784.9752,
-"ema200": 3748.0723,
+"ema20": 3787.3461,
+"ema50": 3783.5836,
+"ema200": 3748.3529,
 "bias": "bull"
 },
 "tf_4h": {
-"ema20": 3780.0687,
-"ema50": 3750.9372,
-"ema200": 3774.8846,
+"ema20": 3777.2504,
+"ema50": 3750.8805,
+"ema200": 3774.6214,
 "bias": "mixed"
 },
 "pdh": 3853.0,
 "pdl": 3719.2,
 "today_high": 3802.4,
-"today_low": 3769.8,
+"today_low": 3765.4,
 "midnight_open": 3796.9,
 "week_open": 3767.2,
 "swing_high": 3802.6,
@@ -2155,39 +2166,26 @@
 "high": 3843.2,
 "low": 3755.6,
 "open": 3831.1,
+"done": true
+},
+"london": {
+"high": 3768.7,
+"low": 3765.4,
+"open": 3767.5,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 3781.5,
-"h": 3786.7,
-"l": 3769.8,
-"c": 3786.0,
-"bull": true,
-"range_atr": 0.52,
+"t": 1796886000000,
+"o": 3785.9,
+"h": 3786.6,
+"l": 3765.6,
+"c": 3767.5,
+"bull": false,
+"range_atr": 0.63,
 "displacement": false
 },
-"sweeps": [
-{
-"level": "week open",
-"price": 3767.2,
-"side": "low",
-"t": 1796868000000,
-"wick": 3759.2,
-"close": 3783.5,
-"depth_atr": 0.25
-},
-{
-"level": "swing high",
-"price": 3802.6,
-"side": "high",
-"t": 1796864400000,
-"wick": 3817.3,
-"close": 3762.7,
-"depth_atr": 0.45
-}
-],
+"sweeps": [],
 "fvgs": [
 {
 "kind": "bear",
@@ -2196,8 +2194,8 @@
 "t": 1796864400000
 }
 ],
-"chg_24h": 0.44,
-"chg_7d": 3.32
+"chg_24h": -0.26,
+"chg_7d": 3.09
 },
 "Silver": {
 "zth": [
@@ -2206,30 +2204,6 @@
 "price": 47.16,
 "tags": 0,
 "born": 1796850000000
-},
-{
-"type": "ghost",
-"price": 45.824,
-"tags": 1,
-"born": 1796835600000
-},
-{
-"type": "ghost",
-"price": 45.722,
-"tags": 2,
-"born": 1796724000000
-},
-{
-"type": "ghost",
-"price": 45.719,
-"tags": 3,
-"born": 1796720400000
-},
-{
-"type": "ghost",
-"price": 45.695,
-"tags": 2,
-"born": 1796731200000
 },
 {
 "type": "ghost",
@@ -2280,16 +2254,40 @@
 "born": 1796806800000
 },
 {
+"type": "ghost",
+"price": 45.244,
+"tags": 0,
+"born": 1796817600000
+},
+{
+"type": "ghost",
+"price": 45.06,
+"tags": 3,
+"born": 1796778000000
+},
+{
 "type": "5/5",
 "price": 45.051,
 "tags": 0,
 "born": 1796868000000
 },
 {
+"type": "ghost",
+"price": 45.003,
+"tags": 3,
+"born": 1796749200000
+},
+{
 "type": "KEY",
 "price": 44.886,
 "tags": 0,
 "born": 1796799600000
+},
+{
+"type": "ghost",
+"price": 44.873,
+"tags": 0,
+"born": 1796774400000
 },
 {
 "type": "5/5",
@@ -2308,34 +2306,52 @@
 "price": 44.197,
 "tags": 2,
 "born": 1796259600000
+},
+{
+"type": "3/5",
+"price": 43.392,
+"tags": 1,
+"born": 1796374800000
+},
+{
+"type": "5/5",
+"price": 43.322,
+"tags": 0,
+"born": 1796378400000
+},
+{
+"type": "KEY",
+"price": 43.157,
+"tags": 0,
+"born": 1796371200000
 }
 ],
 "regime": {
 "5m": {
 "regime": {
-"label": "weakening",
+"label": "trending",
 "dir": "down",
-"adx": 25.89
+"adx": 25.46
 },
 "align": {
-"label": "mixed",
-"ema20": 45.5244,
-"ema50": 45.6303,
-"ema200": 45.8035,
-"fanned": false
+"label": "bear",
+"ema20": 45.4074,
+"ema50": 45.5305,
+"ema200": 45.7646,
+"fanned": true
 },
-"rangePct": 3.959,
+"rangePct": 2.153,
 "impulse": null,
 "rsi": {
-"rsi": 49.44,
-"fast": 43.46,
-"slow": 44.63,
+"rsi": 32.08,
+"fast": 38.22,
+"slow": 40.84,
 "above": false,
-"below": false
+"below": true
 },
 "adx2": {
-"fast": 25.89,
-"slow": 13.22,
+"fast": 25.46,
+"slow": 14.67,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -2345,23 +2361,23 @@
 },
 "strength": null,
 "og": {
-"mfi": 12.8,
-"mfiZone": "weak down",
-"rsi": 49.44,
+"mfi": 22.34,
+"mfiZone": "strong down",
+"rsi": 32.08,
 "bb": {
-"basis": 45.5378,
-"upper": 45.8614,
-"lower": 45.2141
+"basis": 45.4023,
+"upper": 45.5397,
+"lower": 45.2649
 },
-"pricePos": "inside",
+"pricePos": "below lower",
 "last": {
-"i": 147,
+"i": 135,
 "t": 1796843700000,
 "side": "long"
 },
 "events": [
 {
-"i": 147,
+"i": 135,
 "t": 1796843700000,
 "side": "long"
 }
@@ -2370,66 +2386,66 @@
 },
 "15m": {
 "regime": {
-"label": "ranging",
+"label": "building",
 "dir": "down",
-"adx": 19.83
+"adx": 20.02
 },
 "align": {
 "label": "mixed",
-"ema20": 45.6585,
-"ema50": 45.8201,
-"ema200": 45.6614,
+"ema20": 45.5567,
+"ema50": 45.7513,
+"ema200": 45.6722,
 "fanned": false
 },
-"rangePct": 3.959,
+"rangePct": 2.153,
 "impulse": {
-"dir": "down",
-"start": 46.021,
-"end": 45.319,
-"startT": 1796879700000,
-"endT": 1796884200000,
-"len": 0.702,
-"retrace": 0.319,
-"nearestFib": 0.382,
+"dir": "up",
+"start": 45.319,
+"end": 45.582,
+"startT": 1796884200000,
+"endT": 1796885100000,
+"len": 0.263,
+"retrace": 1.293,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
-"0.236": 45.4847,
-"0.382": 45.5872,
-"0.5": 45.67,
-"0.618": 45.7528,
-"0.705": 45.8139,
-"0.786": 45.8708,
-"1": 46.021,
-"1.272": 45.1281,
-"1.618": 44.8852
+"0.236": 45.5199,
+"0.382": 45.4815,
+"0.5": 45.4505,
+"0.618": 45.4195,
+"0.705": 45.3966,
+"0.786": 45.3753,
+"1": 45.319,
+"1.272": 45.6535,
+"1.618": 45.7445
 }
 },
 "rsi": {
-"rsi": 44.86,
-"fast": 43.38,
-"slow": 44.46,
+"rsi": 37.64,
+"fast": 41.39,
+"slow": 43.13,
 "above": false,
-"below": false
+"below": true
 },
 "adx2": {
-"fast": 19.83,
-"slow": 14.82,
+"fast": 20.02,
+"slow": 14.87,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
-"fastAbove": false,
+"fastAbove": true,
 "slowAbove": false,
 "dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 35.66,
-"mfiZone": "weak down",
-"rsi": 44.86,
+"mfi": 28.3,
+"mfiZone": "strong down",
+"rsi": 37.64,
 "bb": {
-"basis": 45.5665,
-"upper": 45.9517,
-"lower": 45.1813
+"basis": 45.5739,
+"upper": 45.9267,
+"lower": 45.221
 },
 "pricePos": "inside",
 "last": null,
@@ -2440,16 +2456,16 @@
 "regime": {
 "label": "building",
 "dir": "down",
-"adx": 21.66
+"adx": 22.25
 },
 "align": {
 "label": "mixed",
-"ema20": 45.8523,
-"ema50": 45.7189,
-"ema200": 45.2626,
+"ema20": 45.7942,
+"ema50": 45.7002,
+"ema200": 45.2749,
 "fanned": false
 },
-"rangePct": 5.691,
+"rangePct": 5.729,
 "impulse": {
 "dir": "up",
 "start": 45.458,
@@ -2457,8 +2473,8 @@
 "startT": 1796875200000,
 "endT": 1796878800000,
 "len": 0.563,
-"retrace": 0.849,
-"nearestFib": 0.786,
+"retrace": 1.384,
+"nearestFib": 1.0,
 "goldenPocket": false,
 "fibs": {
 "0.236": 45.8881,
@@ -2473,15 +2489,15 @@
 }
 },
 "rsi": {
-"rsi": 46.25,
-"fast": 51.09,
-"slow": 53.65,
+"rsi": 42.65,
+"fast": 49.4,
+"slow": 52.65,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 21.66,
-"slow": 13.03,
+"fast": 22.25,
+"slow": 13.32,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -2491,13 +2507,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 31.83,
-"mfiZone": "strong down",
-"rsi": 46.25,
+"mfi": 31.95,
+"mfiZone": "weak down",
+"rsi": 42.65,
 "bb": {
-"basis": 46.0018,
-"upper": 47.2082,
-"lower": 44.7953
+"basis": 46.0017,
+"upper": 47.2083,
+"lower": 44.7951
 },
 "pricePos": "inside",
 "last": null,
@@ -2508,27 +2524,27 @@
 "regime": {
 "label": "ranging",
 "dir": "up",
-"adx": 15.14
+"adx": 15.41
 },
 "align": {
 "label": "mixed",
-"ema20": 45.6881,
-"ema50": 45.3184,
-"ema200": 46.4363,
+"ema20": 45.6456,
+"ema50": 45.3154,
+"ema200": 46.424,
 "fanned": false
 },
-"rangePct": 5.695,
+"rangePct": 5.729,
 "impulse": null,
 "rsi": {
-"rsi": 49.02,
-"fast": 52.57,
-"slow": 52.37,
+"rsi": 46.72,
+"fast": 51.4,
+"slow": 51.86,
 "above": false,
-"below": false
+"below": true
 },
 "adx2": {
-"fast": 15.14,
-"slow": 12.68,
+"fast": 15.41,
+"slow": 12.76,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -2538,13 +2554,13 @@
 },
 "strength": null,
 "og": {
-"mfi": 47.25,
+"mfi": 43.19,
 "mfiZone": "strong down",
-"rsi": 49.02,
+"rsi": 46.72,
 "bb": {
-"basis": 45.6283,
-"upper": 46.7385,
-"lower": 44.5182
+"basis": 45.5447,
+"upper": 46.4951,
+"lower": 44.5943
 },
 "pricePos": "inside",
 "last": null,
@@ -2555,14 +2571,13 @@
 "inev": {
 "table": "\u2014",
 "aligned": {
-"5m": false,
+"5m": true,
 "15m": false,
 "1h": false,
 "4h": false
 },
 "eligible": [],
 "blockers": [
-"regime",
 "alignment"
 ],
 "not_modelled": [
@@ -2623,56 +2638,62 @@
 }
 ],
 "book": {
-"bid_usd": 374096.0,
-"ask_usd": 651545.0,
-"imbalance": -0.271,
-"best_bid": 45.532,
-"best_ask": 45.534,
+"bid_usd": 123452.0,
+"ask_usd": 454709.0,
+"imbalance": -0.573,
+"best_bid": 45.231,
+"best_ask": 45.232,
 "levels": 10
 },
 "feed": "xyz:SILVER",
-"last": 45.525,
-"mfp_est": 45.525,
+"last": 45.225,
+"mfp_est": 45.225,
 "offset": 0.0,
-"atr_15m": 0.189,
-"atr_1h": 0.7086,
-"atr_4h": 0.9605,
+"atr_15m": 0.1793,
+"atr_1h": 0.7151,
+"atr_4h": 0.9019,
 "tf_1h": {
-"ema20": 45.8211,
-"ema50": 45.7113,
-"ema200": 45.2652,
+"ema20": 45.7399,
+"ema50": 45.6815,
+"ema200": 45.2744,
 "bias": "bull"
 },
 "tf_4h": {
-"ema20": 45.6726,
-"ema50": 45.3265,
-"ema200": 46.4272,
+"ema20": 45.6055,
+"ema50": 45.3118,
+"ema200": 46.4121,
 "bias": "mixed"
 },
 "pdh": 47.278,
 "pdl": 44.686,
 "today_high": 46.021,
-"today_low": 45.309,
+"today_low": 45.18,
 "midnight_open": 45.835,
 "week_open": 45.839,
-"swing_high": 47.278,
+"swing_high": 46.021,
 "swing_low": 44.884,
 "sessions": {
 "asia": {
 "high": 47.109,
 "low": 44.884,
 "open": 46.983,
+"done": true
+},
+"london": {
+"high": 45.292,
+"low": 45.18,
+"open": 45.241,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 45.576,
-"h": 45.669,
-"l": 45.309,
-"c": 45.543,
+"t": 1796886000000,
+"o": 45.524,
+"h": 45.545,
+"l": 45.24,
+"c": 45.242,
 "bull": false,
-"range_atr": 0.51,
+"range_atr": 0.43,
 "displacement": false
 },
 "sweeps": [
@@ -2683,7 +2704,7 @@
 "t": 1796878800000,
 "wick": 46.021,
 "close": 45.571,
-"depth_atr": 0.26
+"depth_atr": 0.25
 }
 ],
 "fvgs": [
@@ -2694,346 +2715,202 @@
 "t": 1796864400000
 }
 ],
-"chg_24h": 0.45,
-"chg_7d": -0.37
+"chg_24h": -0.14,
+"chg_7d": -0.1
 },
-"Crude": {
+"S&P 500": {
 "zth": [
 {
-"type": "3/5",
-"price": 82.635,
-"tags": 1,
-"born": 1796446800000
+"type": "KEY",
+"price": 7333.7,
+"tags": 0,
+"born": 1796403600000
+},
+{
+"type": "5/5",
+"price": 7318.0,
+"tags": 0,
+"born": 1796587200000
 },
 {
 "type": "KEY",
-"price": 82.589,
+"price": 7316.7,
 "tags": 0,
-"born": 1796828400000
+"born": 1796601600000
+},
+{
+"type": "5/5",
+"price": 7296.5,
+"tags": 0,
+"born": 1796637600000
+},
+{
+"type": "5/5",
+"price": 7295.2,
+"tags": 0,
+"born": 1796644800000
 },
 {
 "type": "ghost",
-"price": 82.126,
-"tags": 3,
-"born": 1796400000000
-},
-{
-"type": "ghost",
-"price": 82.08,
+"price": 7245.3,
 "tags": 2,
-"born": 1796727600000
+"born": 1796770800000
 },
 {
-"type": "ghost",
-"price": 82.037,
-"tags": 1,
-"born": 1796792400000
-},
-{
-"type": "KEY",
-"price": 81.891,
-"tags": 0,
+"type": "3/5",
+"price": 7244.6,
+"tags": 2,
 "born": 1796842800000
 },
 {
-"type": "KEY",
-"price": 81.8,
-"tags": 0,
-"born": 1796853600000
-},
-{
-"type": "3/5",
-"price": 81.736,
+"type": "ghost",
+"price": 7233.5,
 "tags": 1,
-"born": 1796857200000
+"born": 1796839200000
 },
 {
 "type": "ghost",
-"price": 81.601,
-"tags": 2,
-"born": 1796814000000
+"price": 7223.4,
+"tags": 1,
+"born": 1796806800000
 },
 {
 "type": "ghost",
-"price": 81.555,
-"tags": 3,
-"born": 1796756400000
-},
-{
-"type": "ghost",
-"price": 81.522,
-"tags": 2,
-"born": 1796799600000
-},
-{
-"type": "ghost",
-"price": 81.492,
+"price": 7222.3,
 "tags": 0,
 "born": 1796846400000
 },
 {
-"type": "5/5",
-"price": 81.163,
-"tags": 0,
-"born": 1796871600000
-},
-{
-"type": "KEY",
-"price": 81.077,
-"tags": 0,
-"born": 1796745600000
-},
-{
 "type": "ghost",
-"price": 81.056,
+"price": 7218.0,
 "tags": 0,
-"born": 1796709600000
-},
-{
-"type": "ghost",
-"price": 80.991,
-"tags": 3,
-"born": 1796677200000
-},
-{
-"type": "ghost",
-"price": 80.955,
-"tags": 3,
-"born": 1796691600000
-},
-{
-"type": "3/5",
-"price": 80.89,
-"tags": 1,
-"born": 1796695200000
-},
-{
-"type": "KEY",
-"price": 80.816,
-"tags": 0,
-"born": 1796713200000
-}
-],
-"regime": {},
-"inev": null,
-"rails": [
-{
-"day": "2026-12-09",
-"fcr": {
-"high": 82.785,
-"low": 82.214,
-"t": 1796826600000
-},
-"open930": {
-"price": 82.231,
-"t": 1796826600000
-},
-"close1600": {
-"price": 81.631,
-"t": 1796849100000
-},
-"close1700": {
-"price": 81.811,
-"t": 1796852700000
-},
-"open1800": {
-"price": 81.736,
-"t": 1796857200000
-}
-},
-{
-"day": "2026-12-08",
-"fcr": {
-"high": 81.318,
-"low": 81.1,
-"t": 1796740200000
-},
-"open930": {
-"price": 81.14,
-"t": 1796740200000
-},
-"close1600": {
-"price": 81.832,
-"t": 1796762700000
-},
-"close1700": {
-"price": 81.904,
-"t": 1796766300000
-},
-"open1800": {
-"price": 81.739,
-"t": 1796770800000
-}
-}
-],
-"book": null,
-"feed": "xyz:CL",
-"last": 81.55,
-"mfp_est": 81.67,
-"offset": 0.12,
-"atr_15m": 0.1323,
-"atr_1h": 0.3792,
-"atr_4h": 0.8851,
-"tf_1h": {
-"ema20": 81.5987,
-"ema50": 81.7775,
-"ema200": 82.8121,
-"bias": "bear"
-},
-"tf_4h": {
-"ema20": 81.9949,
-"ema50": 82.7533,
-"ema200": 85.4894,
-"bias": "bear"
-},
-"pdh": 82.785,
-"pdl": 80.624,
-"today_high": 81.7,
-"today_low": 81.307,
-"midnight_open": 81.517,
-"week_open": 84.302,
-"swing_high": 82.785,
-"swing_low": 80.624,
-"sessions": {
-"asia": {
-"high": 81.784,
-"low": 80.624,
-"open": 81.736,
-"done": false
-}
-},
-"last_closed_1h": {
-"t": 1796882400000,
-"o": 81.518,
-"h": 81.7,
-"l": 81.456,
-"c": 81.591,
-"bull": true,
-"range_atr": 0.64,
-"displacement": false
-},
-"sweeps": [],
-"fvgs": [
-{
-"kind": "bear",
-"lo": 82.101,
-"hi": 82.201,
-"t": 1796828400000
-}
-],
-"chg_24h": -0.81,
-"chg_7d": -6.0
-},
-"Brent": {
-"zth": [
-{
-"type": "ghost",
-"price": 89.793,
-"tags": 2,
-"born": 1796792400000
-},
-{
-"type": "ghost",
-"price": 89.224,
-"tags": 0,
-"born": 1796799600000
-},
-{
-"type": "5/5",
-"price": 89.104,
-"tags": 1,
 "born": 1796814000000
 },
 {
-"type": "ghost",
-"price": 89.041,
-"tags": 3,
-"born": 1796709600000
+"type": "3/5",
+"price": 7214.1,
+"tags": 2,
+"born": 1796817600000
 },
 {
-"type": "KEY",
-"price": 88.9,
-"tags": 0,
-"born": 1796842800000
+"type": "ghost",
+"price": 7213.4,
+"tags": 3,
+"born": 1796796000000
 },
 {
 "type": "3/5",
-"price": 88.839,
-"tags": 2,
-"born": 1796853600000
-},
-{
-"type": "ghost",
-"price": 88.718,
-"tags": 3,
-"born": 1796835600000
-},
-{
-"type": "ghost",
-"price": 88.47,
-"tags": 0,
-"born": 1796846400000
+"price": 7211.7,
+"tags": 1,
+"born": 1796878800000
 },
 {
 "type": "5/5",
-"price": 88.14,
+"price": 7210.3,
 "tags": 0,
+"born": 1796882400000
+},
+{
+"type": "3/5",
+"price": 7209.8,
+"tags": 1,
 "born": 1796871600000
+},
+{
+"type": "ghost",
+"price": 7209.1,
+"tags": 1,
+"born": 1796799600000
+},
+{
+"type": "ghost",
+"price": 7206.8,
+"tags": 0,
+"born": 1796792400000
+},
+{
+"type": "3/5",
+"price": 7205.8,
+"tags": 2,
+"born": 1796688000000
+},
+{
+"type": "ghost",
+"price": 7203.0,
+"tags": 2,
+"born": 1796666400000
+},
+{
+"type": "ghost",
+"price": 7202.3,
+"tags": 0,
+"born": 1796673600000
+},
+{
+"type": "5/5",
+"price": 7183.8,
+"tags": 0,
+"born": 1796868000000
 }
 ],
 "regime": {
 "5m": {
 "regime": {
 "label": "ranging",
-"dir": "up",
-"adx": 14.39
+"dir": "down",
+"adx": 11.41
 },
 "align": {
 "label": "mixed",
-"ema20": 88.5671,
-"ema50": 88.4962,
-"ema200": 88.6774,
+"ema20": 7215.274,
+"ema50": 7214.3533,
+"ema200": 7225.2723,
 "fanned": false
 },
-"rangePct": 1.304,
+"rangePct": 0.588,
 "impulse": null,
 "rsi": {
-"rsi": 54.93,
-"fast": 56.85,
-"slow": 56.45,
+"rsi": 45.51,
+"fast": 54.63,
+"slow": 54.54,
 "above": false,
 "below": false
 },
 "adx2": {
-"fast": 14.39,
-"slow": 10.37,
+"fast": 11.41,
+"slow": 11.17,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
 "fastAbove": false,
 "slowAbove": false,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 46.66,
-"mfiZone": "strong down",
-"rsi": 54.93,
+"mfi": 60.37,
+"mfiZone": "weak up",
+"rsi": 45.51,
 "bb": {
-"basis": 88.5571,
-"upper": 88.7219,
-"lower": 88.3922
+"basis": 7215.41,
+"upper": 7226.0104,
+"lower": 7204.8096
 },
 "pricePos": "inside",
 "last": {
-"i": 226,
-"t": 1796867400000,
+"i": 215,
+"t": 1796867700000,
 "side": "long"
 },
 "events": [
 {
-"i": 226,
-"t": 1796867400000,
+"i": 138,
+"t": 1796844600000,
+"side": "long"
+},
+{
+"i": 215,
+"t": 1796867700000,
 "side": "long"
 }
 ]
@@ -3041,66 +2918,66 @@
 },
 "15m": {
 "regime": {
-"label": "ranging",
-"dir": "up",
-"adx": 19.47
+"label": "weakening",
+"dir": "down",
+"adx": 27.05
 },
 "align": {
-"label": "mixed",
-"ema20": 88.4938,
-"ema50": 88.6072,
-"ema200": 89.317,
-"fanned": false
+"label": "bear",
+"ema20": 7214.9281,
+"ema50": 7223.3307,
+"ema200": 7234.6696,
+"fanned": true
 },
-"rangePct": 1.304,
+"rangePct": 0.588,
 "impulse": {
-"dir": "down",
-"start": 88.644,
-"end": 88.503,
-"startT": 1796883300000,
-"endT": 1796884200000,
-"len": 0.141,
-"retrace": 0.823,
-"nearestFib": 0.786,
-"goldenPocket": false,
+"dir": "up",
+"start": 7203.4,
+"end": 7225.2,
+"startT": 1796884200000,
+"endT": 1796885100000,
+"len": 21.8,
+"retrace": 0.619,
+"nearestFib": 0.618,
+"goldenPocket": true,
 "fibs": {
-"0.236": 88.5363,
-"0.382": 88.5569,
-"0.5": 88.5735,
-"0.618": 88.5901,
-"0.705": 88.6024,
-"0.786": 88.6138,
-"1": 88.644,
-"1.272": 88.4646,
-"1.618": 88.4159
+"0.236": 7220.0552,
+"0.382": 7216.8724,
+"0.5": 7214.3,
+"0.618": 7211.7276,
+"0.705": 7209.831,
+"0.786": 7208.0652,
+"1": 7203.4,
+"1.272": 7231.1296,
+"1.618": 7238.6724
 }
 },
 "rsi": {
-"rsi": 55.64,
-"fast": 53.01,
-"slow": 49.74,
-"above": true,
+"rsi": 46.86,
+"fast": 47.83,
+"slow": 46.27,
+"above": false,
 "below": false
 },
 "adx2": {
-"fast": 19.47,
-"slow": 21.38,
+"fast": 27.05,
+"slow": 27.64,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
-"fastAbove": false,
+"fastAbove": true,
 "slowAbove": true,
-"dir": "up"
+"dir": "down"
 },
 "strength": null,
 "og": {
-"mfi": 71.45,
+"mfi": 62.32,
 "mfiZone": "weak up",
-"rsi": 55.64,
+"rsi": 46.86,
 "bb": {
-"basis": 88.4125,
-"upper": 88.7307,
-"lower": 88.0943
+"basis": 7211.22,
+"upper": 7223.1569,
+"lower": 7199.2831
 },
 "pricePos": "inside",
 "last": null,
@@ -3109,112 +2986,50 @@
 },
 "1h": {
 "regime": {
-"label": "building",
-"dir": "down",
-"adx": 23.68
-},
-"align": {
-"label": "bear",
-"ema20": 88.7842,
-"ema50": 89.2596,
-"ema200": 90.6692,
-"fanned": true
-},
-"rangePct": 2.845,
-"impulse": {
-"dir": "up",
-"start": 87.628,
-"end": 88.629,
-"startT": 1796864400000,
-"endT": 1796875200000,
-"len": 1.001,
-"retrace": 0.01,
-"nearestFib": 0.236,
-"goldenPocket": false,
-"fibs": {
-"0.236": 88.3928,
-"0.382": 88.2466,
-"0.5": 88.1285,
-"0.618": 88.0104,
-"0.705": 87.9233,
-"0.786": 87.8422,
-"1": 87.628,
-"1.272": 88.9013,
-"1.618": 89.2476
-}
-},
-"rsi": {
-"rsi": 44.74,
-"fast": 42.4,
-"slow": 43.12,
-"above": false,
-"below": false
-},
-"adx2": {
-"fast": 23.68,
-"slow": 16.1,
-"lenFast": 14,
-"lenSlow": 28,
-"threshold": 20,
-"fastAbove": true,
-"slowAbove": false,
-"dir": "down"
-},
-"strength": null,
-"og": {
-"mfi": 30.44,
-"mfiZone": "weak down",
-"rsi": 44.74,
-"bb": {
-"basis": 88.8558,
-"upper": 89.8207,
-"lower": 87.8908
-},
-"pricePos": "inside",
-"last": {
-"i": 149,
-"t": 1796212800000,
-"side": "short"
-},
-"events": [
-{
-"i": 96,
-"t": 1796022000000,
-"side": "short"
-},
-{
-"i": 149,
-"t": 1796212800000,
-"side": "short"
-}
-]
-}
-},
-"4h": {
-"regime": {
 "label": "trending",
 "dir": "down",
-"adx": 30.36
+"adx": 27.33
 },
 "align": {
 "label": "bear",
-"ema20": 89.7177,
-"ema50": 90.6452,
-"ema200": 93.0731,
+"ema20": 7228.2391,
+"ema50": 7235.5401,
+"ema200": 7270.6077,
 "fanned": true
 },
-"rangePct": 2.851,
-"impulse": null,
+"rangePct": 2.206,
+"impulse": {
+"dir": "up",
+"start": 7198.4,
+"end": 7225.2,
+"startT": 1796878800000,
+"endT": 1796882400000,
+"len": 26.8,
+"retrace": 0.504,
+"nearestFib": 0.5,
+"goldenPocket": false,
+"fibs": {
+"0.236": 7218.8752,
+"0.382": 7214.9624,
+"0.5": 7211.8,
+"0.618": 7208.6376,
+"0.705": 7206.306,
+"0.786": 7204.1352,
+"1": 7198.4,
+"1.272": 7232.4896,
+"1.618": 7241.7624
+}
+},
 "rsi": {
-"rsi": 36.35,
-"fast": 38.78,
-"slow": 40.39,
+"rsi": 45.41,
+"fast": 47.12,
+"slow": 48.57,
 "above": false,
 "below": true
 },
 "adx2": {
-"fast": 30.36,
-"slow": 15.09,
+"fast": 27.33,
+"slow": 15.71,
 "lenFast": 14,
 "lenSlow": 28,
 "threshold": 20,
@@ -3224,32 +3039,64 @@
 },
 "strength": null,
 "og": {
-"mfi": 31.41,
-"mfiZone": "weak down",
-"rsi": 36.35,
+"mfi": 59.69,
+"mfiZone": "strong up",
+"rsi": 45.41,
 "bb": {
-"basis": 89.8648,
-"upper": 92.3687,
-"lower": 87.3608
+"basis": 7237.265,
+"upper": 7292.1602,
+"lower": 7182.3698
 },
 "pricePos": "inside",
-"last": {
-"i": 150,
-"t": 1793851200000,
-"side": "long"
-},
-"events": [
-{
-"i": 137,
-"t": 1793664000000,
-"side": "long"
-},
-{
-"i": 150,
-"t": 1793851200000,
-"side": "long"
+"last": null,
+"events": []
 }
-]
+},
+"4h": {
+"regime": {
+"label": "building",
+"dir": "down",
+"adx": 23.55
+},
+"align": {
+"label": "bear",
+"ema20": 7243.1519,
+"ema50": 7268.5664,
+"ema200": 7346.973,
+"fanned": true
+},
+"rangePct": 2.206,
+"impulse": null,
+"rsi": {
+"rsi": 44.71,
+"fast": 45.68,
+"slow": 45.06,
+"above": false,
+"below": false
+},
+"adx2": {
+"fast": 23.55,
+"slow": 19.78,
+"lenFast": 14,
+"lenSlow": 28,
+"threshold": 20,
+"fastAbove": true,
+"slowAbove": false,
+"dir": "down"
+},
+"strength": null,
+"og": {
+"mfi": 49.06,
+"mfiZone": "weak down",
+"rsi": 44.71,
+"bb": {
+"basis": 7238.775,
+"upper": 7298.4099,
+"lower": 7179.1401
+},
+"pricePos": "inside",
+"last": null,
+"events": []
 }
 }
 },
@@ -3257,7 +3104,7 @@
 "table": "\u2014",
 "aligned": {
 "5m": false,
-"15m": false,
+"15m": true,
 "1h": true,
 "4h": true
 },
@@ -3277,116 +3124,138 @@
 {
 "day": "2026-12-09",
 "fcr": {
-"high": 90.149,
-"low": 89.571,
+"high": 7274.9,
+"low": 7231.1,
 "t": 1796826600000
 },
 "open930": {
-"price": 89.571,
+"price": 7233.3,
 "t": 1796826600000
 },
 "close1600": {
-"price": 88.675,
+"price": 7256.5,
 "t": 1796849100000
 },
 "close1700": {
-"price": 88.853,
+"price": 7261.5,
 "t": 1796852700000
 },
 "open1800": {
-"price": 88.712,
+"price": 7276.9,
 "t": 1796857200000
 }
 },
 {
 "day": "2026-12-08",
 "fcr": {
-"high": 89.197,
-"low": 88.786,
+"high": 7255.8,
+"low": 7231.5,
 "t": 1796740200000
 },
 "open930": {
-"price": 89.05,
+"price": 7239.4,
 "t": 1796740200000
 },
 "close1600": {
-"price": 89.677,
+"price": 7255.8,
 "t": 1796762700000
 },
 "close1700": {
-"price": 89.67,
+"price": 7242.6,
 "t": 1796766300000
 },
 "open1800": {
-"price": 89.606,
+"price": 7245.3,
 "t": 1796770800000
 }
 }
 ],
 "book": {
-"bid_usd": 107147.0,
-"ask_usd": 125958.0,
-"imbalance": -0.081,
-"best_bid": 88.589,
-"best_ask": 88.592,
+"bid_usd": 1298645.0,
+"ask_usd": 1113968.0,
+"imbalance": 0.077,
+"best_bid": 7211.7,
+"best_ask": 7212.1,
 "levels": 10
 },
-"feed": "xyz:BRENTOIL",
-"last": 88.581,
-"mfp_est": 88.581,
+"feed": "xyz:SP500",
+"last": 7212.2,
+"mfp_est": 7212.2,
 "offset": 0.0,
-"atr_15m": 0.1491,
-"atr_1h": 0.4244,
-"atr_4h": 0.957,
+"atr_15m": 9.3857,
+"atr_1h": 44.3643,
+"atr_4h": 54.7286,
 "tf_1h": {
-"ema20": 88.7648,
-"ema50": 89.233,
-"ema200": 90.6484,
+"ema20": 7226.7497,
+"ema50": 7234.6405,
+"ema200": 7270.0305,
 "bias": "bear"
 },
 "tf_4h": {
-"ema20": 89.6094,
-"ema50": 90.5643,
-"ema200": 93.0284,
+"ema20": 7240.2422,
+"ema50": 7266.3716,
+"ema200": 7345.636,
 "bias": "bear"
 },
-"pdh": 90.149,
-"pdl": 87.628,
-"today_high": 88.784,
-"today_low": 88.308,
-"midnight_open": 88.539,
-"week_open": 92.757,
-"swing_high": 88.95,
-"swing_low": 87.628,
+"pdh": 7294.1,
+"pdl": 7135.0,
+"today_high": 7225.2,
+"today_low": 7198.4,
+"midnight_open": 7211.7,
+"week_open": 7276.9,
+"swing_high": 7294.1,
+"swing_low": 7198.4,
 "sessions": {
 "asia": {
-"high": 88.887,
-"low": 87.628,
-"open": 88.712,
+"high": 7294.1,
+"low": 7162.5,
+"open": 7276.9,
+"done": true
+},
+"london": {
+"high": 7215.8,
+"low": 7211.3,
+"open": 7211.3,
 "done": false
 }
 },
 "last_closed_1h": {
-"t": 1796882400000,
-"o": 88.573,
-"h": 88.784,
-"l": 88.487,
-"c": 88.619,
-"bull": true,
-"range_atr": 0.7,
+"t": 1796886000000,
+"o": 7221.7,
+"h": 7223.8,
+"l": 7211.7,
+"c": 7211.7,
+"bull": false,
+"range_atr": 0.27,
 "displacement": false
 },
-"sweeps": [],
+"sweeps": [
+{
+"level": "swing low",
+"price": 7198.4,
+"side": "low",
+"t": 1796868000000,
+"wick": 7182.8,
+"close": 7209.8,
+"depth_atr": 0.35
+}
+],
 "fvgs": [
 {
 "kind": "bear",
-"lo": 88.895,
-"hi": 89.027,
-"t": 1796832000000
+"lo": 7255.4,
+"hi": 7270.6,
+"t": 1796860800000
+},
+{
+"kind": "bear",
+"lo": 7217.7,
+"hi": 7248.8,
+"t": 1796864400000
 }
 ],
-"chg_24h": -1.42,
-"chg_7d": -6.53
+"chg_24h": -0.16,
+"chg_7d": -2.16
 }
 },
 "smt": [],
@@ -3420,15 +3289,6 @@
 },
 {
 "market": "Gold",
-"account": "comp",
-"direction": "none",
-"status": "not traded",
-"zone_lo": null,
-"zone_hi": null,
-"read": "no zone (event-driven)"
-},
-{
-"market": "Crude",
 "account": "comp",
 "direction": "none",
 "status": "not traded",
