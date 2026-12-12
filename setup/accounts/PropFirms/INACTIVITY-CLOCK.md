@@ -47,8 +47,7 @@ Some rules count a trade only if it made money. A losing day or a breakeven day 
 practised against the funded account's 30-day clock: two days, each closing at least $50 net profit, in every rolling
 30 days, counted 30 days from the last trade. Christopher's words: "Apex says 50days up to Jan31st but that doesnt
 really make sense and we should plan/practice on Apex following the funded 30day clock." What Apex itself shows for
-the evaluations ("50 days up to Jan 31st") is recorded as not understood and is not relied on. This page does not know
-what Apex's own rule is for evaluations, and none is stated here. The rule in the table above for PA accounts is
+the evaluations ("50 days up to Jan 31st") is recorded as not understood and is not relied on. **Apex's own rule for an evaluation, in Christopher's plain words (his word of Dec 12, 2026):** "as simple as stay subscribed to pay to extend (your positive or drawdown balance) or cancel subscription that renews every 30days." So an evaluation lives while its subscription is paid. The subscription renews every 30 days. Paying extends the account with its balance as it stands, up or in drawdown. Cancelling ends it. This is his word, not a page of Apex's. The four evaluations are still practised on the funded 30-day clock above. The rule in the table above for PA accounts is
 unchanged.
 
 ## Time limits to pass an evaluation
