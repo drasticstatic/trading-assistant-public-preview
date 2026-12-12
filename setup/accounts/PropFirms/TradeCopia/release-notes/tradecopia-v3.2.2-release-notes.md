@@ -1,7 +1,7 @@
 # What's new in Tradecopia v3.2.2
 > https://github.com/tradecopia/tradecopia-desktop/releases
 
-> @austin-tradecopia austin-tradecopia released this 2 days ago - 12dab3a
+> @austin-tradecopia released this 2 days ago - 12dab3a
 
 - **Stop limit orders** in copy trading and strategies. Lead with a stop limit from Tradovate or Rithmic, or send one from a TradingView strategy. Followers whose broker can't hold a stop limit are copied at the leader's fill instead of failing.
 - New (*Beta*): **AI Agents**. Connect Claude, ChatGPT, Cursor or another AI agent to your Tradecopia web app and ask it about your accounts, reports and copy groups. (Web only)
