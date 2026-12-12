@@ -1,7 +1,24 @@
 # MyFundedFutures (MFFU) — Rules Reference
 > Compiled Oct 28, 2026 by Fortuna from the MFFU Help Center ([News Trading Policy](https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy), updated Aug 31, 2026; [Permitted Times to Trade](https://help.myfundedfutures.com/en/articles/9558251-permitted-times-to-trade), Aug 24, 2026). MFFU is the futures parent of MyFundedPerps ($225M+ paid out since 2023). Plan-level numbers (Starter / Expert / Milestone / Builder, drawdown type, consistency, payout cadence) are **not** in this file yet: read them from the live plan pages when Christopher picks a plan (⚠️).
 >
-> **Status:** no MFFU account yet. Christopher intends to trade MFFU alongside the MFP perps accounts "when the time comes" (Oct 28, 2026).
+> **Status (Oct 28, 2026):** no MFFU account yet. Christopher intends to trade MFFU alongside the MFP perps accounts "when the time comes" (Oct 28, 2026).
+>
+> **Status (Dec 11, 2026):** one account since early December 2026: a Signature 2.5K evaluation that came free with his TradeCopia plan. He trades it by hand on HyperProp, in a TradeCopia copy group (Christopher, Dec 10, 2026). What MFF support told him about it is in the next section.
+
+## What MFF support told Christopher (Dec 4 and Dec 11, 2026)
+
+Answers from MFF's support chat to him, not read on MFF's own pages in this pass. A written answer outranks a page; keep the chat.
+
+| Point | The answer | When |
+|---|---|---|
+| Inactivity on the Signature account | 7 calendar days with no trade can close it. Positions close by 16:10 ET | Dec 4, 2026 |
+| Consistency on the Signature 2.5K | None, at any stage | Christopher, Dec 10, 2026 ("confirmed with MFF") |
+| Expiry | A giveaway account expires 30 days after it is issued and activated. Accounts that are bought have no expiry date | Dec 11, 2026 |
+| "One Signature account" | The limit is on Sim Funded accounts, not on evaluations | Dec 11, 2026 |
+| A second passed evaluation | It waits, dormant, until a funded place is free. The same on every plan | Dec 11, 2026 |
+| First-time offers | Once any account has been received, the holder is no longer a first-time purchaser | Dec 11, 2026 |
+
+**Failed to Funded** ([myfundedfutures.com/failedtofunded](https://myfundedfutures.com/failedtofunded), read Dec 11, 2026): 70% off a first Builder account, for new MFFU users only, on proof from another futures prop firm (a failed evaluation, a blown funded account or a receipt) from the last 90 days. The page gives no end date. By the answer above it no longer applies to him.
 
 ## News trading (verified Oct 28, 2026)
 **Applies to every account, all releases:** no straddles/strangles or other strategies that exploit the news burst; no masking news trades as a normal strategy; stick to the regular system and standard entry rules; **no open positions or working orders (including limits) from 2 minutes before to 2 minutes after any data release.** Example from the article: news at 8:30 means flat by 8:28:00, re-enter after 8:32:00.

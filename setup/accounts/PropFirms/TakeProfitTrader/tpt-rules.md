@@ -1,7 +1,7 @@
 # Take Profit Trader — Rules Reference
 > Compiled from official TPT help center rule articles (all 6 rules).
 > Source images: `TPT 50K.png`, `TPT 100K.png`
-> Last updated: February 2026
+> Last updated: February 2026 · PRO inactivity rule added Dec 11, 2026 (section "PRO Account: Staying Active")
 
 ---
 
@@ -155,6 +155,23 @@
 
 ---
 
+## PRO Account: Staying Active (Inactivity Rule)
+
+> Sources: Christopher, Dec 9, 2026 (his legacy PRO account). TPT's [PRO Account Rules](https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15171769361053-PRO-Account-Rules), section 3 "Trade your Account", article updated Dec 4, 2026, read Dec 11, 2026 through the help center's public article feed (the page itself refuses a plain fetch).
+
+| Account | What keeps it active | Window | Source |
+|---|---|---|---|
+| **PRO bought under the earlier rules (legacy)**: Christopher's account | A trade. **The day that counts is the day the trade is entered**, not the day it is closed | **7 days** | Christopher, Dec 9, 2026: a PRO account keeps the rules in place when it was bought |
+| PRO bought now | One traded day (a day with at least one round trip on a permitted instrument) | Each calendar month | TPT's page, updated Dec 4, 2026 |
+
+- **Counted from entry.** A trade entered on one day and closed on the next counts for the day it was entered (Christopher, Dec 9, 2026, from how TPT counted one of his).
+- **The page names no legacy rule.** It gives the calendar-month rule for every PRO account and says nothing about accounts bought earlier. The 7 days rest on Christopher's word and on how TPT treated his account. Count the 7 days: it is the stricter of the two.
+- **Not confirmed:** whether day 7 itself is still in time or already late, and whether the 7 days run as a rolling count or as one trading day in each calendar week (the ledger held "each calendar week" from Dec 4, 2026). A count of 7 days from the last entry satisfies both.
+- The page says a trader who cannot trade for a while may ask support for a temporary exception. It does not say what happens when the rule is missed.
+- The dates for his account are in the private ledger, not here ([`../INACTIVITY-CLOCK.md`](../INACTIVITY-CLOCK.md)).
+
+---
+
 ## Claude's Enforcement Checklist (TPT)
 
 When reviewing any TPT trade, flag if:
@@ -167,6 +184,7 @@ When reviewing any TPT trade, flag if:
 - [ ] Counter/opposing positions detected across multiple TPT accounts
 - [ ] Trade on non-approved instrument or outside approved hours
 - [ ] Holiday schedule checked before session
+- [ ] PRO (legacy): no trade entered in the last 7 days (inactivity; the entry day is the day that counts)
 - [ ] Emotional state suggests revenge trading or forced entry
 
 ---
