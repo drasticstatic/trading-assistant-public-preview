@@ -2,7 +2,7 @@
 > Compiled from official Top One Futures help center rule articles (help.toponefutures.com).
 > Christopher's active accounts (as of Aug 2026): 2× **Elite ACCESS** (BOGO deal, comparable price point to Apex Legacy).
 > Elite DAILY V2 documented for reference/comparison — believed structurally similar to TakeProfitTrader; not currently held.
-> Last updated: August 2026 · Dec 11, 2026: a **150K Ignite** (instant funding) account joined on Dec 9, 2026; its section is "Ignite (Instant Funding)" below, and the inactivity rule gained its hour count · Dec 12, 2026: the Ignite account's 14-day clock and its 16:10 close, by Christopher
+> Last updated: August 2026 · Dec 11, 2026: a **150K Ignite** (instant funding) account joined on Dec 9, 2026; its section is "Ignite (Instant Funding)" below, and the inactivity rule gained its hour count · Dec 12, 2026: the Ignite account's 14-day clock and its 16:10 close, by Christopher; and from when the count starts, from the firm's support
 
 ---
 
@@ -386,11 +386,11 @@ All of Rules 4–7 above must be satisfied simultaneously for a payout to be app
 | Copy trading | Only between Ignite accounts of the same size. Never with another plan (Instant, Elite DAILY, Elite ACCESS) or another Ignite size; a breach can end the accounts and forfeit payouts | Overview | applies by the page; he keeps the 150K by itself (Christopher, Dec 10, 2026) |
 | Close | The Overview says all trades closed by 16:00 ET; the general hours article says 16:10 ET (see General Rules). No overnight, no EAs or bots, 10-second minimum trade time | Overview; the general hours article | **16:10 ET**: it follows "the same TopOne 14 day clock and 16:10 close" (Christopher, Dec 12, 2026) |
 | News | Not on the Ignite pages. The general policy allows news trading except on Elite ACCESS Funded and Elite DAILY Funded | [Can I Trade News?](https://help.toponefutures.com/en/articles/10907951-can-i-trade-news), as recorded below in Aug 2026 | not confirmed |
-| Inactivity | Not on the Ignite pages. The general rule (14 calendar days, counted as 336 hours from the last trade) says all traders must follow it | [Inactivity Rule Explained](https://help.toponefutures.com/en/articles/10907989-inactivity-rule-explained) (dated Oct 16, 2026) | **14 calendar days, the same clock as his other TopOne accounts** (Christopher, Dec 12, 2026). The Ignite pages still do not state it |
+| Inactivity | Not on the Ignite pages. The general rule (14 calendar days, counted as 336 hours from the last trade) says all traders must follow it | [Inactivity Rule Explained](https://help.toponefutures.com/en/articles/10907989-inactivity-rule-explained) (dated Oct 16, 2026) | **14 calendar days, the same clock as his other TopOne accounts** (Christopher, Dec 12, 2026). Before a first trade the count starts when the account is created, not when it is linked on HyperProp (the firm's support, relayed by Christopher, Dec 12, 2026). The Ignite pages still do not state it |
 | Reset | None | Comparison article | not confirmed |
 | Move to live | After three payouts from one account the risk team reviews it and may keep it simulated or move the trader to one live account (other accounts then close). The firm may move a trader sooner | Overview | not confirmed |
 
-**To ask TopOne (or read in the dashboard):** the profit split on his account; the news rule; whether the $6,000 drawdown stays after the holiday offer ends; from which moment the 14 days run on an account with no trade yet. Answered by Christopher on Dec 12, 2026: the 14-day clock applies, and the close is 16:10 ET.
+**To ask TopOne (or read in the dashboard):** the profit split on his account; the news rule; whether the $6,000 drawdown stays after the holiday offer ends. Answered by Christopher on Dec 12, 2026: the 14-day clock applies, and the close is 16:10 ET. Answered by the firm's support the same day, as he relays it: before a first trade the 14 days run from the creation of the account.
 
 ---
 
@@ -422,6 +422,7 @@ All of Rules 4–7 above must be satisfied simultaneously for a payout to be app
 - Example: last trade Apr 1 → next trade due by Apr 15
 - **Counted in hours, not days** (article dated Oct 16, 2026, read Dec 11, 2026): the window is **336 consecutive hours from the time of the last trade**, not from midnight. The page's example: a last trade at 13:00 UTC on April 1 runs out at 13:00 UTC on April 15. A trade needs an entry and an exit, and one small trade that meets the 10-second rule is enough.
 - The article says all traders must follow it and names no account type. Ignite is not named: see the Ignite section.
+- **From when the count starts** (the firm's support, relayed by Christopher, Dec 12, 2026; a human on the firm's team confirmed it): the 14-day window runs from the most recent trade, to the hour and minute (336 hours). On an account with no trade yet it runs from when the account was created. On HyperProp that is the creation of the account, not the moment it is linked.
 
 ### Minimum Trade Duration (10-Second Rule)
 > Source: [Minimum Trade Time Rule Explained](https://help.toponefutures.com/en/articles/10908016-minimum-trade-time-rule-explained) · [Prohibited Trading Practices §6](https://help.toponefutures.com/en/articles/11021584-prohibited-trading-practices)
