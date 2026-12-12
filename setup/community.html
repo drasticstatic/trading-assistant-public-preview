@@ -239,6 +239,11 @@
        shrink-wrapped and centered instead of stretching full-width, which
        is flex's default cross-axis behavior otherwise. */
     .preview-body { padding: .85rem 1rem .9rem; text-align: center; display: flex; flex-direction: column; align-items: center; flex: 1; }
+    .door-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 1.2rem; }
+    .door-card { display: flex; flex-direction: column; width: min(100%, 320px); text-decoration: none; color: var(--text); border: 1px solid rgba(255,157,193,.2); border-radius: 12px; overflow: hidden; transition: transform .35s var(--spring), border-color .2s; }
+    .door-card:hover { transform: translateY(-3px); border-color: rgba(255,157,193,.4); }
+    .door-card img { display: block; width: 100%; height: auto; }
+    .door-words { padding: .5rem .7rem; font-size: .82rem; text-align: center; }
     .preview-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; }
     .preview-title { font-size: .88rem; font-weight: 800; letter-spacing: .14em; color: var(--text); margin-bottom: .2rem; display: flex; align-items: center; justify-content: center; gap: .35rem; }
     .preview-desc { font-size: .78rem; color: var(--muted); margin-bottom: .5rem; }
@@ -616,9 +621,15 @@
       <div class="friends-track" id="friendsTrack"></div>
     </div>
     <p class="sec-sub" style="margin-top:.8rem;"><i class="ph-duotone ph-compass"></i> A fast way into more trading learning: a friend's own page, for connection, a search of your own, or more coaching. Learning only, no promises of any result, and the risk note at the foot of this page applies</p>
-    <div class="preview-pills" style="margin-bottom:1.2rem;">
-      <a class="story-trigger" href="https://marketathlete.github.io/" target="_blank" rel="noreferrer"><i class="ph-duotone ph-fish"></i> Erkan's house, Market Athlete ↗</a>
-      <a class="story-trigger" href="https://tmadealex.github.io/" target="_blank" rel="noreferrer"><i class="ph-duotone ph-lightning"></i> TMade Alex's site ↗</a>
+    <div class="door-row">
+      <a class="door-card" href="https://marketathlete.github.io/" target="_blank" rel="noreferrer">
+        <img src="assets/door-marketathlete-house.jpg" width="800" height="420" loading="lazy" alt="The front page of Market Athlete, Erkan's house on the web: a hand-drawn floor plan of rooms beside the name Market Athlete">
+        <span class="door-words"><i class="ph-duotone ph-fish"></i> Erkan's house, Market Athlete ↗</span>
+      </a>
+      <a class="door-card" href="https://tmadealex.github.io/" target="_blank" rel="noreferrer">
+        <img src="assets/door-tmadealex-site.jpg" width="800" height="420" loading="lazy" alt="The front page of TMade Alex's site: the name TMade Alex over a faint candlestick chart, with the live-stream hours listed">
+        <span class="door-words"><i class="ph-duotone ph-lightning"></i> TMade Alex's site ↗</span>
+      </a>
     </div>
 
     <div id="pfm" class="sec-label"><i class="ph-duotone ph-television"></i> Shoutout</div>
@@ -747,6 +758,7 @@
 
     <div class="sec-label"><i class="ph-duotone ph-puzzle-piece"></i> External Resources</div>
     <p class="sec-sub">Thanks to the platforms that make this whole build possible — deeper how-to context for these lives on <a href="../data/progression/resources.html">resources.html</a></p>
+    <p class="sec-sub"><i class="ph-duotone ph-app-window"></i> HyperProp, MyFundedPerps and Vest each run in Chrome as their own installed app window, a progressive web app (a PWA): the site is installed from Chrome's own menu and then opens in a window of its own, without the browser's tabs around it. TradeCopia is used the same way now. Learning only, no promise of any result, and the risk note at the foot of this page applies</p>
     <div class="ext-grid">
       <a class="ext-card" href="https://www.tradingview.com" target="_blank" rel="noreferrer">
         <h4><i class="ph-duotone ph-chart-line"></i> TradingView</h4>
@@ -763,6 +775,21 @@
         <p>Order-flow data and lower-latency charting. Currently testing the 14-day browser-based DeepGamma trial starting Oct 4 — full backstory: <button type="button" class="story-trigger" style="display:inline-flex;font-size:.78rem;padding:.15rem .5rem;" onclick="openModal('mirrorBackstoryModal')">How We Got Here ↗</button></p>
         <span class="ext-link-row"><i class="ph-duotone ph-link"></i> deepcharts.com ↗</span>
       </div>
+      <a class="ext-card" href="https://www.hyperprop.com/" target="_blank" rel="noreferrer">
+        <h4><i class="ph-duotone ph-rocket-launch"></i> HyperProp</h4>
+        <p>A prop-trading platform with copy trading built in. HyperProp says on its own page that it is built by the team behind TradeSyncer</p>
+        <span class="ext-link-row"><i class="ph-duotone ph-link"></i> hyperprop.com ↗</span>
+      </a>
+      <a class="ext-card" href="https://myfundedperpetuals.com/" target="_blank" rel="noreferrer">
+        <h4><i class="ph-duotone ph-currency-circle-dollar"></i> MyFundedPerps</h4>
+        <p>A crypto perpetual-futures prop firm, from the team behind MyFundedFutures by its own words</p>
+        <span class="ext-link-row"><i class="ph-duotone ph-link"></i> myfundedperpetuals.com ↗</span>
+      </a>
+      <a class="ext-card" href="https://vestmarkets.com/" target="_blank" rel="noreferrer">
+        <h4><i class="ph-duotone ph-trend-up"></i> Vest</h4>
+        <p>Vest Markets, a perpetuals prop firm and trading platform. TMade chrome-extension notes for it are kept in this repo</p>
+        <span class="ext-link-row"><i class="ph-duotone ph-link"></i> vestmarkets.com ↗</span>
+      </a>
     </div>
 
     <div id="crypto-exchanges" class="sec-label"><i class="ph-duotone ph-currency-btc"></i><i class="ph-duotone ph-coin"></i> Crypto Exchanges</div>
