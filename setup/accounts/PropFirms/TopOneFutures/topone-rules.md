@@ -2,7 +2,7 @@
 > Compiled from official Top One Futures help center rule articles (help.toponefutures.com).
 > Christopher's active accounts (as of Aug 2026): 2× **Elite ACCESS** (BOGO deal, comparable price point to Apex Legacy).
 > Elite DAILY V2 documented for reference/comparison — believed structurally similar to TakeProfitTrader; not currently held.
-> Last updated: August 2026 · Dec 11, 2026: a **150K Ignite** (instant funding) account joined on Dec 9, 2026, from a giveaway; its section is "Ignite (Instant Funding)" below, and the inactivity rule gained its hour count
+> Last updated: August 2026 · Dec 11, 2026: a **150K Ignite** (instant funding) account joined on Dec 9, 2026; its section is "Ignite (Instant Funding)" below, and the inactivity rule gained its hour count · Dec 12, 2026: the Ignite account's 14-day clock and its 16:10 close, by Christopher
 
 ---
 
@@ -367,7 +367,7 @@ All of Rules 4–7 above must be satisfied simultaneously for a payout to be app
 
 > Sources, all on the firm's own help center, read Dec 11, 2026: [Ignite Accounts Overview](https://help.toponefutures.com/en/articles/12671168-ignite-accounts-overview) (dated Nov 9, 2026) · [Ignite Accounts: Payout Requirements](https://help.toponefutures.com/en/articles/12707415-ignite-accounts-payout-requirements) (dated Oct 1, 2026) · [Account Comparison: Elite vs. Instant vs. S2F Sim Pro vs. Ignite](https://help.toponefutures.com/en/articles/13449146-top-one-futures-account-comparison-elite-vs-instant-vs-s2f-sim-pro-vs-ignite-accounts) (dated Oct 26, 2026). Also the pricing page at toponefutures.com as Christopher captured it on Dec 9, 2026 (a screenshot in his own files). Not read: [Ignite Accounts: 15% Consistency Rule](https://help.toponefutures.com/en/articles/12718011-ignite-accounts-15-consistency-rule).
 >
-> **Status:** Christopher received one 150K Ignite account on Dec 9, 2026, from a giveaway. No evaluation: it is funded (simulated) from the start. He does not know its exact rules yet ("all these holiday deals are going on", Dec 9). **Whether a giveaway account carries the standing figures or the holiday ones is not confirmed for any row below unless the row says so.**
+> **Status:** Christopher has held one 150K Ignite account since Dec 9, 2026. No evaluation: it is funded (simulated) from the start. On Dec 9 he did not know its exact rules yet ("all these holiday deals are going on"). **Whether his account carries the standing figures or the holiday ones is not confirmed for any row below unless the row says so.** On Dec 12, 2026 he confirmed two rows: the 14-day inactivity clock and the 16:10 ET close.
 
 ### 150K Ignite, figure by figure
 
@@ -384,13 +384,13 @@ All of Rules 4–7 above must be satisfied simultaneously for a payout to be app
 | Profit split | 90/10 on the help pages. The pricing page of Dec 9 showed 100% with 90% struck through | Overview; pricing page | **not confirmed** ("I'm not sure what our profit split is for Ignite account yet", Christopher, Dec 10, 2026) |
 | Max accounts | Up to 10 Ignite accounts of one size (Overview). The comparison table says 6, with promotional exceptions | the two pages differ | not confirmed |
 | Copy trading | Only between Ignite accounts of the same size. Never with another plan (Instant, Elite DAILY, Elite ACCESS) or another Ignite size; a breach can end the accounts and forfeit payouts | Overview | applies by the page; he keeps the 150K by itself (Christopher, Dec 10, 2026) |
-| Close | All trades closed by **16:00 ET**. No overnight, no EAs or bots, 10-second minimum trade time | Overview. The general hours article says 16:10 ET (see General Rules) | not confirmed which time binds |
+| Close | The Overview says all trades closed by 16:00 ET; the general hours article says 16:10 ET (see General Rules). No overnight, no EAs or bots, 10-second minimum trade time | Overview; the general hours article | **16:10 ET**: it follows "the same TopOne 14 day clock and 16:10 close" (Christopher, Dec 12, 2026) |
 | News | Not on the Ignite pages. The general policy allows news trading except on Elite ACCESS Funded and Elite DAILY Funded | [Can I Trade News?](https://help.toponefutures.com/en/articles/10907951-can-i-trade-news), as recorded below in Aug 2026 | not confirmed |
-| Inactivity | Not on the Ignite pages. The general rule (14 calendar days, counted as 336 hours from the last trade) says all traders must follow it | [Inactivity Rule Explained](https://help.toponefutures.com/en/articles/10907989-inactivity-rule-explained) (dated Oct 16, 2026) | **not confirmed for Ignite**; count the 14 days until the firm says otherwise |
+| Inactivity | Not on the Ignite pages. The general rule (14 calendar days, counted as 336 hours from the last trade) says all traders must follow it | [Inactivity Rule Explained](https://help.toponefutures.com/en/articles/10907989-inactivity-rule-explained) (dated Oct 16, 2026) | **14 calendar days, the same clock as his other TopOne accounts** (Christopher, Dec 12, 2026). The Ignite pages still do not state it |
 | Reset | None | Comparison article | not confirmed |
 | Move to live | After three payouts from one account the risk team reviews it and may keep it simulated or move the trader to one live account (other accounts then close). The firm may move a trader sooner | Overview | not confirmed |
 
-**To ask TopOne (or read in the dashboard):** the profit split on a giveaway account; whether the 14-day inactivity rule applies to Ignite; the close time (16:00 or 16:10 ET); the news rule; whether the $6,000 drawdown stays after the holiday offer ends.
+**To ask TopOne (or read in the dashboard):** the profit split on his account; the news rule; whether the $6,000 drawdown stays after the holiday offer ends; from which moment the 14 days run on an account with no trade yet. Answered by Christopher on Dec 12, 2026: the 14-day clock applies, and the close is 16:10 ET.
 
 ---
 

@@ -3,15 +3,15 @@
 >
 > **Status (Oct 28, 2026):** no MFFU account yet. Christopher intends to trade MFFU alongside the MFP perps accounts "when the time comes" (Oct 28, 2026).
 >
-> **Status (Dec 11, 2026):** one account since early December 2026: a Signature 2.5K evaluation that came free with his TradeCopia plan. He trades it by hand on HyperProp, in a TradeCopia copy group (Christopher, Dec 10, 2026). What MFF support told him about it is in the next section.
+> **Status (Dec 11, 2026):** one account since early December 2026: a Signature 2.5K evaluation. He trades it by hand on HyperProp, in a TradeCopia copy group (Christopher, Dec 10, 2026). What MFF support told him about it is in the next section. Dec 12, 2026: he plans a Signature 5K and a Rapid account before the year ends.
 
 ## What MFF support told Christopher (Dec 4 and Dec 11, 2026)
 
-Answers from MFF's support chat to him, not read on MFF's own pages in this pass. A written answer outranks a page; keep the chat.
+Answers from MFF's support chat to him. Only the inactivity rule was also read on MFF's own page (Dec 12, 2026). A written answer outranks a page; keep the chat.
 
 | Point | The answer | When |
 |---|---|---|
-| Inactivity on the Signature account | 7 calendar days with no trade can close it. Positions close by 16:10 ET | Dec 4, 2026 |
+| Inactivity on the Signature account | 7 calendar days with no trade can close it. Positions close by 16:10 ET. MFF's own [Inactivity Rule](https://help.myfundedfutures.com/en/articles/16596524-inactivity-rule-one-time-payment-model) article (dated Nov 6, 2026, read Dec 12, 2026) says the same for every account bought since Aug 25, 2026, simulated funded accounts included: 7 consecutive calendar days | Dec 4, 2026 |
 | Consistency on the Signature 2.5K | None, at any stage | Christopher, Dec 10, 2026 ("confirmed with MFF") |
 | Expiry | A giveaway account expires 30 days after it is issued and activated. Accounts that are bought have no expiry date | Dec 11, 2026 |
 | "One Signature account" | The limit is on Sim Funded accounts, not on evaluations | Dec 11, 2026 |
