@@ -43,6 +43,14 @@ Some rules count a trade only if it made money. A losing day or a breakeven day 
 | **Lucid** | One trade with **≥ $1 net P&L** in 30 days | A scratch that pays fees doesn't count. |
 | Every other firm above | Any executed trade | Size and result don't matter. |
 
+**Apex evaluations, practised on the funded clock (Christopher, Dec 12, 2026).** The four Apex evaluation accounts are
+practised against the funded account's 30-day clock: two days, each closing at least $50 net profit, in every rolling
+30 days, counted 30 days from the last trade. Christopher's words: "Apex says 50days up to Jan31st but that doesnt
+really make sense and we should plan/practice on Apex following the funded 30day clock." What Apex itself shows for
+the evaluations ("50 days up to Jan 31st") is recorded as not understood and is not relied on. This page does not know
+what Apex's own rule is for evaluations, and none is stated here. The rule in the table above for PA accounts is
+unchanged.
+
 ## Time limits to pass an evaluation
 
 Some evaluations have a deadline to pass, on top of any inactivity rule. This isn't an inactivity clock, but it ends an
