@@ -239,11 +239,15 @@
        shrink-wrapped and centered instead of stretching full-width, which
        is flex's default cross-axis behavior otherwise. */
     .preview-body { padding: .85rem 1rem .9rem; text-align: center; display: flex; flex-direction: column; align-items: center; flex: 1; }
-    .door-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 1.2rem; }
-    .door-card { display: flex; flex-direction: column; width: min(100%, 320px); text-decoration: none; color: var(--text); border: 1px solid rgba(255,157,193,.2); border-radius: 12px; overflow: hidden; transition: transform .35s var(--spring), border-color .2s; }
+    /* The two doors (Dec 12, 2026, night): a good deal bigger, two side by side
+       across the content width, one above the other on a narrow screen. */
+    .door-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-bottom: 1.4rem; }
+    @media (max-width: 720px) { .door-row { grid-template-columns: 1fr; } }
+    .door-card { display: flex; flex-direction: column; width: 100%; text-decoration: none; color: var(--text); border: 1px solid rgba(255,157,193,.2); border-radius: 14px; overflow: hidden; transition: transform .35s var(--spring), border-color .2s; }
     .door-card:hover { transform: translateY(-3px); border-color: rgba(255,157,193,.4); }
+    .door-card:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
     .door-card img { display: block; width: 100%; height: auto; }
-    .door-words { padding: .5rem .7rem; font-size: .82rem; text-align: center; }
+    .door-words { padding: .75rem 1rem; font-size: .95rem; font-weight: 700; text-align: center; }
     .preview-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; }
     .preview-title { font-size: .88rem; font-weight: 800; letter-spacing: .14em; color: var(--text); margin-bottom: .2rem; display: flex; align-items: center; justify-content: center; gap: .35rem; }
     .preview-desc { font-size: .78rem; color: var(--muted); margin-bottom: .5rem; }
@@ -512,6 +516,11 @@
     }
 
     .ext-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .9rem; }
+    /* External Resources only: rows of three, so its six cards sit as two even rows
+       (three per row from 900px, two from 560px, one below that: 2x3, 3x2, 6x1, all even). */
+    .ext-grid.ext-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 900px) { .ext-grid.ext-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .ext-grid.ext-grid-3 { grid-template-columns: 1fr; } }
     .ext-card {
       display: block; text-decoration: none; color: inherit;
       border: 1px solid var(--glass-border); border-radius: var(--radius-md);
@@ -623,11 +632,11 @@
     <p class="sec-sub" style="margin-top:.8rem;"><i class="ph-duotone ph-compass"></i> A fast way into more trading learning: a friend's own page, for connection, a search of your own, or more coaching. Learning only, no promises of any result, and the risk note at the foot of this page applies</p>
     <div class="door-row">
       <a class="door-card" href="https://marketathlete.github.io/" target="_blank" rel="noreferrer">
-        <img src="assets/door-marketathlete-house.jpg" width="800" height="420" loading="lazy" alt="The front page of Market Athlete, Erkan's house on the web: a hand-drawn floor plan of rooms beside the name Market Athlete">
+        <img src="assets/door-marketathlete-house.jpg" width="1200" height="750" loading="lazy" alt="The front page of Market Athlete, Erkan's house on the web: The desk, a trading desk with three screens drawn in code under Erkan's own mark, beside a quote from Erkan about education, community and growth">
         <span class="door-words"><i class="ph-duotone ph-fish"></i> Erkan's house, Market Athlete ↗</span>
       </a>
       <a class="door-card" href="https://tmadealex.github.io/" target="_blank" rel="noreferrer">
-        <img src="assets/door-tmadealex-site.jpg" width="800" height="420" loading="lazy" alt="The front page of TMade Alex's site: the name TMade Alex over a faint candlestick chart, with the live-stream hours listed">
+        <img src="assets/door-tmadealex-site.jpg" width="1200" height="750" loading="lazy" alt="The front page of TMade Alex's site: the name TMade Alex over a faint candlestick chart, beside a panel of the live-stream hours, the New York AM and Asia sessions">
         <span class="door-words"><i class="ph-duotone ph-lightning"></i> TMade Alex's site ↗</span>
       </a>
     </div>
@@ -758,8 +767,8 @@
 
     <div class="sec-label"><i class="ph-duotone ph-puzzle-piece"></i> External Resources</div>
     <p class="sec-sub">Thanks to the platforms that make this whole build possible — deeper how-to context for these lives on <a href="../data/progression/resources.html">resources.html</a></p>
-    <p class="sec-sub"><i class="ph-duotone ph-app-window"></i> HyperProp, MyFundedPerps and Vest each run in Chrome as their own installed app window, a progressive web app (a PWA): the site is installed from Chrome's own menu and then opens in a window of its own, without the browser's tabs around it. TradeCopia is used the same way now. Learning only, no promise of any result, and the risk note at the foot of this page applies</p>
-    <div class="ext-grid">
+    <p class="sec-sub"><i class="ph-duotone ph-app-window"></i> HyperProp, MyFundedPerps and Vest each run as their own installed app window, a progressive web app (a PWA): once installed, the site opens in a window of its own, without the browser's tabs around it. TradeCopia is used the same way now. They don't all install the same way. Some offer a quick install icon right in the browser's address bar; others had to be installed from the browser's own menu, the three dots, in Chrome or Brave. Either way, in Christopher's words, "they all work great". Learning only, no promise of any result, and the risk note at the foot of this page applies</p>
+    <div class="ext-grid ext-grid-3">
       <a class="ext-card" href="https://www.tradingview.com" target="_blank" rel="noreferrer">
         <h4><i class="ph-duotone ph-chart-line"></i> TradingView</h4>
         <p>Charting, level marking, and screenshot capture for every review in this repo</p>
