@@ -1,6 +1,6 @@
 # Legends Trading — Rules Reference
 
-> **Placeholder — pending ingestion.** This account (`LTATAWILS505979773437`, won via a KnightTrader giveaway, joined TradeCopia's Group A as a follower Sep 25, 2026) doesn't have its full rules doc written up yet. That work is being handed to the `trading-resurrect` session — see the `20260927_trading-resurrect-handoff.md` handoff in `[private agent notes]` for context.
+> **Placeholder — pending ingestion.** This account doesn't have its full rules doc written up yet. That work is being handed to the `trading-resurrect` session — see the `20260927_trading-resurrect-handoff.md` handoff in `[private agent notes]` for context.
 >
 > **Dec 11, 2026: no longer only a placeholder.** The two rules Christopher pasted on Dec 9, 2026 are below, each checked against the firm's own help center (knowledge.thelegendstrading.com, read Dec 11, 2026 through Firecrawl as a live fetch, because the site refuses a plain fetch). His Legends accounts are Apprentice evaluations (Christopher, Dec 10, 2026). The firm is Legends Trading Group at thelegendstrading.com; legendstrading.com is an unrelated group.
 
