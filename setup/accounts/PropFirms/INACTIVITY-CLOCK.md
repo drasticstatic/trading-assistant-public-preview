@@ -3,6 +3,7 @@
 > Dec 11, 2026: the TakeProfitTrader, Legends and TopOne rows changed and a MyFundedFutures row was added, from Christopher's words of Dec 9 to 11 and the firms' own pages read that day (Alfred's helper)
 > Dec 12, 2026: Christopher's answers. TakeProfitTrader's legacy PRO rule is one trade per calendar week, not 7 days; TopOne's 14 days apply to Ignite; IQ Capital's rule depends on when the account was bought; MyFundedFutures' 7 days were read on its own page
 > Dec 12, 2026, later: from when TopOne's 14 days start (the firm's support, relayed by Christopher); renewals and extensions have their own page, [`RENEWALS.md`](./RENEWALS.md); the ledger follows his TradeCopia layout and may carry each firm's close time
+> Dec 14, 2026: a pointer to the Runbook tray's public home, under "Where the clock shows up"
 
 Each firm closes or fails an account that goes too long without trading, and each one counts differently. Some count
 any executed trade, some need a profit, and one needs profitable days. This page lists each rule, what resets it and
@@ -89,6 +90,10 @@ be bought, has its day of the month in [`RENEWALS.md`](./RENEWALS.md).
   days left.
 - **Perps desk:** the heartbeat reads MyFundedPerps fills itself (`list-fills`) and counts the Elite and the Select.
 - **The Runbook tray (since Dec 11, 2026)** has an entry "I traded today": it writes today's date into the ledger for the accounts Christopher ticks. The ledger is still Fortuna's file; where the two disagree, the newer date stands.
+  The tray is the small menu-bar app this clock is read from each day, and it is public now: its home is
+  [drasticstatic/runbook-tray-public](https://github.com/drasticstatic/runbook-tray-public), with a page of its own at
+  [drasticstatic.github.io/runbook-tray-public](https://drasticstatic.github.io/runbook-tray-public/). Come and see how
+  the checks and the clocks get to the menu bar.
 - **The ledger's order and close times (since Dec 12, 2026):** its entries follow Christopher's TradeCopia layout, by close times, and each may carry the firm's own daily close, which the tray can show.
 - **TradeCopia 3.2.2 (Nov 2026)** added AI Agents (beta), which can read accounts, reports and copy groups. If
   Christopher connects it, the ledger can come from TradeCopia directly instead of screenshots. Its write abilities

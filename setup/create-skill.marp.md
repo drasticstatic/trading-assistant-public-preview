@@ -1,5 +1,8 @@
 ---
 marp: true
+description: 'How to engineer Claude Code skills that fire reliably — a slide deck kept for the record; it documents an earlier skill-file format.'
+url: 'https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html'
+image: 'https://drasticstatic.github.io/trading-assistant-public-preview/setup/assets/create-skill-preview.png?v=20261214'
 theme: default
 paginate: true
 backgroundColor: '#1a1a2e'

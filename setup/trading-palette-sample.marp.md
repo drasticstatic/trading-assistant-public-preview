@@ -1,5 +1,8 @@
 ---
 marp: true
+description: 'Fortuna, Wealth Warden: a slide deck on how a trading session is run, from pre-market to the weekly review.'
+url: 'https://drasticstatic.github.io/trading-assistant-public-preview/setup/trading-palette-sample.marp.html'
+image: 'https://drasticstatic.github.io/trading-assistant-public-preview/setup/assets/trading-palette-preview.png?v=20261214'
 theme: default
 paginate: true
 backgroundColor: '#0c1218'
