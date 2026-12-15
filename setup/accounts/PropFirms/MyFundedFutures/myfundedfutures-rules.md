@@ -4,8 +4,10 @@
 > **Status (Oct 28, 2026):** no MFFU account yet. Christopher intends to trade MFFU alongside the MFP perps accounts "when the time comes" (Oct 28, 2026).
 >
 > **Status (Dec 11, 2026):** one account since early December 2026: a Signature 2.5K evaluation. He trades it by hand on HyperProp, in a TradeCopia copy group (Christopher, Dec 10, 2026). What MFF support told him about it is in the next section. Dec 12, 2026: he plans a Signature 5K and a Rapid account before the year ends.
+>
+> **Status (Dec 14, 2026):** the 5K is open and follows the Signature 2.5K "at 1x multiplier" in TradeCopia (Christopher, Dec 14, 2026). Both took the trade entered on Dec 13, 2026.
 
-## What MFF support told Christopher (Dec 4 and Dec 11, 2026)
+## What MFF support told Christopher (Dec 4, Dec 11 and Dec 12, 2026)
 
 Answers from MFF's support chat to him. Only the inactivity rule was also read on MFF's own page (Dec 12, 2026). A written answer outranks a page; keep the chat.
 
@@ -17,6 +19,9 @@ Answers from MFF's support chat to him. Only the inactivity rule was also read o
 | "One Signature account" | The limit is on Sim Funded accounts, not on evaluations | Dec 11, 2026 |
 | A second passed evaluation | It waits, dormant, until a funded place is free. The same on every plan | Dec 11, 2026 |
 | First-time offers | Once any account has been received, the holder is no longer a first-time purchaser | Dec 11, 2026 |
+| A trade at the next open, after a last trade on Dec 7 | "if you last trade was on December 7, taking a trade when market opens will keep your account from breaching due to inactivity." Their answer for that case on that day, not a general rule: keep counting by the article | Dec 12, 2026 (MFF support, by chat or email, as pasted by Christopher) |
+
+**Christopher's observation (Dec 14, 2026):** the Signature 2.5K's own page says of that account: "Doesn't count toward your one-Signature limit". Source: Christopher, Dec 14, 2026. The screenshot it was read from is not filed yet: it was not among his Dec 14 screenshots on this Mac (his screenshot of the account's page, `Screenshot 2026-12-14 at 01.31.49.png`, shows the plan as "MFFU Signature 2.5k - Eval" but not this line). Read beside the Dec 11 answer above, which puts the one-Signature limit on Sim Funded accounts.
 
 **Failed to Funded** ([myfundedfutures.com/failedtofunded](https://myfundedfutures.com/failedtofunded), read Dec 11, 2026): 70% off a first Builder account, for new MFFU users only, on proof from another futures prop firm (a failed evaluation, a blown funded account or a receipt) from the last 90 days. The page gives no end date. By the answer above it no longer applies to him.
 
