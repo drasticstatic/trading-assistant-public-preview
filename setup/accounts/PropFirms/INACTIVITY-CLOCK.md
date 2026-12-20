@@ -2,9 +2,9 @@
 > Runbook section · Added Nov 29, 2026 · Fortuna keeps it · The live dates per account sit in a private ledger, not here
 > Dec 11, 2026: the TakeProfitTrader, Legends and TopOne rows changed and a MyFundedFutures row was added, from Christopher's words of Dec 9 to 11 and the firms' own pages read that day (Alfred's helper)
 > Dec 12, 2026: Christopher's answers. TakeProfitTrader's legacy PRO rule is one trade per calendar week, not 7 days; TopOne's 14 days apply to Ignite; IQ Capital's rule depends on when the account was bought; MyFundedFutures' 7 days were read on its own page
-> Dec 20, 2026: weekends and closed days (the day to act on is never one without a session), a firm's own pause of its count, and MyFundedFutures' holiday pause of Dec 14, 2026 to Jan 3, 2027, from Christopher's words and screenshots of Dec 18 and 19 (Alfred)
 > Dec 12, 2026, later: from when TopOne's 14 days start (the firm's support, relayed by Christopher); renewals and extensions have their own page, [`RENEWALS.md`](./RENEWALS.md); the ledger follows his TradeCopia layout and may carry each firm's close time
 > Dec 14, 2026: a pointer to the Runbook tray's public home, under "Where the clock shows up"
+> Dec 20, 2026: weekends and closed days (the day to act on is never one without a session), a firm's own pause of its count, and MyFundedFutures' holiday pause of Dec 14, 2026 to Jan 3, 2027, from Christopher's words and screenshots of Dec 18 and 19 (Alfred)
 
 Each firm closes or fails an account that goes too long without trading, and each one counts differently. Some count
 any executed trade, some need a profit, and one needs profitable days. This page lists each rule, what resets it and
