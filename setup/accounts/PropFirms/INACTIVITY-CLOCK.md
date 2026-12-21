@@ -34,6 +34,10 @@ unless Christopher says so for that account, and when he does, it is the smalles
 
 Still open (Dec 12, 2026): whether Legends has any rule for the evaluation stage; whether Apex's rule for PA accounts also binds legacy evaluations. Answered by Christopher on Dec 12, 2026: TakeProfitTrader's legacy rule is the calendar week, and TopOne's 14 days apply to Ignite. Answered by TopOne's support the same day, as he relays it: before a first trade the 14 days run from the creation of the account.
 
+**TopOne's support, December 2026.** Accounts cannot be paused for any reason. Support suggests a small trade on each
+account every 10 days, which leaves four days before the 14-day limit. That is the firm's suggestion; the rule at the
+top of this page still stands, and a trade is Christopher's to place.
+
 ## Rules that need money, not just a trade
 
 Some rules count a trade only if it made money. A losing day or a breakeven day does nothing for them:
@@ -94,6 +98,8 @@ be bought, has its day of the month in [`RENEWALS.md`](./RENEWALS.md).
   [drasticstatic/runbook-tray-public](https://github.com/drasticstatic/runbook-tray-public), with a page of its own at
   [drasticstatic.github.io/runbook-tray-public](https://drasticstatic.github.io/runbook-tray-public/). Come and see how
   the checks and the clocks get to the menu bar.
+  **How the clock works,** with a worked example and a small version to make yourself, is its own page there:
+  [The inactivity clock](https://github.com/drasticstatic/runbook-tray-public/blob/main/walkthroughs/INACTIVITY-CLOCK.md).
 - **The ledger's order and close times (since Dec 12, 2026):** its entries follow Christopher's TradeCopia layout, by close times, and each may carry the firm's own daily close, which the tray can show.
 - **TradeCopia 3.2.2 (Nov 2026)** added AI Agents (beta), which can read accounts, reports and copy groups. If
   Christopher connects it, the ledger can come from TradeCopia directly instead of screenshots. Its write abilities
