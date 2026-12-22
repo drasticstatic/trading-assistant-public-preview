@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-12-22T00:48-05:00",
+ "generated": "2026-12-22T01:07-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "flat",
-   "asof": "2026-12-22T00:48-05:00",
+   "asof": "2026-12-22T01:07-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 150,
    "max_drawdown_room": 171.3,
@@ -122,7 +122,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "flat",
-   "asof": "2026-12-22T00:48-05:00",
+   "asof": "2026-12-22T01:07-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 30,
    "max_drawdown_room": 23.64,
@@ -19942,6 +19942,18 @@
    "note": "Hourly pass, woken with 1H moves down in BTC, ETH and SOL. Flat, no working orders, one setup armed. Tickler: ETH swept its new prior-day low after 00:30 ET and that 15m candle closed back above it, while BTC and SOL still hold theirs, so an ETH long is armed at grade B. It waits for the 1H close and a fresh closed 15m candle; no order was placed. BTC and SOL not armed: neither has swept its own prior-day low, and no prior-day high was swept for a short. Inactivity count, read from the fills: Select 1K has 8 days left (last trade Nov 30, day 30 is Dec 30); Elite 5K has 16 (last trade Dec 8, Jan 7).",
    "action": "armed",
    "at": "2026-12-22T00:48-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4921.3,
+   "balance": 4921.3,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "ok",
+   "note": "Urgent pass, woken three times as ETH sat in the trigger zone of its armed long. Flat, no working orders, nothing armed. The ETH long is voided without an order: it stood on BTC and SOL both holding their own prior-day lows, and SOL traded under its own before any entry, so only BTC still holds. ETH's hour did close back above its level, but the setup's own note retires it on that break. Tickler left to the next hourly pass (an urgent pass may skip it): SOL has now swept its prior-day low and closed back above it, which that pass will grade. Inactivity count, read from the fills: Select 1K has 8 days left (last trade Nov 30, day 30 is Dec 30); Elite 5K has 16 (last trade Dec 8, Jan 7).",
+   "action": "retired",
+   "at": "2026-12-22T01:07-05:00"
   }
  ],
  "ledger": [
@@ -20427,5 +20439,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 1
+ "armed_count": 0
 }
