@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2026-12-22T20:13-05:00",
+ "generated": "2026-12-22T20:45-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,8 +65,8 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4921.3,
-   "balance": 4921.3,
+   "equity": 4921.298244,
+   "balance": 4921.298244,
    "upnl": 0,
    "open_positions": 0,
    "working_orders": 0,
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "flat",
-   "asof": "2026-12-22T20:13-05:00",
+   "asof": "2026-12-22T20:45-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 150,
    "max_drawdown_room": 171.3,
@@ -106,8 +106,8 @@
    "trader": "Follower",
    "status": "active",
    "start": 1000,
-   "equity": 993.64,
-   "balance": 993.64,
+   "equity": 993.638417,
+   "balance": 993.638417,
    "upnl": 0,
    "open_positions": 0,
    "working_orders": 0,
@@ -122,7 +122,7 @@
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "flat",
-   "asof": "2026-12-22T20:13-05:00",
+   "asof": "2026-12-22T20:45-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 30,
    "max_drawdown_room": 23.64,
@@ -20458,6 +20458,18 @@
    "note": "Hourly pass. Flat, no working orders. The armed ETH short is voided without an entry: price fell straight to its target without the retest it was waiting for. The BTC short stays armed and untouched, waiting for its own retest and a closed 15m candle. SOL was looked at and not armed: it closed the hour back below its prior day's high, but the stop would sit too far away for the room left below. ETH's last closed hour was still above its prior day's high, so nothing new there. Five index and commodity feeds did not refresh on this scan (rate limit). The venue's calendar was not read on this pass, so that check is still owed before any entry. Inactivity count, read from the fills: Select 1K has 8 days left (last executed Nov 30), Elite 5K has 16 days left (last executed Dec 8).",
    "action": "voided 1",
    "at": "2026-12-22T20:13-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4921.298244,
+   "balance": 4921.298244,
+   "upnl": 0,
+   "open_positions": 0,
+   "working_orders": 0,
+   "status": "ok",
+   "note": "Mini pulse: flat, no working orders, listener running; nothing near a trigger.",
+   "action": "pulse",
+   "at": "2026-12-22T20:45-05:00"
   }
  ],
  "ledger": [
