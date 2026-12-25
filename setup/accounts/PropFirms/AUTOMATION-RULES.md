@@ -21,7 +21,7 @@
 | **Vest Markets** | Ask | not allowed on any funded account; API docs "coming soon" | unclear ("Third-Party Tools" at your own risk; the site detects copier extensions) | unclear | unclear | medium |
 | **BreakoutProp** | Ask | unclear (terminal only) | unclear (current rules silent; a 2023 "allowed" article is orphaned) | not between different users; own-account unaddressed | unclear | medium |
 | **Leveraged** (forex/CFD/crypto) | Ask | unclear | allowed with conditions (self-built only; no HFT, grid, martingale; ~2-minute hold) | conflicting: own Leveraged accounts only per the EA FAQ and Terms §7.2 | leans not allowed when the AI decides | medium |
-| **Xato** (pre-launch) | Ask | unclear | unclear | not with other traders | unclear | medium |
+| **Xato** (waitlist; rules public Dec 17) | Ask | unclear | unclear | not with other traders | unclear | medium |
 | **BTCC** (exchange, real money) | Read-only for Fortuna | unclear (keys exist; no API terms page) | restricted: robots and scrapers against the site or app banned without consent; silent on an issued API | allowed (in-house feature) | unclear (AI execution tools a 2026 priority) | low |
 
 **Reading the table.** *Allowed* means the firm's own current page says so. *Ask* means the pages are silent or conflict, and the firm gets the question in writing (drafts below) before anything automated touches that account. *No* means manual execution: the desk reads, grades and prepares, and Christopher places the order. A copier is not an exception to a bot ban; every firm that allows a copier limits it to the trader's own accounts, and several name the leader must place orders by hand.
@@ -949,6 +949,15 @@ Terms v2.0 took effect 2026-10-27, and rule changes need 14 days' notice (§7.5)
 ### Xato
 
 **Line:** **ask** (pre-launch; the Inevitrade beta is not on its public pages) · **Domain:** xato.com (help center: help.xato.com) · **Confidence:** medium · verifier confirmed
+
+> **Update, Dec 24, 2026** (from Xato's public rules page, "Updated as of December 17, 2026", read live Dec 23; the full
+> difference table is in [`Xato/xato-rules.md`](./Xato/xato-rules.md)). Three lines of the Nov 6 evidence below are now
+> behind the firm's own page: the rules page and Terms of Use are public and a waitlist is open, so "Coming soon" with
+> no rules or terms no longer holds (it is still not open for purchase); open evaluations are capped at **$200,000**
+> at once (funded accounts don't count), not "no combined cap"; and fees come in **two plans** chosen at purchase
+> (Surge 0.04% maker and taker; Edge 0% maker, lower taker), not one flat 0.04%. Limit orders are GTC only. The page
+> is **still silent** on a trader mirroring their own accounts, on bots and on any API, so the line stays **ask** and
+> the written question below still goes out before any account is opened for automation.
 
 | Category | As read on Nov 6, 2026 |
 |---|---|
