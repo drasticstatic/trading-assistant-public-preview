@@ -460,7 +460,7 @@
     </div>
     <div class="nav-space"></div>
     <button class="nav-donate-btn" onclick="document.getElementById('donateOverlay').classList.add('open')"><i class="ph-duotone ph-heart"></i> Donate</button>
-    <span class="nav-status">Sep 1, 2026</span>
+    <span class="nav-status">Dec 30, 2026</span>
     <div class="nav-section-row">
       <a class="nav-section-link" href="#overview">Overview</a>
       <a class="nav-section-link" href="#charts">Charts</a>
@@ -550,7 +550,7 @@
       <div class="header-sub">Accounts aside from prop firms — crypto, equities, on-chain, wallets. Prop-firm evals/funded accounts now live on the <a href="gallery.html" style="color:var(--cyan);">Progression Gallery →</a></div>
       <div class="header-meta">
         <span class="header-badge">BTCC · PocketOption · CoinLedger · Robinhood · Acorns · Web3</span>
-        <span class="header-badge">Updated: Sep 1, 2026</span>
+        <span class="header-badge">Updated: Dec 30, 2026 (BTCC · PocketOption)</span>
         <button class="header-badge warn disclaimer-trigger" onclick="document.getElementById('disclaimerOverlay').classList.add('open')">⚠ Working estimates — verify before filing</button>
       </div>
     </div>
@@ -568,10 +568,10 @@
         <button class="export-btn" onclick="exportAccountsCSV('live')">📥 Export Live Accounts (CSV)</button>
       </div>
       <div class="stat-grid">
-        <div class="stat gain" id="ov-2026-ytd">
-          <div class="stat-label">2026 YTD (BTCC)</div>
-          <div class="stat-val up">+$20.94</div>
-          <div class="stat-sub">Combined: Mar 26 baseline + 3 new SOLUSDT trades from the master ledger</div>
+        <div class="stat loss" id="ov-2026-ytd">
+          <div class="stat-label">2026 (BTCC)</div>
+          <div class="stat-val down">-$235.40</div>
+          <div class="stat-sub">22 closed trades after fees · 2 liquidations · last trade Nov 3</div>
         </div>
         <div class="stat loss">
           <div class="stat-label">2025 Net</div>
@@ -585,8 +585,13 @@
         </div>
         <div class="stat loss" id="ov-btcc-all-time">
           <div class="stat-label">BTCC All-Time</div>
-          <div class="stat-val down">~-$2,176</div>
-          <div class="stat-sub">Dec 2024 → Sep 2026 · via trading-matrices</div>
+          <div class="stat-val down">~-$2,432</div>
+          <div class="stat-sub">Dec 2024 → Nov 2026 · via trading-matrices</div>
+        </div>
+        <div class="stat neutral" id="ov-balances">
+          <div class="stat-label">Balances · Dec 30, 2026</div>
+          <div class="stat-val blue" style="font-size:1.1rem;">$72.48</div>
+          <div class="stat-sub">PocketOption $72.48 · BTCC $0.00</div>
         </div>
       </div>
     </section>
@@ -602,14 +607,14 @@
           <svg class="btcc-svg" id="btccSvg" viewBox="0 0 900 260" preserveAspectRatio="none" aria-label="BTCC cumulative P&amp;L"></svg>
           <div class="btcc-tooltip" id="btccTooltip"></div>
         </div>
-        <p style="font-size:.72rem;color:var(--dim);margin-top:.6rem;">2024/2025/thru-Mar-26 are single annual/baseline checkpoints (BTCC's own realized-P&amp;L export doesn't carry per-trade dates for that period) — the 3 points after Jul 24, 2026 are real dated fills from the master trade ledger. Source: <code>data/progression/assets/trading-matrices/account-summary.json</code>.</p>
+        <p style="font-size:.72rem;color:var(--dim);margin-top:.6rem;">2024/2025/thru-Mar-26 are single annual/baseline checkpoints (BTCC's own realized-P&amp;L export doesn't carry per-trade dates for that period) — the 18 points from Apr 10 to Nov 3, 2026 are dated closes read from BTCC's own transaction-history exports, after fees. Source: <code>data/progression/assets/trading-matrices/account-summary.json</code>.</p>
       </div>
 
       <div class="chart-wrap">
         <div class="chart-title">Other Live Platforms — Known Totals</div>
         <p style="font-size:.72rem;color:var(--dim);margin-bottom:.4rem;">Shown as totals, not a curve — PocketOption/CoinLedger don't have per-trade dated exports the way BTCC's ledger rows do, so a line here would imply granularity the data doesn't have.</p>
         <div class="other-platform-row">
-          <div class="other-platform-tile"><div class="op-label">PocketOption</div><div class="op-value" style="color:var(--red);">-$151.62</div><div class="op-note">Binary options, 2025</div></div>
+          <div class="other-platform-tile"><div class="op-label">PocketOption</div><div class="op-value" style="color:var(--red);">-$155.36</div><div class="op-note">Binary options, May 2025 – Aug 2026 · balance $72.48 on Dec 30</div></div>
           <div class="other-platform-tile"><div class="op-label">CoinLedger (On-Chain)</div><div class="op-value" style="color:var(--dim);">TBD</div><div class="op-note">18 sources, cost-basis in progress</div></div>
           <div class="other-platform-tile"><div class="op-label">Robinhood Divs</div><div class="op-value" style="color:var(--green);">+$101.80</div><div class="op-note">554 records, all-time</div></div>
         </div>
@@ -620,35 +625,52 @@
     <section class="section" id="crypto">
       <div class="sec-label"><i class="ph-duotone ph-currency-btc"></i> Crypto · BTCC Perpetuals</div>
       <div class="stat-grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));">
-        <div class="stat loss"><div class="stat-label">All-Time</div><div class="stat-val down">~-$2,176</div><div class="stat-sub">Dec 2024 → Sep 2026 · via trading-matrices</div></div>
+        <div class="stat neutral"><div class="stat-label">Balance</div><div class="stat-val dim">$0.00</div><div class="stat-sub">Dec 30, 2026 · empty since the Nov 3 XLM close</div></div>
+        <div class="stat loss"><div class="stat-label">All-Time</div><div class="stat-val down">~-$2,432</div><div class="stat-sub">Dec 2024 → Nov 2026 · via trading-matrices</div></div>
         <div class="stat loss"><div class="stat-label">2024</div><div class="stat-val down">~-$2,115</div><div class="stat-sub">Dec mass liquidation</div></div>
         <div class="stat loss"><div class="stat-label">2025</div><div class="stat-val down">~-$82</div><div class="stat-sub">4 trades · API3/XRP</div></div>
-        <div class="stat gain"><div class="stat-label">2026 YTD</div><div class="stat-val up">+$20.94</div><div class="stat-sub">SOL only · Mar 26 baseline -$27.50 + 3 new trades</div></div>
+        <div class="stat loss"><div class="stat-label">2026</div><div class="stat-val down">-$235.40</div><div class="stat-sub">SOL · ETH · XLM · Mar 26 baseline -$27.50 + 18 closes (-$207.90 after $38.59 fees)</div></div>
       </div>
+      <div class="callout warn">⚠ Two liquidations in 2026: the ETH 100x short on Jun 4 (-$228.45 after a $23.38 liquidation fee) and the SOL 10x long on Oct 30 (-$56.07). The last position, an XLM long opened with a position voucher on Nov 1, closed Nov 3 at -$31.50 and left the account at $0.00. Dates are BTCC's own (UTC+8), so Oct 30 is the afternoon of Oct 29 in New York.</div>
 
       <details class="acc" open>
         <summary>
-          <span class="acc-name">2026 BTCC Trades — SOL/USDT Perpetual</span>
-          <span class="acc-meta">7 trades</span>
-          <span class="acc-val up">+$20.94</span>
+          <span class="acc-name">2026 BTCC Trades — SOL, ETH and XLM Perpetuals</span>
+          <span class="acc-meta">22 trades</span>
+          <span class="acc-val dn">-$235.40</span>
           <span class="arr">▶</span>
         </summary>
         <div class="acc-body">
           <div class="tbl-wrap">
             <table>
-              <thead><tr><th>Date</th><th>Direction</th><th>Qty/Lev</th><th>Entry</th><th>Exit</th><th>Net P&L</th><th>Note</th></tr></thead>
+              <thead><tr><th>Date (UTC+8)</th><th>Pair</th><th>Direction</th><th>Qty/Lev</th><th>Entry</th><th>Exit</th><th>Net P&L</th><th>Note</th></tr></thead>
               <tbody>
-                <tr><td>Feb 25–26</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5×20x</td><td class="mono">$87.47</td><td class="mono">$91.56</td><td class="up mono">+$20.43</td><td class="dim">A+ — IT Foundation aligned</td></tr>
-                <tr><td>Mar 12</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">1×50x</td><td class="mono">$85.68</td><td class="mono">$86.63 SL</td><td class="dn mono">-$1.00</td><td class="dim">SL hit cleanly ✓</td></tr>
-                <tr><td>Mar 13</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">5×20x</td><td class="mono">$85.13</td><td class="mono">$91.69</td><td class="dn mono">-$32.80</td><td class="dim">Pattern 8 — held 30.5h</td></tr>
-                <tr><td>Mar 25–26</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5×20x</td><td class="mono">$92.47</td><td class="mono">$89.64</td><td class="dn mono">-$14.13</td><td class="dim">Pattern 8+9 · voucher</td></tr>
-                <tr><td>Jul 24</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">13</td><td class="mono dim">—</td><td class="mono">$73.91</td><td class="up mono">+$25.09</td><td class="dim">Via trading-matrices — entry price not in BTCC close-row export</td></tr>
-                <tr><td>Aug 10</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">20</td><td class="mono dim">—</td><td class="mono">$76.88</td><td class="up mono">+$7.40</td><td class="dim">Via trading-matrices</td></tr>
-                <tr><td>Aug 19</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">5</td><td class="mono dim">—</td><td class="mono">$78.74</td><td class="up mono">+$15.95</td><td class="dim">Via trading-matrices</td></tr>
+                <tr><td>Feb 25–26</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5×20x</td><td class="mono">$87.47</td><td class="mono">$91.56</td><td class="up mono">+$20.43</td><td class="dim">A+ — IT Foundation aligned</td></tr>
+                <tr><td>Mar 12</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">1×50x</td><td class="mono">$85.68</td><td class="mono">$86.63 SL</td><td class="dn mono">-$1.00</td><td class="dim">SL hit cleanly ✓</td></tr>
+                <tr><td>Mar 13</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">5×20x</td><td class="mono">$85.13</td><td class="mono">$91.69</td><td class="dn mono">-$32.80</td><td class="dim">Pattern 8 — held 30.5h</td></tr>
+                <tr><td>Mar 25–26</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5×20x</td><td class="mono">$92.47</td><td class="mono">$89.64</td><td class="dn mono">-$14.13</td><td class="dim">Pattern 8+9 · voucher</td></tr>
+                <tr><td>Apr 10</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">6×20x</td><td class="mono">$81.92</td><td class="mono">$84.40</td><td class="dn mono">-$14.87</td><td class="dim"></td></tr>
+                <tr><td>May 6</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">5×20x</td><td class="mono">$83.64</td><td class="mono">$86.24</td><td class="dn mono">-$13.00</td><td class="dim"></td></tr>
+                <tr><td>Jun 2</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">6×10x</td><td class="mono">$82.07</td><td class="mono">$77.83</td><td class="up mono">+$25.44</td><td class="dim"></td></tr>
+                <tr><td>Jun 3</td><td>ETH</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">0.5×100x</td><td class="mono">$1,924.81</td><td class="mono">$1,894.45</td><td class="up mono">+$14.03</td><td class="dim">Fees $1.15</td></tr>
+                <tr><td>Jun 3</td><td>ETH</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">0.5×100x</td><td class="mono">$1,893.74</td><td class="mono">$1,859.72</td><td class="up mono">+$15.88</td><td class="dim">Fees $1.13</td></tr>
+                <tr><td>Jun 4</td><td>ETH</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">1.1×100x</td><td class="mono">$1,859.94</td><td class="mono">$1,819.46</td><td class="up mono">+$42.40</td><td class="dim">Fees $2.13</td></tr>
+                <tr><td>Jun 4</td><td>ETH</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">1.2×100x</td><td class="mono">$1,819.31</td><td class="mono">$1,776.50</td><td class="up mono">+$49.43</td><td class="dim">Fees $1.94</td></tr>
+                <tr><td>Jun 4</td><td>ETH</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">1.2×100x</td><td class="mono">$1,777.92</td><td class="mono">$1,948.01</td><td class="dn mono">-$228.45</td><td class="dim">Liquidated · fees $24.34</td></tr>
+                <tr><td>Jul 24</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">13×20x</td><td class="mono">$75.84</td><td class="mono">$73.91</td><td class="up mono">+$25.09</td><td class="dim"></td></tr>
+                <tr><td>Aug 10</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">20×20x</td><td class="mono">$76.51</td><td class="mono">$76.88</td><td class="up mono">+$7.40</td><td class="dim"></td></tr>
+                <tr><td>Aug 19</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5×50x</td><td class="mono">$75.55</td><td class="mono">$78.74</td><td class="up mono">+$15.68</td><td class="dim">Take profit · fees $0.27</td></tr>
+                <tr><td>Sep 17</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">1×1x</td><td class="mono">$97.00</td><td class="mono">$97.07</td><td class="dn mono">-$0.01</td><td class="dim">Fees $0.08</td></tr>
+                <tr><td>Sep 17</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">1×1x</td><td class="mono">$97.97</td><td class="mono">$98.50</td><td class="up mono">+$0.45</td><td class="dim">Take profit · fees $0.08</td></tr>
+                <tr><td>Sep 17</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">6×5x</td><td class="mono">$98.27</td><td class="mono">$100.12</td><td class="up mono">+$10.56</td><td class="dim">Take profit · fees $0.54</td></tr>
+                <tr><td>Sep 19</td><td>SOL</td><td><span class="tag tag-r">SHORT</span></td><td class="mono dim">8×8x</td><td class="mono">$102.36</td><td class="mono">$112.41</td><td class="dn mono">-$81.00</td><td class="dim">Fees $0.60</td></tr>
+                <tr><td>Oct 4</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">4×10x</td><td class="mono">$117.50</td><td class="mono">$120.25</td><td class="up mono">+$10.64</td><td class="dim">Take profit · fees $0.36</td></tr>
+                <tr><td>Oct 30</td><td>SOL</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">6×10x</td><td class="mono">$105.22</td><td class="mono">$96.87</td><td class="dn mono">-$56.07</td><td class="dim">Liquidated · fees $5.97</td></tr>
+                <tr><td>Nov 3</td><td>XLM</td><td><span class="tag tag-g">LONG</span></td><td class="mono dim">5,000×20x</td><td class="mono">$0.1695</td><td class="mono">$0.1632</td><td class="dn mono">-$31.50</td><td class="dim">Position voucher · account at $0 after</td></tr>
               </tbody>
             </table>
           </div>
-          <div style="font-size:.72rem;color:var(--muted);margin-top:.6rem;">Source: <code>data/progression/assets/trading-matrices/account-summary.json</code> (built by <code>scripts/build-trading-matrices.py</code> from the master trade ledger's <code>account == "BTCC"</code> rows) combined with the Mar 26, 2026 baseline in <code>data/imports/2026/03-Mar/btcc_realized_pl_2026.md</code>.</div>
+          <div style="font-size:.72rem;color:var(--muted);margin-top:.6rem;">Source: <code>data/progression/assets/trading-matrices/account-summary.json</code> (built by <code>scripts/build-trading-matrices.py</code> from BTCC's transaction-history exports in <code>data/imports/2026/*/BTCC/</code>, every close after Mar 26) combined with the Mar 26, 2026 baseline in <code>data/imports/2026/03-Mar/btcc_realized_pl_2026.md</code>. Net P&amp;L is BTCC's P/L less trading and liquidation fees. Jul 24, Aug 10 and Aug 19 were listed with their directions reversed before Dec 30, 2026 (the close side had been read as the position's side).</div>
         </div>
       </details>
 
@@ -692,10 +714,12 @@
     <section class="section" id="pocketoption">
       <div class="sec-label"><i class="ph-duotone ph-coin"></i> Binary Options · PocketOption</div>
       <div class="stat-grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));">
-        <div class="stat loss"><div class="stat-label">2025 Net</div><div class="stat-val down">-$151.62</div><div class="stat-sub">May–Dec 2025</div></div>
-        <div class="stat neutral"><div class="stat-label">Trades</div><div class="stat-val blue">~741</div><div class="stat-sub">Avg $1–2 each</div></div>
-        <div class="stat neutral"><div class="stat-label">2026</div><div class="stat-val dim" style="font-size:1rem;">None</div><div class="stat-sub">No activity after Dec 2025</div></div>
+        <div class="stat neutral"><div class="stat-label">Balance</div><div class="stat-val blue">$72.48</div><div class="stat-sub">Dec 30, 2026 · funded with a little over $200 in BTC</div></div>
+        <div class="stat loss"><div class="stat-label">2025 Net</div><div class="stat-val down">-$151.62</div><div class="stat-sub">741 trades · May–Dec 2025</div></div>
+        <div class="stat loss"><div class="stat-label">2026 Net</div><div class="stat-val down">-$3.74</div><div class="stat-sub">13 trades · 12 in Jan, one $1 trade on Aug 20</div></div>
+        <div class="stat loss"><div class="stat-label">All-Time</div><div class="stat-val down">-$155.36</div><div class="stat-sub">754 trades · about $2.40 each</div></div>
       </div>
+      <div class="callout info">PocketOption's demo account is where he practices and warms up now, so the real account has barely moved this year. The figures here are the real account's, from its export history.</div>
       <div class="callout warn">⚠ Binary options: structurally negative EV (win 80–85%, lose 100%). PocketOption is a foreign platform — FBAR reporting may apply. Tax treatment: ordinary income/loss (not capital gains) — consult CPA.</div>
     </section>
 
@@ -969,7 +993,7 @@
             <tbody>
               <tr><td><strong>2024</strong></td><td class="dn mono">~-$2,115</td><td class="up mono">+$19.97</td><td class="dim">N/A</td><td class="dim">TBD</td><td class="dn mono"><strong>~-$2,095+</strong></td></tr>
               <tr><td><strong>2025</strong></td><td class="dn mono">~-$82</td><td class="up mono">+$20.10</td><td class="dn mono">-$151.62</td><td class="dim">TBD</td><td class="dn mono"><strong>~-$214+</strong></td></tr>
-              <tr><td><strong>2026 YTD</strong></td><td class="up mono">+$20.94</td><td class="up mono">+$4.93</td><td class="dim">None</td><td class="dim">N/A</td><td class="up mono"><strong>+$25.87+</strong></td></tr>
+              <tr><td><strong>2026 YTD</strong></td><td class="dn mono">-$235.40</td><td class="up mono">+$4.93</td><td class="dn mono">-$3.74</td><td class="dim">N/A</td><td class="dn mono"><strong>~-$234.21+</strong></td></tr>
             </tbody>
           </table>
         </div>
@@ -1004,11 +1028,14 @@
           <table>
             <thead><tr><th>File</th><th>Path</th><th>Date</th></tr></thead>
             <tbody>
-              <tr><td>BTCC CSV</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/03-Mar/btcc-orders_20241217_thru_20260326.csv</td><td class="dim">Mar 26, 2026</td></tr>
+              <tr><td>BTCC CSV</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/03-Mar/BTCC/btcc-orders_20241217_thru_20260326.csv</td><td class="dim">Mar 26, 2026</td></tr>
+              <tr><td>BTCC CSV</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/06-Jun/BTCC/btcc-orders_20260327_thru_20260627.csv</td><td class="dim">Jun 27, 2026</td></tr>
+              <tr><td>BTCC CSV</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/12-Dec/BTCC/btcc-orders_20260623_thru_20261230.csv</td><td class="dim">Dec 30, 2026</td></tr>
               <tr><td>BTCC P&L 2024</td><td class="mono dim" style="font-size:.77rem;">data/imports/2024/btcc_realized_pl_2024.md</td><td class="dim">Mar 26, 2026</td></tr>
               <tr><td>BTCC P&L 2025</td><td class="mono dim" style="font-size:.77rem;">data/imports/2025/btcc_realized_pl_2025.md</td><td class="dim">Mar 26, 2026</td></tr>
               <tr><td>BTCC P&L 2026</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/03-Mar/btcc_realized_pl_2026.md</td><td class="dim">Mar 26, 2026</td></tr>
               <tr><td>PocketOption XLSX</td><td class="mono dim" style="font-size:.77rem;">data/imports/2025/PocketOption_export_history_as-of_20260326.xlsx</td><td class="dim">Mar 26, 2026</td></tr>
+              <tr><td>PocketOption XLSX</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/12-Dec/PocketOption_export_history_20260323_thru_20261230.xlsx</td><td class="dim">Dec 30, 2026</td></tr>
               <tr><td>CoinLedger CSV</td><td class="mono dim" style="font-size:.77rem;">data/imports/2025/CoinLedger_Transactions_as-of_20260326.csv</td><td class="dim">Mar 26, 2026</td></tr>
               <tr><td>Robinhood Snapshot</td><td class="mono dim" style="font-size:.77rem;">data/imports/2026/04-Apr/robinhood_snapshot_20260405.md</td><td class="dim">Apr 5, 2026</td></tr>
             </tbody>
@@ -1034,8 +1061,8 @@
 // ═══════════════════════════════════════════════════════════════════════════
 const EXPORT_ACCOUNTS = {
   live: [
-    { platform: 'BTCC', account: 'Crypto perpetuals (SOL/USDT)', type: 'Live/voucher', net_pnl_2026: '+$20.94', net_pnl_all_time: '~-$2,176.06', status: 'Via trading-matrices — see portfolio.html #crypto' },
-    { platform: 'PocketOption', account: 'Binary options', type: 'Live', net_pnl_2026: 'None (no 2026 activity)', net_pnl_all_time: '-$151.62 (2025)', status: 'See portfolio.html #pocketoption' },
+    { platform: 'BTCC', account: 'Crypto perpetuals (SOL, ETH, XLM)', type: 'Live/voucher', net_pnl_2026: '-$235.40', net_pnl_all_time: '~-$2,432.40', status: 'Balance $0.00 on Dec 30, 2026 (empty since Nov 3) — via trading-matrices, see portfolio.html #crypto' },
+    { platform: 'PocketOption', account: 'Binary options', type: 'Live (demo used for practice)', net_pnl_2026: '-$3.74 (13 trades)', net_pnl_all_time: '-$155.36 (754 trades, May 2025 – Aug 2026)', status: 'Balance $72.48 on Dec 30, 2026 — see portfolio.html #pocketoption' },
     { platform: 'CoinLedger', account: 'On-chain aggregation', type: 'Live', net_pnl_2026: 'Pending CPA/tax processing', net_pnl_all_time: 'Pending CPA/tax processing', status: 'See portfolio.html #onchain' },
     { platform: 'Robinhood', account: 'Equities', type: 'Live (partially liquidated 2026)', net_pnl_2026: '+$4.93 dividends YTD', net_pnl_all_time: '+$101.80 dividends all-time', status: 'See portfolio.html #robinhood' },
     { platform: 'Acorns', account: 'Invest/IRA', type: 'Live (being disbursed)', net_pnl_2026: 'Pending — no MCP yet', net_pnl_all_time: 'Pending — no MCP yet', status: 'See portfolio.html #acorns' },
@@ -1390,8 +1417,8 @@ if ('IntersectionObserver' in window && revealTargets.length) {
 // dates. Built from data/progression/assets/trading-matrices/
 // account-summary.json's btcc_crypto block (see scripts/
 // build-trading-matrices.py for how that's derived): 3 annual/baseline
-// checkpoints (no per-trade dates available for that period) plus the
-// 3 individually-dated ledger fills since Mar 26, 2026.
+// checkpoints (no per-trade dates available for that period) plus every
+// dated close since Mar 26, 2026 from BTCC's transaction-history exports.
 // ═══════════════════════════════════════════════════════
 const BTCC_PAD = { l: 60, r: 16, t: 16, b: 28 };
 const BTCC_W = 900, BTCC_H = 260;
@@ -1414,8 +1441,9 @@ function btccRenderStats(btcc, points) {
   const fmt = n => (n < 0 ? '-$' : '+$') + Math.abs(n).toFixed(2);
   document.getElementById('btccStatRow').innerHTML = `
     <div><div class="btcc-stat-label">All-Time</div><div class="btcc-stat-value" style="color:${final >= 0 ? 'var(--green)' : 'var(--red)'}">${fmt(final)}</div></div>
-    <div><div class="btcc-stat-label">Since Baseline (Ledger Fills)</div><div class="btcc-stat-value" style="color:var(--green)">${fmt(btcc.ledger_trades_net_pnl)}</div></div>
-    <div><div class="btcc-stat-label">Dated Fills</div><div class="btcc-stat-value">${(btcc.ledger_trades_since_baseline || []).length}</div></div>
+    <div><div class="btcc-stat-label">Since Mar 26 (Dated Closes)</div><div class="btcc-stat-value" style="color:${btcc.ledger_trades_net_pnl >= 0 ? 'var(--green)' : 'var(--red)'}">${fmt(btcc.ledger_trades_net_pnl)}</div></div>
+    <div><div class="btcc-stat-label">Dated Closes</div><div class="btcc-stat-value">${(btcc.ledger_trades_since_baseline || []).length}</div></div>
+    ${btcc.balance ? `<div><div class="btcc-stat-label">Balance (${btcc.balance.as_of})</div><div class="btcc-stat-value">$${btcc.balance.usd.toFixed(2)}</div></div>` : ''}
   `;
 }
 
