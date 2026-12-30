@@ -537,7 +537,7 @@
         <span class="header-badge caution">2024 Filed – In Progress</span>
         <span class="header-badge caution">2025 Filed – In Progress</span>
         <span class="header-badge warn">2026 Not Filed – Tracking</span>
-        <a class="header-badge dated" href="#cockpit" title="The figures below were last updated on Apr 5, 2026. Newer tax work lives in the Tax Cockpit."><span>Figures last updated <time datetime="2026-04-05">Apr 5, 2026</time> · newer work lives in the Tax Cockpit ↓</span></a>
+        <a class="header-badge dated" href="#standing" title="The figures below were last updated on Dec 30, 2026, to match the portfolio page. Newer tax work lives in the Tax Cockpit."><span>Figures last updated <time datetime="2026-12-30">Dec 30, 2026</time> · where it stands ↓</span></a>
         <button type="button" class="header-badge disclaimer-trigger" aria-haspopup="dialog" aria-controls="disclaimerOverlay" onclick="document.getElementById('disclaimerOverlay').classList.add('open')">⚠ Working estimates — verify before filing</button>
       </div>
     </div>
@@ -578,7 +578,7 @@
       <div class="xmit-body">
         <p class="xmit-placard"><span class="xmit-lamp" aria-hidden="true"></span>Incoming transmission <span class="xmit-freq">· Tax Cockpit</span></p>
         <h2 class="xmit-title" id="xmitTitle">The tax journey continues in the Tax Cockpit</h2>
-        <p class="xmit-copy">The relief route, the reconstruction pipeline and a library of lessons, with sample figures to learn the method. The figures on this page stay as they were last updated, on Apr 5, 2026.</p>
+        <p class="xmit-copy">The relief route, the reconstruction pipeline and a library of lessons, with sample figures to learn the method. The trading figures on this page were last brought up to date on Dec 30, 2026, to match the <a href="../progression/portfolio.html">portfolio page</a>.</p>
         <div class="xmit-links">
           <a class="xmit-btn primary" href="https://drasticstatic.github.io/tax-assistant-public-preview/">Enter the Tax Cockpit &#8599;</a>
           <a class="xmit-btn" href="https://drasticstatic.github.io/tax-assistant-public-preview/deck/reconstruction/">Trade-history reconstruction &#8599;</a>
@@ -608,8 +608,8 @@
         <div class="stat notfiled">
           <div class="stat-label">2026 YTD</div>
           <div class="stat-val dn status">TRACKING</div>
-          <div class="stat-sub">Est. net +$1,089 · tracking live</div>
-          <div class="stat-warn">⚠ Tax on YTD gains + retirement-withdrawal liability not yet reserved</div>
+          <div class="stat-sub">Est. net ~-$234 · BTCC, PocketOption, Robinhood divs · Dec 30</div>
+          <div class="stat-warn">⚠ Retirement-withdrawal tax liability not yet reserved</div>
         </div>
         <div class="stat">
           <div class="stat-label">Robinhood Divs All-Time</div>
@@ -619,13 +619,25 @@
         <div class="stat">
           <div class="stat-label">Harvest Opportunity</div>
           <div class="stat-val dn">~-$1,200</div>
-          <div class="stat-sub">Unrealized Robinhood losses · 2026</div>
+          <div class="stat-sub">Unrealized Robinhood losses · Apr 5 snapshot</div>
         </div>
         <div class="stat">
           <div class="stat-label">CPA Status</div>
           <div class="stat-val gold">NEEDED</div>
           <div class="stat-sub">Staking income + BTCC treatment</div>
         </div>
+      </div>
+
+      <div class="panel caution" id="standing">
+        <div class="panel-title gold">Where it stands, December 30, 2026</div>
+        <ul class="rules">
+          <li>🧾 <strong class="hi">IRS, 2024 and 2025:</strong> a CP504 notice for each year: <span class="dn mono">$23,547.89</span> for 2024 (Sep 28, 2026) and <span class="dn mono">$955.13</span> for 2025 (Aug 24, 2026), <span class="dn mono">$24,503.02</span> together before further interest.</li>
+          <li>⏳ <strong class="hi">Currently Not Collectible:</strong> asked for on a call with the IRS on Sep 4, 2026. The written confirmation has not come yet.</li>
+          <li>🏛 <strong class="hi">Pennsylvania, 2025 income tax:</strong> <span class="dn mono">$148.67</span>, a notice dated Dec 28, 2026, due Jan 7, 2027.</li>
+          <li>🏘 <strong class="hi">York Adams Tax Bureau, 2025 local earned income tax:</strong> <span class="dn mono">$67.84</span>, a final notice dated Nov 3, 2026, past due since Nov 18.</li>
+          <li>📄 <strong class="hi">Form 433-F, updated:</strong> an up-to-date collection information statement is kept privately. It is Christopher's own versioned write-up, laid out section by section like the IRS form; it is not the IRS's official form, and it is not signed or filed.</li>
+          <li>📊 <strong class="hi">Trading figures:</strong> the 2026 row below now matches the <a href="../progression/portfolio.html">portfolio page</a> as of Dec 30, 2026.</li>
+        </ul>
       </div>
     </section>
 
@@ -670,13 +682,13 @@
               </tr>
               <tr>
                 <td><strong>2026 YTD</strong></td>
-                <td class="dn mono">-$27.50</td>
-                <td class="up mono">+$4.93</td>
-                <td class="muted">N/A yet</td>
-                <td class="muted">None</td>
+                <td class="dn mono">-$235.40 <span class="fine">(Mar 26 baseline -$27.50 + 18 closes -$207.90 after fees)</span></td>
+                <td class="up mono">+$4.93 <span class="fine">(thru Apr 5 · +$1.00 pending)</span></td>
+                <td class="muted">Awaiting 2026 1099-B</td>
+                <td class="dn mono">-$3.74 <span class="fine">(13 trades)</span></td>
                 <td class="muted">N/A</td>
-                <td class="up mono">+$1,112.00</td>
-                <td class="up mono"><strong>+$1,089+ TBD</strong></td>
+                <td class="muted">Not in this net · <a href="../progression/gallery.html">Gallery ledger</a></td>
+                <td class="dn mono"><strong>~-$234.21 + TBD</strong></td>
               </tr>
             </tbody>
           </table>
@@ -684,6 +696,9 @@
       </div>
       <div class="panel positive note">
         ✅ <strong class="green">Robinhood 1099-B received for both 2024 and 2025</strong> — official CSV exports loaded Apr 5, 2026. 2024: 5 sales, net <span class="dn mono">-$76.53</span>. 2025: 6 sales, net <span class="up mono">+$23.77</span> (PRIMERICA gain of +$52.82 offsets the rest). See detail section below.
+      </div>
+      <div class="panel note">
+        📊 <strong class="hi">The 2026 row, Dec 30, 2026:</strong> the same figures as the <a href="../progression/portfolio.html#tax">portfolio page's tax summary</a>. BTCC <span class="dn mono">-$235.40</span>: the Mar 26 baseline of <span class="dn mono">-$27.50</span> plus 18 closes from Apr 10 to Nov 3 (<span class="dn mono">-$207.90</span> after <span class="mono">$38.59</span> in fees, two of them liquidations); the account has held $0.00 since Nov 3. PocketOption <span class="dn mono">-$3.74</span> over 13 trades (12 in January, one $1 trade on Aug 20); balance $72.48 on Dec 30. Robinhood dividends <span class="up mono">+$4.93</span> as of the Apr 5 snapshot, with $1.00 pending then. Prop-firm futures are no longer counted in this net: the <span class="mono">+$1,112.00</span> shown here before was prop-firm account P&amp;L from Feb 23 to Mar 26, and those accounts are tracked on the <a href="../progression/gallery.html">Progression Gallery</a>'s account ledger, as on the portfolio page.
       </div>
     </section>
 
@@ -909,6 +924,7 @@
           The following Robinhood positions are currently held at deep unrealized losses — mostly cannabis sector, early clean energy, and speculative plays from 2020–2022.
           Selling them in <strong class="hi">2026</strong> would generate approximately <strong class="red">~$1,200 in capital losses</strong> that can be used to offset gains or deducted up to $3,000/yr against ordinary income (with unlimited carryforward).
           Most positions have been held &gt;1 year — these would be <strong class="hi">long-term capital losses</strong>.
+          These figures are from the <strong class="hi">Apr 5, 2026 snapshot</strong>: many of these positions were sold during 2026 as cash needs grew (see CPA question 8), so the 2026 1099-B will show which losses were actually realized.
         </p>
         <div class="h-grid">
           <div class="h-card neg">
@@ -977,7 +993,7 @@
           <li>⚠ <strong class="hi">Wash-sale rule (IRS §1091):</strong> Loss is disallowed if you buy the same or "substantially identical" security within 30 days before or after selling. ETFs tracking the same index may qualify.</li>
           <li>⚠ <strong class="hi">Long-term vs. short-term:</strong> Confirm holding period on each position with Robinhood 1099 — positions acquired in 2020–2022 are LT, but verify shares bought at different times (fractional DCA).</li>
           <li>⚠ <strong class="hi">Worthless securities:</strong> FUVV, NEPTF may qualify as worthless for tax purposes under IRS §165(g). CPA should advise — may allow you to claim the loss without selling.</li>
-          <li>⚠ <strong class="hi">Net capital loss limit:</strong> Only $3,000/year can offset ordinary income. If 2026 futures gains (+$1,112 YTD) offset losses first, remaining losses carry forward.</li>
+          <li>⚠ <strong class="hi">Net capital loss limit:</strong> Only $3,000/year can offset ordinary income. Capital losses offset any capital gains for the year first; what is left after the $3,000 carries forward.</li>
         </ul>
       </div>
     </section>
@@ -1065,8 +1081,14 @@
           <ul class="checklist">
             <li>
               <span class="check-icon status-done">✅</span>
-              <div class="check-label">BTCC 2026 YTD (-$27.50 thru Mar 26)
-                <div class="check-sub">Available in imports</div>
+              <div class="check-label">BTCC 2026 (-$235.40, last trade Nov 3)
+                <div class="check-sub">BTCC's transaction-history exports in <code>data/imports/2026/*/BTCC/</code>, totalled in <code>trading-matrices/account-summary.json</code> · balance $0.00</div>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon status-done">✅</span>
+              <div class="check-label">PocketOption 2026 (-$3.74, 13 trades)
+                <div class="check-sub">Export history Mar 23 – Dec 30, 2026 in <code>data/imports/2026/12-Dec/</code> · balance $72.48</div>
               </div>
             </li>
             <li>
@@ -1111,7 +1133,7 @@
 
       <div class="cpa-item">
         <div class="cpa-q">1. BTCC Perpetual Futures — Section 1256 or Ordinary Capital Loss?</div>
-        <div class="cpa-detail">Section 1256 contracts get favorable 60% long-term / 40% short-term treatment. BTCC is a foreign exchange — may or may not qualify. ~-$2,224 all-time at stake. If Section 1256 applies, net capital loss limit is $3K/yr but carryback 3 years is allowed.</div>
+        <div class="cpa-detail">Section 1256 contracts get favorable 60% long-term / 40% short-term treatment. BTCC is a foreign exchange — may or may not qualify. ~-$2,432 all-time at stake (Dec 2024 – Nov 2026). If Section 1256 applies, net capital loss limit is $3K/yr but carryback 3 years is allowed.</div>
       </div>
       <div class="cpa-item">
         <div class="cpa-q">2. December 2024 Forced Liquidation (~-$1,500+)</div>
@@ -1119,7 +1141,7 @@
       </div>
       <div class="cpa-item">
         <div class="cpa-q">3. PocketOption — Gambling Loss or Capital Loss?</div>
-        <div class="cpa-detail">-$151.62 in 2025. Binary options on a foreign platform. May be treated as gambling losses (Schedule A, limited to gambling winnings) or as capital losses. The platform's jurisdiction matters. CPA needed.</div>
+        <div class="cpa-detail">-$151.62 in 2025 and -$3.74 in 2026. Binary options on a foreign platform. May be treated as gambling losses (Schedule A, limited to gambling winnings) or as capital losses. The platform's jurisdiction matters. CPA needed.</div>
       </div>
       <div class="cpa-item">
         <div class="cpa-q">4. CoinLedger Staking Income (2020–2025) — Taxable in Year Received</div>
@@ -1139,11 +1161,11 @@
       </div>
       <div class="cpa-item">
         <div class="cpa-q">8. Robinhood Position Liquidations (2026) — Realized Gain/Loss Treatment</div>
-        <div class="cpa-detail">A significant number of Robinhood equity positions were closed in 2026 to cover living expenses (groceries) and prop firm evaluation fees, as cash needs grew. Exact dates/amounts pending — obtain the official 1099-B for the realized gain/loss breakdown by lot (short-term vs. long-term). Needs documenting for both standard tax filing and as vocational-compliance evidence for ongoing Domestic Relations reporting (see item 9).</div>
+        <div class="cpa-detail">A significant number of Robinhood equity positions were closed in 2026 to cover living expenses (groceries) and prop firm evaluation fees, as cash needs grew. Exact dates/amounts pending — obtain the official 1099-B for the realized gain/loss breakdown by lot (short-term vs. long-term). See also item 9.</div>
       </div>
       <div class="cpa-item">
         <div class="cpa-q">9. Acorns IRA Disbursement — Early Withdrawal Penalty / Ordinary Income Treatment</div>
-        <div class="cpa-detail">After the Robinhood cash runway dwindled, Christopher began disbursing the separate Acorns Invest/IRA account (401(k)s were already fully dispersed prior to this). IRA disbursements are generally taxed as ordinary income, plus a 10% early-withdrawal penalty if under 59½ absent an exception. No MCP data source yet for Acorns (see <code>portfolio.html#acorns</code>) — amounts/dates to be entered manually. This sequence — Robinhood liquidation → Acorns IRA disbursement — is also being documented per the TraderTaxStatus framework for Domestic Relations/IRS reporting; source docs: <code>[a private repository]/vocational-compliance/overview.md</code>, <code>reporting-context.md</code>, <code>exhibit-1.md</code>, <code>exhibit-2.md</code>, <code>exhibit-3.md</code> (separate repo, local file-path references only — not duplicated here).</div>
+        <div class="cpa-detail">After the Robinhood cash runway dwindled, Christopher began disbursing the separate Acorns Invest/IRA account (401(k)s were already fully dispersed prior to this). IRA disbursements are generally taxed as ordinary income, plus a 10% early-withdrawal penalty if under 59½ absent an exception. No MCP data source yet for Acorns (see <a href="../progression/portfolio.html#acorns">portfolio.html#acorns</a>) — amounts/dates to be entered manually. This sequence — Robinhood liquidation → Acorns IRA disbursement — is also being documented per the TraderTaxStatus framework for IRS reporting.</div>
       </div>
 
     </section>
