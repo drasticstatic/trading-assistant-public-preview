@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2027-01-02T02:10-05:00",
+ "generated": "2027-01-02T02:29-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,16 +65,16 @@
    "trader": "Christopher + Fortuna",
    "status": "active",
    "start": 5000,
-   "equity": 4904.52,
-   "balance": 4903.89,
-   "upnl": 0.63,
+   "equity": 4905.56,
+   "balance": 4903.88,
+   "upnl": 1.68,
    "open_positions": 1,
    "working_orders": 3,
-   "dll_room": 150,
-   "mdd_room": 154.18,
+   "dll_room": 151.37,
+   "mdd_room": 155.56,
    "mdd_floor": 4750,
    "target_equity": 5500,
-   "remaining_profit": 595.82,
+   "remaining_profit": 596.12,
    "firm_limits": "3% daily loss ($150 from the day's start), 5% static max drawdown (floor $4,750), 10% profit target ($5,500). Leads the Select 1K in a native copy group at 0.6×.",
    "self_limits": {
     "risk": "0.25% ($12.50) per trade · 0.5% for A+",
@@ -86,7 +86,7 @@
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
    "note": "ETH long open, stop and both take-profits resting",
-   "asof": "2027-01-02T02:10-05:00",
+   "asof": "2027-01-02T02:29-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 150.34,
    "max_drawdown_room": 154.52,
@@ -106,23 +106,23 @@
    "trader": "Follower",
    "status": "active",
    "start": 1000,
-   "equity": 993.27,
+   "equity": 993.29,
    "balance": 993.25,
-   "upnl": 0.01,
+   "upnl": 0.04,
    "open_positions": 1,
    "working_orders": 3,
-   "dll_room": 30,
-   "mdd_room": 23.26,
+   "dll_room": 30.03,
+   "mdd_room": 23.29,
    "mdd_floor": 970,
    "target_equity": 1090,
-   "remaining_profit": 96.74,
+   "remaining_profit": 96.75,
    "firm_limits": "3% daily loss, 3% static max drawdown (floor $970), 9% profit target ($1,090).",
    "self_limits": {
     "risk": "Inherits 0.6× of every Elite trade (≈ $7.50 per Elite base hit)"
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
    "note": "ETH long copied by the copier, stop resting",
-   "asof": "2027-01-02T02:10-05:00",
+   "asof": "2027-01-02T02:29-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 30.01,
    "max_drawdown_room": 23.27,
@@ -144,13 +144,9 @@
    "entry": 1526.33,
    "stop": 1510,
    "tp": 1552,
-   "half": 1542.66,
    "liq": 1093.87,
    "r_unit": 16.33,
-   "setup": "ETH-pdl-reclaim-10",
-   "trade_id": "20270102_ETH-MFPELITE_001",
-   "opened": "2027-01-02T02:08-05:00",
-   "asof": "2027-01-02T02:10-05:00"
+   "asof": "2027-01-02T02:27-05:00"
   }
  ],
  "watchlist": [
@@ -22205,6 +22201,18 @@
    "note": "Urgent pass: the armed ETH long triggered and was taken on the Elite. After the retest, a new 15-minute candle closed back above the prior-day low, the hour closed above it too, and the refuter found no rule breach. Small size (about 0.22% of the account at risk with fees), isolated 3x; the stop, the half at 1R and the final target are all resting orders on the venue. The Select copied a small piece through the copier. The release calendar could not be read this pass; on a Saturday no release is inferred, not verified. Tickler skipped on an urgent pass.",
    "action": "opened ETH long (setup taken); three exits resting; thesis-exit alert set",
    "at": "2027-01-02T02:10-05:00"
+  },
+  {
+   "account": "elite5k",
+   "equity": 4905.56,
+   "balance": 4903.88,
+   "upnl": 1.68,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "ok",
+   "note": "Urgent pass: the wake line was the earlier ETH trigger, already taken by the last pass. The ETH long is open and unchanged, a little in profit; its stop, the half at 1R and the final target are all resting on the venue, and the Select holds its small copy with its own stop. Nothing closed, no stop moved, no new order. Both accounts executed today, so the 30-day inactivity clock has restarted. Tickler skipped on an urgent pass.",
+   "action": "none: position intact, three exits resting",
+   "at": "2027-01-02T02:30-05:00"
   }
  ],
  "ledger": [
