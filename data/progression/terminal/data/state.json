@@ -1,6 +1,6 @@
 {
  "title": "Fortuna Terminal",
- "generated": "2027-01-02T07:37-05:00",
+ "generated": "2027-01-02T08:06-05:00",
  "program": {
   "owner": "Fortuna (Claude Code CLI agent) with Christopher Wilson",
   "scope": "Fortuna's live operations: the MyFundedPerps competition and Elite/Select program, the cross-venue position co-pilot, and the tandem DEX-arbitrage lane. Everything Christopher trades or holds is shown, by his choice, as one continuous journey. Data is republished at every check-in by a scheduled pass that runs on his machine without a chat session open; prices and candles stream from Hyperliquid's public API in your browser.",
@@ -65,11 +65,11 @@
    "trader": "Christopher + Fortuna",
    "status": "ok",
    "start": 5000,
-   "equity": 4901.234563,
-   "balance": 4901.234563,
-   "upnl": 0,
-   "open_positions": 0,
-   "working_orders": 0,
+   "equity": 4900.87,
+   "balance": 4900.92,
+   "upnl": -0.06,
+   "open_positions": 1,
+   "working_orders": 3,
    "dll_room": 147.05,
    "mdd_room": 151.23,
    "mdd_floor": 4750,
@@ -85,8 +85,8 @@
     "lead_floor": "Lead notional ≥ $84 so the Select copy clears MFP's $10 minimum"
    },
    "markets": "BTC and ETH only while Christopher's SOL long is open here. Fortuna never modifies or closes his positions.",
-   "note": "Flat, no working order; one setup armed, waiting for a retest",
-   "asof": "2027-01-02T07:37-05:00",
+   "note": "One ETH long open (Fortuna), stop and two take-profits resting",
+   "asof": "2027-01-02T08:06-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 147.05,
    "max_drawdown_room": 151.23,
@@ -106,11 +106,11 @@
    "trader": "Follower",
    "status": "ok",
    "start": 1000,
-   "equity": 993.188489,
-   "balance": 993.188489,
-   "upnl": 0,
-   "open_positions": 0,
-   "working_orders": 0,
+   "equity": 993.18,
+   "balance": 993.18,
+   "upnl": 0.0,
+   "open_positions": 1,
+   "working_orders": 3,
    "dll_room": 29.93,
    "mdd_room": 23.19,
    "mdd_floor": 970,
@@ -121,8 +121,8 @@
     "risk": "Inherits 0.6× of every Elite trade (≈ $7.50 per Elite base hit)"
    },
    "markets": "Whatever the Elite trades, at 0.6×.",
-   "note": "Flat, no working order",
-   "asof": "2027-01-02T07:37-05:00",
+   "note": "One ETH long open through the copier, stop and two take-profits resting",
+   "asof": "2027-01-02T08:06-05:00",
    "at": "2026-12-20T12:58-05:00",
    "daily_loss_room": 29.93,
    "max_drawdown_room": 23.19,
@@ -133,7 +133,26 @@
    "positions": 0
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "owner": "Fortuna",
+   "venue": "MyFundedPerps",
+   "account": "elite5k",
+   "symbol": "ETH",
+   "side": "long",
+   "size": 0.68,
+   "entry": 1526.68,
+   "stop": 1510,
+   "tp": 1552,
+   "half": 1543.36,
+   "liq": 1094.12,
+   "r_unit": 16.68,
+   "setup": "ETH-pdl-reclaim-11",
+   "trade_id": "20270102_ETH-MFPELITE_002",
+   "opened_at": "2027-01-02T08:02-05:00",
+   "asof": "2027-01-02T08:06-05:00"
+  }
+ ],
  "watchlist": [
   {
    "market": "BTC",
@@ -22318,6 +22337,18 @@
    "action": "hold",
    "at": "2027-01-02T07:37-05:00",
    "note": "Hourly pass: both accounts flat, no order. The armed ETH long still waits: price has held above its zone since it was armed, so there has been no retest and no trigger. SOL looked, not armed: its sweep runs against the 1H and 4H trend with no second reason. BTC looked, not armed: it has swept neither side. The wake line was an hourly move in crude, which the desk does not trade here."
+  },
+  {
+   "account": "elite5k",
+   "equity": 4900.87,
+   "balance": 4900.92,
+   "upnl": -0.06,
+   "open_positions": 1,
+   "working_orders": 3,
+   "status": "ok",
+   "action": "opened",
+   "at": "2027-01-02T08:06-05:00",
+   "note": "Urgent pass: the armed ETH long triggered and was taken on the Elite. Price came back to the reclaimed prior-day low, two 15-minute candles and the hour closed back above it, the cross-venue check was clean and the refuter found no rule breach. Grade B, under a quarter percent at risk, isolated; the stop and both take-profits (half at 1R, the rest at the target) rest at the venue. The Select followed through the copier. This is the second and last Elite entry today."
   }
  ],
  "ledger": [
@@ -22803,5 +22834,5 @@
   ],
   "asof": "2026-11-06T12:37-05:00"
  },
- "armed_count": 1
+ "armed_count": 0
 }
